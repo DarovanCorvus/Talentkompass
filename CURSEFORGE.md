@@ -95,7 +95,7 @@ The talent data is checked every week against the Forever patch notes and update
 ---
 
 ## Mitwirkende / Credits
-- **Autor / Author:** Vaeltis Windbringer
+- **Autor / Author:** Maniac7505 (im Spiel / in-game: Vaeltis Windbringer)
 - **Tester:** Neongard Aragoth, Vaeltis Windbringer
 
 Fehler gefunden oder einen Vorschlag? Schreib einen Kommentar oder öffne ein Issue auf GitHub.
