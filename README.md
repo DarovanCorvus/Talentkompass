@@ -1,5 +1,7 @@
 # Talentkompass
 
+*English below.*
+
 Ein Addon für **WoW Forever**, das dir Stufe für Stufe zeigt, welches Talent dran ist –
 mit kurzer Erklärung, was es bewirkt, Fallen-Talenten, Klassenlehrer-Tipps und
 unkonventionellen Builds für mehr Spaß mit deiner Klasse.
@@ -12,7 +14,7 @@ Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an.
 - **Fallen & Schlüsseltalente**: was gut klingt, aber wenig bringt
 - **Klassenlehrer**: was du lernen solltest und was du auslassen kannst
 - **Unkonventionelle Builds** mit Abweichungen zum Standard und eigenem Pfad
-- Talentnamen im deutschen Client auf Deutsch, sonst auf Englisch
+- Deutsch und Englisch: folgt dem Spiel-Client, umstellbar mit `/tk sprache de|en`
 
 ## Befehle
 | Befehl | Wirkung |
@@ -26,6 +28,7 @@ Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an.
 | `/tk test` | Hinweisfenster zur Probe zeigen |
 | `/tk ansage` | Chat-Hinweis beim Stufenaufstieg an/aus |
 | `/tk minimap` | Knopf an der Minikarte an/aus |
+| `/tk sprache de\|en` | Sprache wählen |
 
 ## Installation
 Den Ordner `TalentKompass` nach `Interface/AddOns` deiner WoW-Forever-Installation kopieren
@@ -36,6 +39,22 @@ Talentbäume, Reihen, Ränge und Effekte stammen aus öffentlich zugänglichen F
 ([wowforevertalents.com](https://wowforevertalents.com/)), deutsche Talentnamen aus dem deutschen
 Talentrechner von [wow.gg](https://wow.gg/de/talent-calculator/forever). Die Effekt-Texte und
 Empfehlungen sind eigene Formulierungen.
+
+## English
+
+**Talentkompass** shows you, level by level, which talent to take in **WoW Forever** – with a short
+explanation of what it does, talent traps, class trainer tips and unconventional builds for more fun
+with your class. The addon never spends points itself; it only shows them.
+
+Features: build paths for all 9 classes and 27 specializations (level 10-60), a popup on level-up with
+your next talent, traps & key talents, class trainer tips, unconventional builds with their own path,
+German and English (follows your game client).
+
+Commands: `/tk` (window), `/tk trainer`, `/tk traps`, `/tk alt`, `/tk spec 1-3`, `/tk popup`,
+`/tk test`, `/tk announce`, `/tk minimap`, `/tk lang de|en`.
+
+Installation: copy the `TalentKompass` folder into `Interface/AddOns` of your WoW Forever installation
+and enable it under "AddOns" on the character selection screen.
 
 ## Für Entwickler
 ```

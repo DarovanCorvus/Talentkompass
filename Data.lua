@@ -7,6 +7,10 @@ TalentKompassData = {
       changes={"Waffen-Spezialisierungen entfallen (zu Waffenmeister zusammengelegt)","Sturmangriff in Verteidigungshaltung über Frontkämpfer (Schutz, 16 Punkte)","Siegesrausch ab 20, Taktiker ab 14 grundlegend","Zerschmettern hat 15 s Abklingzeit; Trotz 7/13/20 %"},
       learn={"Heldenhafter Stoß, Überwältigen, Hinrichten, Schlachtruf, Rüstung zerreißen (Tanks), Tödlicher Stoß/Blutdurst-Ränge - das ist dein Schaden","Verteidigungshaltung (Quest Stufe 10) und Berserkerhaltung (Quest Stufe 30) - nicht verpassen","Abfangen, Zuschlagen, Berserkerwut, Drohruf"},
       skip={"Donnerknall über Rang 1-2 hinaus, wenn du nicht tankst","Kniesehne-Ränge (nur mehr Schaden, der Verlangsamungseffekt ist gleich)","Schildhieb Rang 2-3 (nur Zusatzschaden)","Verwunden-Ränge, wenn du Verwunden nicht nutzt - lohnt nur beim Leveln gegen Nicht-Untote"},
+      nameEN="Warrior",
+      changesEN={"Weapon specializations are gone (merged into Weaponmaster)","Charge in Defensive Stance via Vanguard (Protection, 16 points)","Victory Rush from 20, Tactical Mastery baseline from 14","Slam has a 15 s cooldown; Defiance 7/13/20%"},
+      learnEN={"Heroic Strike, Overpower, Execute, Battle Shout, Sunder Armor (tanks), Mortal Strike/Bloodthirst ranks - that's your damage","Defensive Stance (quest at level 10) and Berserker Stance (quest at level 30) - don't miss them","Intercept, Pummel, Berserker Rage, Intimidating Shout"},
+      skipEN={"Thunder Clap beyond rank 1-2 unless you tank","Hamstring ranks (only more damage, the slow stays the same)","Shield Bash rank 2-3 (only extra damage)","Rend ranks if you don't use Rend - only worth it while leveling against non-undead"},
       specs={
         {
           key="arms",
@@ -27,7 +31,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+              fxEN="Heroic Strike costs less rage - perfect as a rage dump",
             },
             {
               from=13,
@@ -38,7 +44,9 @@ TalentKompassData = {
               mx=5,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Du parierst häufiger (+1 % je Rang)",
+              fxEN="You parry more often (+1% per rank)",
             },
             {
               from=15,
@@ -49,7 +57,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Beim Haltungswechsel verlierst du weniger Wut",
+              fxEN="You lose less rage when switching stances",
             },
             {
               from=18,
@@ -60,7 +70,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Überwältigen trifft viel öfter kritisch",
+              fxEN="Overpower crits much more often",
             },
             {
               from=20,
@@ -71,7 +83,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+              fxEN="You build rage on your own in combat - one point every 3 seconds",
             },
             {
               from=21,
@@ -82,7 +96,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+              fxEN="Every crit leaves the enemy bleeding for a while",
             },
             {
               from=24,
@@ -93,7 +109,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+              fxEN="Charge gives you extra rage for the opener",
             },
             {
               from=25,
@@ -104,7 +122,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+              fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
             },
             {
               from=26,
@@ -115,7 +135,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Mit Zweihandwaffe machst du bis zu 6 % mehr Schaden",
+              fxEN="Up to 6% more damage with two-handed weapons",
             },
             {
               from=29,
@@ -126,7 +148,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+              fxEN="Critical hits from your abilities hurt even more",
             },
             {
               from=31,
@@ -137,7 +161,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Fünf Angriffe lang triffst du zusätzlich einen Gegner neben dem Ziel",
+              fxEN="For five attacks you also hit an enemy next to your target",
             },
             {
               from=32,
@@ -148,7 +174,9 @@ TalentKompassData = {
               mx=5,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Bonus je nach Waffe: Äxte und Stangen mehr Crit, Streitkolben gehen durch Rüstung, Schwerter schlagen öfter nach",
+              fxEN="Bonus by weapon: axes and polearms crit more, maces ignore armor, swords strike again more often",
             },
             {
               from=35,
@@ -159,7 +187,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Zerschmettern geht schneller von der Hand und ist öfter bereit",
+              fxEN="Slam is quicker to cast and ready more often",
             },
             {
               from=37,
@@ -170,7 +200,9 @@ TalentKompassData = {
               mx=5,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Bonus je nach Waffe: Äxte und Stangen mehr Crit, Streitkolben gehen durch Rüstung, Schwerter schlagen öfter nach",
+              fxEN="Bonus by weapon: axes and polearms crit more, maces ignore armor, swords strike again more often",
             },
             {
               from=39,
@@ -181,7 +213,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Verwunden lässt den Gegner stärker bluten",
+              fxEN="Rend makes the enemy bleed harder",
             },
             {
               from=40,
@@ -192,7 +226,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Dein Hauptschlag: viel Schaden, und das Ziel wird nur noch halb so gut geheilt",
+              fxEN="Your signature strike: big damage, and the target only receives half the healing",
             },
             {
               from=41,
@@ -203,7 +239,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Nahkampfangriffe treffen öfter kritisch (bis +5 %)",
+              fxEN="Your melee attacks crit more often (up to +5%)",
             },
             {
               from=46,
@@ -214,7 +252,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Waffentreffer liefern immer wieder ein Extra an Wut",
+              fxEN="Your weapon hits keep giving you extra rage",
             },
             {
               from=51,
@@ -225,7 +265,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Ein Schrei, der alle Gegner um dich herum stark ausbremst",
+              fxEN="A shout that heavily slows every enemy around you",
             },
             {
               from=52,
@@ -236,7 +278,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Wer dich verletzt, macht dich wütend: danach mehr körperlicher Schaden",
+              fxEN="Whoever hurts you makes you angry: more physical damage afterwards",
             },
             {
               from=56,
@@ -247,7 +291,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Vier Angriffe lang bringt jeder Treffer zusätzliche Wut",
+              fxEN="For four attacks, every hit grants extra rage",
             },
             {
               from=57,
@@ -258,7 +304,9 @@ TalentKompassData = {
               mx=2,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Hinrichten wird günstiger - mehr Finisher in der Endphase",
+              fxEN="Execute gets cheaper - more finishers in the final phase",
             },
             {
               from=59,
@@ -269,12 +317,22 @@ TalentKompassData = {
               mx=3,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Große Treffer und Crits gegen dich heilen dich ein wenig nach",
+              fxEN="Big hits and crits against you heal you back a little",
             },
           },
+          nameEN="Arms",
+          roleEN="Melee",
+          capEN="Mortal Strike",
+          m16EN="Spearing Strike (new)",
+          funEN="The least changed tree in Forever: Mortal Strike stays on top, Spearing Strike is the new centerpiece.",
+          trapEN={"Habit: looking for weapon specializations","They're gone - those points now live in Weaponmaster. Pick weapons by stats, not by type."},
           alt={
             title="Waffen-Tank mit Frontkämpfer",
             desc="Tödlicher Stoß behalten und die 20 Zweitpunkte in Schutz bis Frontkämpfer: Sturmangriff in Verteidigungshaltung, Letztes Gefecht und Trotz. Mit Schild ein bissiger Tank für 5er-Gruppen.",
+            titleEN="Arms tank with Vanguard",
+            descEN="Keep Mortal Strike and put the 20 secondary points into Protection up to Vanguard: Charge in Defensive Stance, Last Stand and Defiance. With a shield, a feisty tank for 5-player groups.",
             path={
               {
                 from=10,
@@ -285,7 +343,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+                fxEN="Heroic Strike costs less rage - perfect as a rage dump",
               },
               {
                 from=13,
@@ -296,7 +356,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Du parierst häufiger (+1 % je Rang)",
+                fxEN="You parry more often (+1% per rank)",
               },
               {
                 from=15,
@@ -307,7 +369,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Beim Haltungswechsel verlierst du weniger Wut",
+                fxEN="You lose less rage when switching stances",
               },
               {
                 from=18,
@@ -318,7 +382,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Überwältigen trifft viel öfter kritisch",
+                fxEN="Overpower crits much more often",
               },
               {
                 from=20,
@@ -329,7 +395,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+                fxEN="You build rage on your own in combat - one point every 3 seconds",
               },
               {
                 from=21,
@@ -340,7 +408,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+                fxEN="Every crit leaves the enemy bleeding for a while",
               },
               {
                 from=24,
@@ -351,7 +421,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+                fxEN="Charge gives you extra rage for the opener",
               },
               {
                 from=25,
@@ -362,7 +434,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+                fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
               },
               {
                 from=26,
@@ -373,7 +447,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Mit Zweihandwaffe machst du bis zu 6 % mehr Schaden",
+                fxEN="Up to 6% more damage with two-handed weapons",
               },
               {
                 from=29,
@@ -384,7 +460,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+                fxEN="Critical hits from your abilities hurt even more",
               },
               {
                 from=31,
@@ -395,7 +473,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Fünf Angriffe lang triffst du zusätzlich einen Gegner neben dem Ziel",
+                fxEN="For five attacks you also hit an enemy next to your target",
               },
               {
                 from=32,
@@ -406,7 +486,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Bonus je nach Waffe: Äxte und Stangen mehr Crit, Streitkolben gehen durch Rüstung, Schwerter schlagen öfter nach",
+                fxEN="Bonus by weapon: axes and polearms crit more, maces ignore armor, swords strike again more often",
               },
               {
                 from=35,
@@ -417,7 +499,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Zerschmettern geht schneller von der Hand und ist öfter bereit",
+                fxEN="Slam is quicker to cast and ready more often",
               },
               {
                 from=37,
@@ -428,7 +512,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Bonus je nach Waffe: Äxte und Stangen mehr Crit, Streitkolben gehen durch Rüstung, Schwerter schlagen öfter nach",
+                fxEN="Bonus by weapon: axes and polearms crit more, maces ignore armor, swords strike again more often",
               },
               {
                 from=39,
@@ -439,7 +525,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Verwunden lässt den Gegner stärker bluten",
+                fxEN="Rend makes the enemy bleed harder",
               },
               {
                 from=40,
@@ -450,7 +538,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Dein Hauptschlag: viel Schaden, und das Ziel wird nur noch halb so gut geheilt",
+                fxEN="Your signature strike: big damage, and the target only receives half the healing",
               },
               {
                 from=41,
@@ -461,7 +551,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Du blockst öfter und bekommst beim Blocken Wut",
+                fxEN="You block more often and gain rage when you block",
               },
               {
                 from=46,
@@ -472,7 +564,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
+                fxEN="More defense (+4 per rank): you get hit less often",
               },
               {
                 from=51,
@@ -483,7 +577,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Notfallknopf: 20 Sekunden lang deutlich mehr Leben",
+                fxEN="Emergency button: lots of extra health for 20 seconds",
               },
               {
                 from=52,
@@ -494,7 +590,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Gegner kleben besser an dir, solange du in Verteidigungshaltung bist",
+                fxEN="Enemies stick to you better while you're in Defensive Stance",
               },
               {
                 from=55,
@@ -505,7 +603,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Wenn du mit Schild ausweichst oder parierst, gibt es Wut obendrauf",
+                fxEN="Dodging or parrying with a shield gives you bonus rage",
               },
               {
                 from=56,
@@ -516,7 +616,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Sturmangriff funktioniert jetzt auch in Verteidigungshaltung",
+                fxEN="Charge now works in Defensive Stance too",
               },
               {
                 from=57,
@@ -527,7 +629,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Rüstung zerreißen kostet weniger - Tanks sparen Wut",
+                fxEN="Sunder Armor costs less - tanks save rage",
               },
               {
                 from=60,
@@ -538,7 +642,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Schildhieb kann den Gegner zusätzlich verstummen lassen",
+                fxEN="Shield Bash can also silence the enemy",
               },
             },
             dist="31/0/20",
@@ -549,7 +655,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Du blockst öfter und bekommst beim Blocken Wut",
+                fxEN="You block more often and gain rage when you block",
               },
               {
                 en="Anticipation",
@@ -557,7 +665,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
+                fxEN="More defense (+4 per rank): you get hit less often",
               },
               {
                 en="Last Stand",
@@ -565,7 +675,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Notfallknopf: 20 Sekunden lang deutlich mehr Leben",
+                fxEN="Emergency button: lots of extra health for 20 seconds",
               },
               {
                 en="Defiance",
@@ -573,7 +685,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Gegner kleben besser an dir, solange du in Verteidigungshaltung bist",
+                fxEN="Enemies stick to you better while you're in Defensive Stance",
               },
               {
                 en="Master of Defense",
@@ -581,7 +695,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Wenn du mit Schild ausweichst oder parierst, gibt es Wut obendrauf",
+                fxEN="Dodging or parrying with a shield gives you bonus rage",
               },
               {
                 en="Vanguard",
@@ -589,7 +705,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Sturmangriff funktioniert jetzt auch in Verteidigungshaltung",
+                fxEN="Charge now works in Defensive Stance too",
               },
               {
                 en="Improved Sunder Armor",
@@ -597,7 +715,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Rüstung zerreißen kostet weniger - Tanks sparen Wut",
+                fxEN="Sunder Armor costs less - tanks save rage",
               },
               {
                 en="Improved Shield Bash",
@@ -605,7 +725,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Schutz",
+                treeEN="Protection",
                 fx="Schildhieb kann den Gegner zusätzlich verstummen lassen",
+                fxEN="Shield Bash can also silence the enemy",
               },
             },
             minus={
@@ -615,6 +737,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Unbridled Wrath",
@@ -622,6 +745,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Piercing Howl",
@@ -629,6 +753,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Enrage",
@@ -636,6 +761,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Reckless Swings",
@@ -643,6 +769,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Improved Execute",
@@ -650,6 +777,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Blood Craze",
@@ -657,6 +785,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
             },
           },
@@ -680,7 +809,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Nahkampfangriffe treffen öfter kritisch (bis +5 %)",
+              fxEN="Your melee attacks crit more often (up to +5%)",
             },
             {
               from=15,
@@ -691,7 +822,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Waffentreffer liefern immer wieder ein Extra an Wut",
+              fxEN="Your weapon hits keep giving you extra rage",
             },
             {
               from=20,
@@ -702,7 +835,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Ein Schrei, der alle Gegner um dich herum stark ausbremst",
+              fxEN="A shout that heavily slows every enemy around you",
             },
             {
               from=21,
@@ -713,7 +848,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Wer dich verletzt, macht dich wütend: danach mehr körperlicher Schaden",
+              fxEN="Whoever hurts you makes you angry: more physical damage afterwards",
             },
             {
               from=25,
@@ -724,7 +861,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Vier Angriffe lang bringt jeder Treffer zusätzliche Wut",
+              fxEN="For four attacks, every hit grants extra rage",
             },
             {
               from=26,
@@ -735,7 +874,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Nebenhand trifft spürbar härter und liefert mehr Wut",
+              fxEN="Your off-hand hits noticeably harder and generates more rage",
             },
             {
               from=31,
@@ -746,7 +887,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Für 30 Sekunden mehr körperlicher Schaden, und Furcht kann dir nichts",
+              fxEN="30 seconds of extra physical damage, and fear can't touch you",
             },
             {
               from=32,
@@ -757,7 +900,9 @@ TalentKompassData = {
               mx=2,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Hinrichten wird günstiger - mehr Finisher in der Endphase",
+              fxEN="Execute gets cheaper - more finishers in the final phase",
             },
             {
               from=34,
@@ -768,7 +913,9 @@ TalentKompassData = {
               mx=3,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Die Nebenhand verfehlt seltener",
+              fxEN="Your off-hand misses less often",
             },
             {
               from=35,
@@ -779,7 +926,9 @@ TalentKompassData = {
               mx=3,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Ein Crit lässt dich für die nächsten drei Schläge deutlich schneller zuschlagen",
+              fxEN="A crit makes your next three swings much faster",
             },
             {
               from=38,
@@ -790,7 +939,9 @@ TalentKompassData = {
               mx=2,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Wirbelwind kommt öfter und trifft das nächste Ziel besonders hart",
+              fxEN="Whirlwind comes up more often and hits the nearest target especially hard",
             },
             {
               from=40,
@@ -801,7 +952,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Kräftiger Schlag, der mit deiner Angriffskraft wächst; dazu etwas mehr Tempo beim Laufen",
+              fxEN="A heavy strike that grows with your attack power, plus a bit of extra run speed",
             },
             {
               from=41,
@@ -812,7 +965,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+              fxEN="Heroic Strike costs less rage - perfect as a rage dump",
             },
             {
               from=44,
@@ -823,7 +978,9 @@ TalentKompassData = {
               mx=5,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Du parierst häufiger (+1 % je Rang)",
+              fxEN="You parry more often (+1% per rank)",
             },
             {
               from=46,
@@ -834,7 +991,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Beim Haltungswechsel verlierst du weniger Wut",
+              fxEN="You lose less rage when switching stances",
             },
             {
               from=49,
@@ -845,7 +1004,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+              fxEN="Charge gives you extra rage for the opener",
             },
             {
               from=51,
@@ -856,7 +1017,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+              fxEN="You build rage on your own in combat - one point every 3 seconds",
             },
             {
               from=52,
@@ -867,7 +1030,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+              fxEN="Every crit leaves the enemy bleeding for a while",
             },
             {
               from=55,
@@ -878,7 +1043,9 @@ TalentKompassData = {
               mx=3,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Verwunden lässt den Gegner stärker bluten",
+              fxEN="Rend makes the enemy bleed harder",
             },
             {
               from=56,
@@ -889,7 +1056,9 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+              fxEN="Critical hits from your abilities hurt even more",
             },
             {
               from=58,
@@ -900,7 +1069,9 @@ TalentKompassData = {
               mx=1,
               tree="Waffen",
               ms=true,
+              treeEN="Arms",
               fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+              fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
             },
             {
               from=59,
@@ -911,12 +1082,22 @@ TalentKompassData = {
               mx=2,
               tree="Waffen",
               ms=false,
+              treeEN="Arms",
               fx="Überwältigen trifft viel öfter kritisch",
+              fxEN="Overpower crits much more often",
             },
           },
+          nameEN="Fury",
+          roleEN="Melee",
+          capEN="Bloodthirst (changed)",
+          m16EN="Reckless Swings (replaced Raging Blows)",
+          funEN="Fury got Reckless Swings and Improved Whirlwind - frenzy with more spin.",
+          trapEN={"Looking for Raging Blows","Removed during the beta; Reckless Swings now holds the 16-point row."},
           alt={
             title="Wirbel-Ingrimm",
             desc="Verbesserter Wirbelwind und Tollkühne Schwünge für Gruppen-Pulls - ein Fury für Dungeons statt für Bosse.",
+            titleEN="Whirlwind Fury",
+            descEN="Improved Whirlwind and Reckless Swings for group pulls - a Fury build for dungeons instead of bosses.",
             path={
               {
                 from=10,
@@ -927,7 +1108,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Deine Nahkampfangriffe treffen öfter kritisch (bis +5 %)",
+                fxEN="Your melee attacks crit more often (up to +5%)",
               },
               {
                 from=15,
@@ -938,7 +1121,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Deine Waffentreffer liefern immer wieder ein Extra an Wut",
+                fxEN="Your weapon hits keep giving you extra rage",
               },
               {
                 from=20,
@@ -949,7 +1134,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Furor",
                 ms=true,
+                treeEN="Fury",
                 fx="Ein Schrei, der alle Gegner um dich herum stark ausbremst",
+                fxEN="A shout that heavily slows every enemy around you",
               },
               {
                 from=21,
@@ -960,7 +1147,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Große Treffer und Crits gegen dich heilen dich ein wenig nach",
+                fxEN="Big hits and crits against you heal you back a little",
               },
               {
                 from=24,
@@ -971,7 +1160,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Wer dich verletzt, macht dich wütend: danach mehr körperlicher Schaden",
+                fxEN="Whoever hurts you makes you angry: more physical damage afterwards",
               },
               {
                 from=25,
@@ -982,7 +1173,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Furor",
                 ms=true,
+                treeEN="Fury",
                 fx="Vier Angriffe lang bringt jeder Treffer zusätzliche Wut",
+                fxEN="For four attacks, every hit grants extra rage",
               },
               {
                 from=26,
@@ -993,7 +1186,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Deine Nebenhand trifft spürbar härter und liefert mehr Wut",
+                fxEN="Your off-hand hits noticeably harder and generates more rage",
               },
               {
                 from=31,
@@ -1004,7 +1199,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Furor",
                 ms=true,
+                treeEN="Fury",
                 fx="Für 30 Sekunden mehr körperlicher Schaden, und Furcht kann dir nichts",
+                fxEN="30 seconds of extra physical damage, and fear can't touch you",
               },
               {
                 from=32,
@@ -1015,7 +1212,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Bestimmte Fähigkeiten machen deine folgenden Treffer zu Heilquellen",
+                fxEN="Certain abilities turn your next hits into sources of healing",
               },
               {
                 from=34,
@@ -1026,7 +1225,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Berserkerwut füllt sofort Wut nach und befreit dich von Verlangsamungen",
+                fxEN="Berserker Rage refills rage instantly and frees you from slows",
               },
               {
                 from=35,
@@ -1037,7 +1238,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Ein Crit lässt dich für die nächsten drei Schläge deutlich schneller zuschlagen",
+                fxEN="A crit makes your next three swings much faster",
               },
               {
                 from=38,
@@ -1048,7 +1251,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Furor",
                 ms=false,
+                treeEN="Fury",
                 fx="Wirbelwind kommt öfter und trifft das nächste Ziel besonders hart",
+                fxEN="Whirlwind comes up more often and hits the nearest target especially hard",
               },
               {
                 from=40,
@@ -1059,7 +1264,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Furor",
                 ms=true,
+                treeEN="Fury",
                 fx="Kräftiger Schlag, der mit deiner Angriffskraft wächst; dazu etwas mehr Tempo beim Laufen",
+                fxEN="A heavy strike that grows with your attack power, plus a bit of extra run speed",
               },
               {
                 from=41,
@@ -1070,7 +1277,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+                fxEN="Heroic Strike costs less rage - perfect as a rage dump",
               },
               {
                 from=44,
@@ -1081,7 +1290,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Du parierst häufiger (+1 % je Rang)",
+                fxEN="You parry more often (+1% per rank)",
               },
               {
                 from=46,
@@ -1092,7 +1303,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Beim Haltungswechsel verlierst du weniger Wut",
+                fxEN="You lose less rage when switching stances",
               },
               {
                 from=49,
@@ -1103,7 +1316,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+                fxEN="Charge gives you extra rage for the opener",
               },
               {
                 from=51,
@@ -1114,7 +1329,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+                fxEN="You build rage on your own in combat - one point every 3 seconds",
               },
               {
                 from=52,
@@ -1125,7 +1342,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+                fxEN="Every crit leaves the enemy bleeding for a while",
               },
               {
                 from=55,
@@ -1136,7 +1355,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Verwunden lässt den Gegner stärker bluten",
+                fxEN="Rend makes the enemy bleed harder",
               },
               {
                 from=56,
@@ -1147,7 +1368,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+                fxEN="Critical hits from your abilities hurt even more",
               },
               {
                 from=58,
@@ -1158,7 +1381,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+                fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
               },
               {
                 from=59,
@@ -1169,7 +1394,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Überwältigen trifft viel öfter kritisch",
+                fxEN="Overpower crits much more often",
               },
             },
             dist="20/31/0",
@@ -1180,7 +1407,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Furor",
+                treeEN="Fury",
                 fx="Große Treffer und Crits gegen dich heilen dich ein wenig nach",
+                fxEN="Big hits and crits against you heal you back a little",
               },
               {
                 en="Gore Drinker",
@@ -1188,7 +1417,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Furor",
+                treeEN="Fury",
                 fx="Bestimmte Fähigkeiten machen deine folgenden Treffer zu Heilquellen",
+                fxEN="Certain abilities turn your next hits into sources of healing",
               },
               {
                 en="Improved Berserker Rage",
@@ -1196,7 +1427,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Furor",
+                treeEN="Fury",
                 fx="Berserkerwut füllt sofort Wut nach und befreit dich von Verlangsamungen",
+                fxEN="Berserker Rage refills rage instantly and frees you from slows",
               },
             },
             minus={
@@ -1206,6 +1439,7 @@ TalentKompassData = {
                 d=3,
                 t=1,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Improved Execute",
@@ -1213,6 +1447,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Furious Precision",
@@ -1220,6 +1455,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
             },
           },
@@ -1243,7 +1479,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Du blockst öfter und bekommst beim Blocken Wut",
+              fxEN="You block more often and gain rage when you block",
             },
             {
               from=15,
@@ -1254,7 +1492,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
+              fxEN="More defense (+4 per rank): you get hit less often",
             },
             {
               from=20,
@@ -1265,7 +1505,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Gegner kleben besser an dir, solange du in Verteidigungshaltung bist",
+              fxEN="Enemies stick to you better while you're in Defensive Stance",
             },
             {
               from=23,
@@ -1276,7 +1518,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Notfallknopf: 20 Sekunden lang deutlich mehr Leben",
+              fxEN="Emergency button: lots of extra health for 20 seconds",
             },
             {
               from=24,
@@ -1287,7 +1531,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Wenn du mit Schild ausweichst oder parierst, gibt es Wut obendrauf",
+              fxEN="Dodging or parrying with a shield gives you bonus rage",
             },
             {
               from=25,
@@ -1298,7 +1544,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Sturmangriff funktioniert jetzt auch in Verteidigungshaltung",
+              fxEN="Charge now works in Defensive Stance too",
             },
             {
               from=26,
@@ -1309,7 +1557,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Rüstung zerreißen kostet weniger - Tanks sparen Wut",
+              fxEN="Sunder Armor costs less - tanks save rage",
             },
             {
               from=29,
@@ -1320,7 +1570,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Schildhieb kann den Gegner zusätzlich verstummen lassen",
+              fxEN="Shield Bash can also silence the enemy",
             },
             {
               from=30,
@@ -1331,7 +1583,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Haut den Gegner für 5 Sekunden aus den Socken",
+              fxEN="Knocks the enemy senseless for 5 seconds",
             },
             {
               from=31,
@@ -1342,7 +1596,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Deine Angriffe werden billiger - bis zu 3 Wut pro Einsatz gespart",
+              fxEN="Your attacks get cheaper - up to 3 rage saved per use",
             },
             {
               from=34,
@@ -1353,7 +1609,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Rache haut deutlich härter zu",
+              fxEN="Revenge hits a lot harder",
             },
             {
               from=35,
@@ -1364,7 +1622,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Solange du einen Schild trägst, haust du bis zu 10 % härter zu",
+              fxEN="While wearing a shield you hit up to 10% harder",
             },
             {
               from=40,
@@ -1375,7 +1635,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Der Tank-Hammer: großer Schaden und jede Menge Bedrohung",
+              fxEN="The tank hammer: big damage and a ton of threat",
             },
             {
               from=41,
@@ -1386,7 +1648,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Nahkampfangriffe treffen öfter kritisch (bis +5 %)",
+              fxEN="Your melee attacks crit more often (up to +5%)",
             },
             {
               from=46,
@@ -1397,7 +1661,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Deine Waffentreffer liefern immer wieder ein Extra an Wut",
+              fxEN="Your weapon hits keep giving you extra rage",
             },
             {
               from=51,
@@ -1408,7 +1674,9 @@ TalentKompassData = {
               mx=3,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Große Treffer und Crits gegen dich heilen dich ein wenig nach",
+              fxEN="Big hits and crits against you heal you back a little",
             },
             {
               from=54,
@@ -1419,7 +1687,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Ein Schrei, der alle Gegner um dich herum stark ausbremst",
+              fxEN="A shout that heavily slows every enemy around you",
             },
             {
               from=55,
@@ -1430,7 +1700,9 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Wer dich verletzt, macht dich wütend: danach mehr körperlicher Schaden",
+              fxEN="Whoever hurts you makes you angry: more physical damage afterwards",
             },
             {
               from=56,
@@ -1441,7 +1713,9 @@ TalentKompassData = {
               mx=2,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Hinrichten wird günstiger - mehr Finisher in der Endphase",
+              fxEN="Execute gets cheaper - more finishers in the final phase",
             },
             {
               from=58,
@@ -1452,7 +1726,9 @@ TalentKompassData = {
               mx=1,
               tree="Furor",
               ms=true,
+              treeEN="Fury",
               fx="Vier Angriffe lang bringt jeder Treffer zusätzliche Wut",
+              fxEN="For four attacks, every hit grants extra rage",
             },
             {
               from=59,
@@ -1463,12 +1739,22 @@ TalentKompassData = {
               mx=5,
               tree="Furor",
               ms=false,
+              treeEN="Fury",
               fx="Wer dich verletzt, macht dich wütend: danach mehr körperlicher Schaden",
+              fxEN="Whoever hurts you makes you angry: more physical damage afterwards",
             },
           },
+          nameEN="Protection",
+          roleEN="Tank",
+          capEN="Shield Slam (changed)",
+          m16EN="Vanguard (new, Charge in Defensive Stance)",
+          funEN="Vanguard changes everything: tanks now charge straight into the fight.",
+          trapEN={"Defensive Stance without a Charge plan","Vanguard at 16 changes the pull: charge first, then build threat - adjust your tactics."},
           alt={
             title="Speer-Tank",
             desc="Aufspießender Stoß aus Waffen neben Schutz bis Frontkämpfer: Fernkampf-Pulls und Sturmangriff in einer Spec.",
+            titleEN="Spear tank",
+            descEN="Spearing Strike from Arms alongside Protection up to Vanguard: ranged pulls and Charge in one spec.",
             path={
               {
                 from=10,
@@ -1479,7 +1765,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Du blockst öfter und bekommst beim Blocken Wut",
+                fxEN="You block more often and gain rage when you block",
               },
               {
                 from=15,
@@ -1490,7 +1778,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
+                fxEN="More defense (+4 per rank): you get hit less often",
               },
               {
                 from=20,
@@ -1501,7 +1791,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Gegner kleben besser an dir, solange du in Verteidigungshaltung bist",
+                fxEN="Enemies stick to you better while you're in Defensive Stance",
               },
               {
                 from=23,
@@ -1512,7 +1804,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Notfallknopf: 20 Sekunden lang deutlich mehr Leben",
+                fxEN="Emergency button: lots of extra health for 20 seconds",
               },
               {
                 from=24,
@@ -1523,7 +1817,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Wenn du mit Schild ausweichst oder parierst, gibt es Wut obendrauf",
+                fxEN="Dodging or parrying with a shield gives you bonus rage",
               },
               {
                 from=25,
@@ -1534,7 +1830,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Sturmangriff funktioniert jetzt auch in Verteidigungshaltung",
+                fxEN="Charge now works in Defensive Stance too",
               },
               {
                 from=26,
@@ -1545,7 +1843,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Rüstung zerreißen kostet weniger - Tanks sparen Wut",
+                fxEN="Sunder Armor costs less - tanks save rage",
               },
               {
                 from=29,
@@ -1556,7 +1856,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Schildhieb kann den Gegner zusätzlich verstummen lassen",
+                fxEN="Shield Bash can also silence the enemy",
               },
               {
                 from=30,
@@ -1567,7 +1869,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Haut den Gegner für 5 Sekunden aus den Socken",
+                fxEN="Knocks the enemy senseless for 5 seconds",
               },
               {
                 from=31,
@@ -1578,7 +1882,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Deine Angriffe werden billiger - bis zu 3 Wut pro Einsatz gespart",
+                fxEN="Your attacks get cheaper - up to 3 rage saved per use",
               },
               {
                 from=34,
@@ -1589,7 +1895,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Rache haut deutlich härter zu",
+                fxEN="Revenge hits a lot harder",
               },
               {
                 from=35,
@@ -1600,7 +1908,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
+                treeEN="Protection",
                 fx="Solange du einen Schild trägst, haust du bis zu 10 % härter zu",
+                fxEN="While wearing a shield you hit up to 10% harder",
               },
               {
                 from=40,
@@ -1611,7 +1921,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schutz",
                 ms=true,
+                treeEN="Protection",
                 fx="Der Tank-Hammer: großer Schaden und jede Menge Bedrohung",
+                fxEN="The tank hammer: big damage and a ton of threat",
               },
               {
                 from=41,
@@ -1622,7 +1934,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+                fxEN="Heroic Strike costs less rage - perfect as a rage dump",
               },
               {
                 from=44,
@@ -1633,7 +1947,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Du parierst häufiger (+1 % je Rang)",
+                fxEN="You parry more often (+1% per rank)",
               },
               {
                 from=46,
@@ -1644,7 +1960,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Beim Haltungswechsel verlierst du weniger Wut",
+                fxEN="You lose less rage when switching stances",
               },
               {
                 from=49,
@@ -1655,7 +1973,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+                fxEN="Charge gives you extra rage for the opener",
               },
               {
                 from=51,
@@ -1666,7 +1986,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+                fxEN="You build rage on your own in combat - one point every 3 seconds",
               },
               {
                 from=52,
@@ -1677,7 +1999,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+                fxEN="Every crit leaves the enemy bleeding for a while",
               },
               {
                 from=55,
@@ -1688,7 +2012,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Überwältigen trifft viel öfter kritisch",
+                fxEN="Overpower crits much more often",
               },
               {
                 from=56,
@@ -1699,7 +2025,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Waffen",
                 ms=true,
+                treeEN="Arms",
                 fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+                fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
               },
               {
                 from=57,
@@ -1710,7 +2038,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+                fxEN="Critical hits from your abilities hurt even more",
               },
               {
                 from=59,
@@ -1721,7 +2051,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Waffen",
                 ms=false,
+                treeEN="Arms",
                 fx="Verwunden lässt den Gegner stärker bluten",
+                fxEN="Rend makes the enemy bleed harder",
               },
             },
             dist="20/0/31",
@@ -1732,7 +2064,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Heldenhafter Stoß kostet weniger Wut - ideal als Wut-Ventil",
+                fxEN="Heroic Strike costs less rage - perfect as a rage dump",
               },
               {
                 en="Deflection",
@@ -1740,7 +2074,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Du parierst häufiger (+1 % je Rang)",
+                fxEN="You parry more often (+1% per rank)",
               },
               {
                 en="Improved Tactical Mastery",
@@ -1748,7 +2084,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Beim Haltungswechsel verlierst du weniger Wut",
+                fxEN="You lose less rage when switching stances",
               },
               {
                 en="Improved Charge",
@@ -1756,7 +2094,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Sturmangriff bringt dir zusätzliche Wut für den Start",
+                fxEN="Charge gives you extra rage for the opener",
               },
               {
                 en="Anger Management",
@@ -1764,7 +2104,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Du baust im Kampf von selbst Wut auf - ein Punkt alle 3 Sekunden",
+                fxEN="You build rage on your own in combat - one point every 3 seconds",
               },
               {
                 en="Deep Wounds",
@@ -1772,7 +2114,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Nach jedem Crit blutet der Gegner noch eine Weile weiter",
+                fxEN="Every crit leaves the enemy bleeding for a while",
               },
               {
                 en="Improved Overpower",
@@ -1780,7 +2124,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Überwältigen trifft viel öfter kritisch",
+                fxEN="Overpower crits much more often",
               },
               {
                 en="Spearing Strike",
@@ -1788,7 +2134,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Speerstoß mit Extra-Schaden gegen Riesen und Drachen - holt Reiter vom Reittier",
+                fxEN="Spear thrust with bonus damage against giants and dragons - knocks riders off their mounts",
               },
               {
                 en="Impale",
@@ -1796,7 +2144,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Kritische Treffer deiner Fähigkeiten tun noch mehr weh",
+                fxEN="Critical hits from your abilities hurt even more",
               },
               {
                 en="Improved Rend",
@@ -1804,7 +2154,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Waffen",
+                treeEN="Arms",
                 fx="Verwunden lässt den Gegner stärker bluten",
+                fxEN="Rend makes the enemy bleed harder",
               },
             },
             minus={
@@ -1814,6 +2166,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Unbridled Wrath",
@@ -1821,6 +2174,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Blood Craze",
@@ -1828,6 +2182,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Piercing Howl",
@@ -1835,6 +2190,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Enrage",
@@ -1842,6 +2198,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Improved Execute",
@@ -1849,6 +2206,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
               {
                 en="Reckless Swings",
@@ -1856,6 +2214,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Furor",
+                treeEN="Fury",
               },
             },
           },
@@ -1867,6 +2226,10 @@ TalentKompassData = {
       changes={"Größter Umbau aller Klassen","Richturteil verbraucht Siegel nicht mehr","Holy Strike ab 6, Seal of Fury (Tank-Siegel, spottet aus 10 m) und Zorn der Gerechtigkeit ab 10","Weihe grundlegend ab 20, Segen der Könige grundlegend","Segen des Refugiums entfernt; Handauflegung 20 min Abklingzeit"},
       learn={"Siegel der Rechtschaffenheit, Richturteil, Segen der Macht/Wisdom, Aura der Hingabe","Heiliges Licht und Lichtblitz - mehrere Ränge behalten (Heilen mit kleineren Rängen spart Mana)","Hammer der Gerechtigkeit (höhere Ränge = längere Betäubung), Gottesschild, Handauflegung","Erlösung (Wiederbelebung)"},
       skip={"Exorzismus und Heiliger Zorn beim Leveln, wenn kaum Untote/Dämonen in deinen Gebieten sind","Siegel des Lichts/Justice in höheren Rängen (Situationszauber)","Untote spüren"},
+      nameEN="Paladin",
+      changesEN={"Biggest rework of all classes","Judgement no longer consumes your seal","Holy Strike from 6, Seal of Fury (tank seal, taunts from 10 yd) and Righteous Fury from 10","Consecration baseline from 20, Blessing of Kings baseline","Blessing of Sanctuary removed; Lay on Hands 20 min cooldown"},
+      learnEN={"Seal of Righteousness, Judgement, Blessing of Might/Wisdom, Devotion Aura","Holy Light and Flash of Light - keep several ranks (healing with lower ranks saves mana)","Hammer of Justice (higher ranks = longer stun), Divine Shield, Lay on Hands","Redemption (resurrection)"},
+      skipEN={"Exorcism and Holy Wrath while leveling if your zones have few undead/demons","Seal of Light/Justice at higher ranks (situational spells)","Sense Undead"},
       specs={
         {
           key="holy",
@@ -1887,7 +2250,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Treffer unterbrechen deine Heilzauber seltener",
+              fxEN="Hits interrupt your healing spells less often",
             },
             {
               from=15,
@@ -1898,7 +2263,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heiliges Licht, Lichtblitz und Heiliger Schock heilen kräftiger",
+              fxEN="Holy Light, Flash of Light and Holy Shock heal for more",
             },
             {
               from=18,
@@ -1909,7 +2276,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Dein Mana regeneriert sich teilweise auch während du zauberst",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=20,
@@ -1920,7 +2289,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Deine nächste Heilung wird garantiert ein Crit - perfekt für Notfälle",
+              fxEN="Your next heal is a guaranteed crit - perfect for emergencies",
             },
             {
               from=21,
@@ -1931,7 +2302,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Kritische Heilungen schenken dir Mana zurück",
+              fxEN="Critical heals give you mana back",
             },
             {
               from=25,
@@ -1942,7 +2315,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Ein Verbündeter unter deinem Eid profitiert stark von deinen Heilungen",
+              fxEN="An ally under your oath benefits strongly from your heals",
             },
             {
               from=26,
@@ -1953,7 +2328,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Kritische Heilungen schenken dir Mana zurück",
+              fxEN="Critical heals give you mana back",
             },
             {
               from=27,
@@ -1964,7 +2341,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Crits mit Heiligem Schock oder Lichtblitz machen dein nächstes Heiliges Licht schneller",
+              fxEN="Crits with Holy Shock or Flash of Light speed up your next Holy Light",
             },
             {
               from=29,
@@ -1975,7 +2354,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Weihe, Heiliger Zorn und Exorzismus kosten deutlich weniger Mana",
+              fxEN="Consecration, Holy Wrath and Exorcism cost much less mana",
             },
             {
               from=30,
@@ -1986,7 +2367,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Sofortzauber, der entweder einen Freund heilt oder einen Feind trifft",
+              fxEN="Instant spell that either heals a friend or strikes a foe",
             },
             {
               from=31,
@@ -1997,7 +2380,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heiliger Schock trifft Ziele ohne deinen Eid viel öfter kritisch",
+              fxEN="Holy Shock crits much more often on targets without your oath",
             },
             {
               from=33,
@@ -2008,7 +2393,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Reinigen wird billiger, Exorzismus und Heiliger Zorn sind öfter bereit",
+              fxEN="Cleanse gets cheaper, Exorcism and Holy Wrath are ready more often",
             },
             {
               from=35,
@@ -2019,7 +2406,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Kritische Heilungen fallen noch größer aus",
+              fxEN="Critical heals become even bigger",
             },
             {
               from=40,
@@ -2030,7 +2419,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Dein nächster Heiliger Schock ist sofort wieder bereit und heilt die Gruppe mit",
+              fxEN="Your next Holy Shock is ready instantly and heals your group too",
             },
             {
               from=41,
@@ -2041,7 +2432,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Intelligenz, also mehr Mana",
+              fxEN="More intellect, so more mana",
             },
             {
               from=46,
@@ -2052,7 +2445,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Segen des Schutzes ist öfter bereit, Segen der Freiheit hält länger",
+              fxEN="Blessing of Protection is ready more often, Blessing of Freedom lasts longer",
             },
             {
               from=48,
@@ -2063,7 +2458,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Gottesschild und verwandte Fähigkeiten sind schneller wieder bereit",
+              fxEN="Divine Shield and related abilities are ready again sooner",
             },
             {
               from=50,
@@ -2074,7 +2471,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Nach erlittenen Treffern blockst du deutlich öfter",
+              fxEN="After taking hits you block much more often",
             },
             {
               from=51,
@@ -2085,7 +2484,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Schutzschild, der 8 Sekunden lang so viel Schaden schluckt wie dein gesamtes Leben",
+              fxEN="A shield that absorbs as much damage as your entire health for 8 seconds",
             },
             {
               from=52,
@@ -2096,7 +2497,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Rüstung von deiner Ausrüstung",
+              fxEN="More armor from your gear",
             },
             {
               from=56,
@@ -2107,7 +2510,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Du kannst richten, ohne dein Siegel zu verlieren",
+              fxEN="You can judge without losing your seal",
             },
             {
               from=57,
@@ -2118,7 +2523,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Hammer der Gerechtigkeit ist schneller wieder bereit",
+              fxEN="Hammer of Justice is ready again sooner",
             },
             {
               from=60,
@@ -2129,12 +2536,22 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Rüstung von deiner Ausrüstung",
+              fxEN="More armor from your gear",
             },
           },
+          nameEN="Holy",
+          roleEN="Healer",
+          capEN="Light's Vigil (new)",
+          m16EN="Oath of Light (new)",
+          funEN="Holy Shock is no longer the capstone - Light's Vigil replaces it.",
+          trapEN={"Expecting Holy Shock as the capstone","Light's Vigil is now the 31-point talent; read the calculator before you plan."},
           alt={
             title="Kampf-Heiliger mit Holy Strike",
             desc="Holy Strike ist grundlegend ab 6 - zusammen mit Seal of Fury entsteht ein Solo-Heiler, der zuschlägt.",
+            titleEN="Battle Holy with Holy Strike",
+            descEN="Holy Strike is baseline from 6 - together with Seal of Fury you get a solo healer who hits back.",
             path={
               {
                 from=10,
@@ -2145,7 +2562,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Treffer unterbrechen deine Heilzauber seltener",
+                fxEN="Hits interrupt your healing spells less often",
               },
               {
                 from=15,
@@ -2156,7 +2575,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heiliges Licht, Lichtblitz und Heiliger Schock heilen kräftiger",
+                fxEN="Holy Light, Flash of Light and Holy Shock heal for more",
               },
               {
                 from=18,
@@ -2167,7 +2588,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Dein Mana regeneriert sich teilweise auch während du zauberst",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=20,
@@ -2178,7 +2601,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Deine nächste Heilung wird garantiert ein Crit - perfekt für Notfälle",
+                fxEN="Your next heal is a guaranteed crit - perfect for emergencies",
               },
               {
                 from=21,
@@ -2189,7 +2614,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Kritische Heilungen schenken dir Mana zurück",
+                fxEN="Critical heals give you mana back",
               },
               {
                 from=25,
@@ -2200,7 +2627,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Ein Verbündeter unter deinem Eid profitiert stark von deinen Heilungen",
+                fxEN="An ally under your oath benefits strongly from your heals",
               },
               {
                 from=26,
@@ -2211,7 +2640,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Kritische Heilungen schenken dir Mana zurück",
+                fxEN="Critical heals give you mana back",
               },
               {
                 from=27,
@@ -2222,7 +2653,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Crits mit Heiligem Schock oder Lichtblitz machen dein nächstes Heiliges Licht schneller",
+                fxEN="Crits with Holy Shock or Flash of Light speed up your next Holy Light",
               },
               {
                 from=29,
@@ -2233,7 +2666,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Weihe, Heiliger Zorn und Exorzismus kosten deutlich weniger Mana",
+                fxEN="Consecration, Holy Wrath and Exorcism cost much less mana",
               },
               {
                 from=30,
@@ -2244,7 +2679,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Sofortzauber, der entweder einen Freund heilt oder einen Feind trifft",
+                fxEN="Instant spell that either heals a friend or strikes a foe",
               },
               {
                 from=31,
@@ -2255,7 +2692,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heiliger Schock trifft Ziele ohne deinen Eid viel öfter kritisch",
+                fxEN="Holy Shock crits much more often on targets without your oath",
               },
               {
                 from=33,
@@ -2266,7 +2705,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Reinigen wird billiger, Exorzismus und Heiliger Zorn sind öfter bereit",
+                fxEN="Cleanse gets cheaper, Exorcism and Holy Wrath are ready more often",
               },
               {
                 from=35,
@@ -2277,7 +2718,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Kritische Heilungen fallen noch größer aus",
+                fxEN="Critical heals become even bigger",
               },
               {
                 from=40,
@@ -2288,7 +2731,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Dein nächster Heiliger Schock ist sofort wieder bereit und heilt die Gruppe mit",
+                fxEN="Your next Holy Shock is ready instantly and heals your group too",
               },
               {
                 from=41,
@@ -2299,7 +2744,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Sofortzauber verbrauchen weniger Mana",
+                fxEN="Instant spells cost less mana",
               },
               {
                 from=46,
@@ -2310,7 +2757,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Du triffst häufiger kritisch (bis +6 %)",
+                fxEN="You crit more often (up to +6%)",
               },
               {
                 from=49,
@@ -2321,7 +2770,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteil ist schneller wieder bereit",
+                fxEN="Judgement is ready again sooner",
               },
               {
                 from=51,
@@ -2332,7 +2783,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Vergeltung",
                 ms=true,
+                treeEN="Retribution",
                 fx="Neues Siegel: Treffer lösen Extra-Heiligschaden aus, besonders gegen betäubte Gegner",
+                fxEN="New seal: hits trigger extra Holy damage, especially against stunned enemies",
               },
               {
                 from=52,
@@ -2343,7 +2796,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Deine Treffer schwächen Stärke und Beweglichkeit des Gegners",
+                fxEN="Your hits weaken the enemy's strength and agility",
               },
               {
                 from=55,
@@ -2354,7 +2809,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+                fxEN="Judgements refund part of your seal's mana",
               },
               {
                 from=56,
@@ -2365,7 +2822,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Vergeltung",
                 ms=true,
+                treeEN="Retribution",
                 fx="Holy Strike trifft härter und frischt deine Richturteile auf",
+                fxEN="Holy Strike hits harder and refreshes your Judgements",
               },
               {
                 from=57,
@@ -2376,7 +2835,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Du läufst schneller",
+                fxEN="You run faster",
               },
               {
                 from=59,
@@ -2387,7 +2848,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+                fxEN="Judgements refund part of your seal's mana",
               },
             },
             dist="31/0/20",
@@ -2398,7 +2861,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Sofortzauber verbrauchen weniger Mana",
+                fxEN="Instant spells cost less mana",
               },
               {
                 en="Conviction",
@@ -2406,7 +2871,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Du triffst häufiger kritisch (bis +6 %)",
+                fxEN="You crit more often (up to +6%)",
               },
               {
                 en="Improved Judgement",
@@ -2414,7 +2881,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Richturteil ist schneller wieder bereit",
+                fxEN="Judgement is ready again sooner",
               },
               {
                 en="Seal of Command",
@@ -2422,7 +2891,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Neues Siegel: Treffer lösen Extra-Heiligschaden aus, besonders gegen betäubte Gegner",
+                fxEN="New seal: hits trigger extra Holy damage, especially against stunned enemies",
               },
               {
                 en="Vindication",
@@ -2430,7 +2901,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Deine Treffer schwächen Stärke und Beweglichkeit des Gegners",
+                fxEN="Your hits weaken the enemy's strength and agility",
               },
               {
                 en="Sanctified Judgement",
@@ -2438,7 +2911,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+                fxEN="Judgements refund part of your seal's mana",
               },
               {
                 en="Sacred Arbiter",
@@ -2446,7 +2921,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Holy Strike trifft härter und frischt deine Richturteile auf",
+                fxEN="Holy Strike hits harder and refreshes your Judgements",
               },
               {
                 en="Pursuit of Justice",
@@ -2454,7 +2931,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Vergeltung",
+                treeEN="Retribution",
                 fx="Du läufst schneller",
+                fxEN="You run faster",
               },
             },
             minus={
@@ -2464,6 +2943,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Guardian's Favor",
@@ -2471,6 +2951,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Sacred Duty",
@@ -2478,6 +2959,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Redoubt",
@@ -2485,6 +2967,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Templar's Bulwark",
@@ -2492,6 +2975,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Toughness",
@@ -2499,6 +2983,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Swift Judgement",
@@ -2506,6 +2991,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
               {
                 en="Improved Hammer of Justice",
@@ -2513,6 +2999,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Schutz",
+                treeEN="Protection",
               },
             },
           },
@@ -2536,7 +3023,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Nach erlittenen Treffern blockst du deutlich öfter",
+              fxEN="After taking hits you block much more often",
             },
             {
               from=15,
@@ -2547,7 +3036,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Du verfehlst seltener (bis +3 % Treffer)",
+              fxEN="You miss less often (up to +3% hit)",
             },
             {
               from=18,
@@ -2558,7 +3049,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Gottesschild und verwandte Fähigkeiten sind schneller wieder bereit",
+              fxEN="Divine Shield and related abilities are ready again sooner",
             },
             {
               from=20,
@@ -2569,7 +3062,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Schutzschild, der 8 Sekunden lang so viel Schaden schluckt wie dein gesamtes Leben",
+              fxEN="A shield that absorbs as much damage as your entire health for 8 seconds",
             },
             {
               from=21,
@@ -2580,7 +3075,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Rüstung von deiner Ausrüstung",
+              fxEN="More armor from your gear",
             },
             {
               from=25,
@@ -2591,7 +3088,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Du kannst richten, ohne dein Siegel zu verlieren",
+              fxEN="You can judge without losing your seal",
             },
             {
               from=26,
@@ -2602,7 +3101,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mit Zorn der Gerechtigkeit nimmst du weniger Schaden",
+              fxEN="With Righteous Fury active you take less damage",
             },
             {
               from=29,
@@ -2613,7 +3114,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Dein Schild schluckt mehr, und Blocks füllen Mana nach",
+              fxEN="Your shield absorbs more, and blocks restore mana",
             },
             {
               from=31,
@@ -2624,7 +3127,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Du blockst viel öfter, und jeder Block brennt den Angreifer mit Heiligschaden",
+              fxEN="You block far more often, and every block burns the attacker with Holy damage",
             },
             {
               from=32,
@@ -2635,7 +3140,9 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
+              fxEN="More defense (+4 per rank): you get hit less often",
             },
             {
               from=35,
@@ -2646,7 +3153,9 @@ TalentKompassData = {
               mx=3,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Holy Strike zieht mehr Aggro und du hältst mehr aus",
+              fxEN="Holy Strike draws more threat and you can take more punishment",
             },
             {
               from=38,
@@ -2657,7 +3166,9 @@ TalentKompassData = {
               mx=2,
               tree="Schutz",
               ms=false,
+              treeEN="Protection",
               fx="Betäubungen und Bezauberungen halten bei dir kürzer",
+              fxEN="Stuns and charms wear off you faster",
             },
             {
               from=40,
@@ -2668,7 +3179,9 @@ TalentKompassData = {
               mx=1,
               tree="Schutz",
               ms=true,
+              treeEN="Protection",
               fx="Holy Strike kommt öfter, löst Heiliger Schild aus und lässt dich sogar Zauber blocken",
+              fxEN="Holy Strike comes more often, triggers Holy Shield and even lets you block spells",
             },
             {
               from=41,
@@ -2679,7 +3192,9 @@ TalentKompassData = {
               mx=5,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Sofortzauber verbrauchen weniger Mana",
+              fxEN="Instant spells cost less mana",
             },
             {
               from=46,
@@ -2690,7 +3205,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Du triffst häufiger kritisch (bis +6 %)",
+              fxEN="You crit more often (up to +6%)",
             },
             {
               from=49,
@@ -2701,7 +3218,9 @@ TalentKompassData = {
               mx=2,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Richturteil ist schneller wieder bereit",
+              fxEN="Judgement is ready again sooner",
             },
             {
               from=51,
@@ -2712,7 +3231,9 @@ TalentKompassData = {
               mx=1,
               tree="Vergeltung",
               ms=true,
+              treeEN="Retribution",
               fx="Neues Siegel: Treffer lösen Extra-Heiligschaden aus, besonders gegen betäubte Gegner",
+              fxEN="New seal: hits trigger extra Holy damage, especially against stunned enemies",
             },
             {
               from=52,
@@ -2723,7 +3244,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Deine Treffer schwächen Stärke und Beweglichkeit des Gegners",
+              fxEN="Your hits weaken the enemy's strength and agility",
             },
             {
               from=55,
@@ -2734,7 +3257,9 @@ TalentKompassData = {
               mx=2,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Du läufst schneller",
+              fxEN="You run faster",
             },
             {
               from=56,
@@ -2745,7 +3270,9 @@ TalentKompassData = {
               mx=1,
               tree="Vergeltung",
               ms=true,
+              treeEN="Retribution",
               fx="Holy Strike trifft härter und frischt deine Richturteile auf",
+              fxEN="Holy Strike hits harder and refreshes your Judgements",
             },
             {
               from=57,
@@ -2756,7 +3283,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+              fxEN="Judgements refund part of your seal's mana",
             },
             {
               from=60,
@@ -2767,12 +3296,22 @@ TalentKompassData = {
               mx=2,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Du läufst schneller",
+              fxEN="You run faster",
             },
           },
+          nameEN="Protection",
+          roleEN="Tank",
+          capEN="Shieldsworn (new)",
+          m16EN="Swift Judgement (new)",
+          funEN="Finally a real raid tank: Seal of Fury, Consecration from 20, Shieldsworn.",
+          trapEN={"Planning around Blessing of Sanctuary","It was removed. Seal of Fury and Consecration are your tanking tools."},
           alt={
             title="Undead-Paladin-Tank",
             desc="Forever erlaubt Untoten-Paladine - ein Verlassener, der Licht als Schild trägt. Rollenspiel-Gold, Talente wie im Standard.",
+            titleEN="Undead Paladin tank",
+            descEN="Forever allows Undead paladins - a Forsaken who carries the Light as a shield. Roleplay gold, talents as in the standard build.",
           },
         },
         {
@@ -2794,7 +3333,9 @@ TalentKompassData = {
               mx=5,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Sofortzauber verbrauchen weniger Mana",
+              fxEN="Instant spells cost less mana",
             },
             {
               from=15,
@@ -2805,7 +3346,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Du triffst häufiger kritisch (bis +6 %)",
+              fxEN="You crit more often (up to +6%)",
             },
             {
               from=18,
@@ -2816,7 +3359,9 @@ TalentKompassData = {
               mx=2,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Richturteil ist schneller wieder bereit",
+              fxEN="Judgement is ready again sooner",
             },
             {
               from=20,
@@ -2827,7 +3372,9 @@ TalentKompassData = {
               mx=1,
               tree="Vergeltung",
               ms=true,
+              treeEN="Retribution",
               fx="Neues Siegel: Treffer lösen Extra-Heiligschaden aus, besonders gegen betäubte Gegner",
+              fxEN="New seal: hits trigger extra Holy damage, especially against stunned enemies",
             },
             {
               from=21,
@@ -2838,7 +3385,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Deine Treffer schwächen Stärke und Beweglichkeit des Gegners",
+              fxEN="Your hits weaken the enemy's strength and agility",
             },
             {
               from=24,
@@ -2849,7 +3398,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+              fxEN="Judgements refund part of your seal's mana",
             },
             {
               from=25,
@@ -2860,7 +3411,9 @@ TalentKompassData = {
               mx=1,
               tree="Vergeltung",
               ms=true,
+              treeEN="Retribution",
               fx="Holy Strike trifft härter und frischt deine Richturteile auf",
+              fxEN="Holy Strike hits harder and refreshes your Judgements",
             },
             {
               from=26,
@@ -2871,7 +3424,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Mit Zweihandwaffe machst du bis zu 6 % mehr Schaden",
+              fxEN="Up to 6% more damage with two-handed weapons",
             },
             {
               from=29,
@@ -2882,7 +3437,9 @@ TalentKompassData = {
               mx=2,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Du läufst schneller",
+              fxEN="You run faster",
             },
             {
               from=30,
@@ -2893,7 +3450,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Jeder Crit steigert deinen Schaden für eine Weile, stapelbar",
+              fxEN="Every crit raises your damage for a while, stacking",
             },
             {
               from=33,
@@ -2904,7 +3463,9 @@ TalentKompassData = {
               mx=3,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+              fxEN="Judgements refund part of your seal's mana",
             },
             {
               from=35,
@@ -2915,7 +3476,9 @@ TalentKompassData = {
               mx=5,
               tree="Vergeltung",
               ms=false,
+              treeEN="Retribution",
               fx="Deine Intelligenz stärkt jetzt auch deinen Zauberschaden",
+              fxEN="Your intellect now boosts your spell damage too",
             },
             {
               from=40,
@@ -2926,7 +3489,9 @@ TalentKompassData = {
               mx=1,
               tree="Vergeltung",
               ms=true,
+              treeEN="Retribution",
               fx="Deine Angriffe laden dein Siegel auf - beim Siegelwechsel entlädt sich alles",
+              fxEN="Your attacks charge up your seal - switching seals unleashes it all",
             },
             {
               from=41,
@@ -2937,7 +3502,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Mehr Stärke für mehr Nahkampfschaden",
+              fxEN="More strength for more melee damage",
             },
             {
               from=46,
@@ -2948,7 +3515,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Siegel und Richturteile verursachen mehr Schaden",
+              fxEN="Seals and Judgements deal more damage",
             },
             {
               from=51,
@@ -2959,7 +3528,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Deine nächste Heilung wird garantiert ein Crit - perfekt für Notfälle",
+              fxEN="Your next heal is a guaranteed crit - perfect for emergencies",
             },
             {
               from=52,
@@ -2970,7 +3541,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Weihe, Heiliger Zorn und Exorzismus kosten deutlich weniger Mana",
+              fxEN="Consecration, Holy Wrath and Exorcism cost much less mana",
             },
             {
               from=54,
@@ -2981,7 +3554,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heiliges Licht, Lichtblitz und Heiliger Schock heilen kräftiger",
+              fxEN="Holy Light, Flash of Light and Holy Shock heal for more",
             },
             {
               from=56,
@@ -2992,7 +3567,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Deine Heilig-Zauber verfehlen seltener",
+              fxEN="Your Holy spells miss less often",
             },
             {
               from=58,
@@ -3003,12 +3580,22 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Treffer unterbrechen deine Heilzauber seltener",
+              fxEN="Hits interrupt your healing spells less often",
             },
           },
+          nameEN="Retribution",
+          roleEN="Melee",
+          capEN="Unsealed Wrath (new)",
+          m16EN="Sacred Arbiter (new)",
+          funEN="Since Judgement no longer consumes your seal, Retribution plays much more smoothly.",
+          trapEN={"Re-applying your seal after Judgement","Judgement no longer consumes seals - the old ritual just costs you time."},
           alt={
             title="Ret mit Weihe-AoE",
             desc="Weihe ist grundlegend ab 20: Vergeltung als AoE-Leveler in Gruppen-Gebieten.",
+            titleEN="Ret with Consecration AoE",
+            descEN="Consecration is baseline from 20: Retribution as an AoE leveler in crowded zones.",
             path={
               {
                 from=10,
@@ -3019,7 +3606,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Sofortzauber verbrauchen weniger Mana",
+                fxEN="Instant spells cost less mana",
               },
               {
                 from=15,
@@ -3030,7 +3619,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Du triffst häufiger kritisch (bis +6 %)",
+                fxEN="You crit more often (up to +6%)",
               },
               {
                 from=18,
@@ -3041,7 +3632,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteil ist schneller wieder bereit",
+                fxEN="Judgement is ready again sooner",
               },
               {
                 from=20,
@@ -3052,7 +3645,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Vergeltung",
                 ms=true,
+                treeEN="Retribution",
                 fx="Neues Siegel: Treffer lösen Extra-Heiligschaden aus, besonders gegen betäubte Gegner",
+                fxEN="New seal: hits trigger extra Holy damage, especially against stunned enemies",
               },
               {
                 from=21,
@@ -3063,7 +3658,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Deine Treffer schwächen Stärke und Beweglichkeit des Gegners",
+                fxEN="Your hits weaken the enemy's strength and agility",
               },
               {
                 from=24,
@@ -3074,7 +3671,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+                fxEN="Judgements refund part of your seal's mana",
               },
               {
                 from=25,
@@ -3085,7 +3684,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Vergeltung",
                 ms=true,
+                treeEN="Retribution",
                 fx="Holy Strike trifft härter und frischt deine Richturteile auf",
+                fxEN="Holy Strike hits harder and refreshes your Judgements",
               },
               {
                 from=26,
@@ -3096,7 +3697,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Mit Zweihandwaffe machst du bis zu 6 % mehr Schaden",
+                fxEN="Up to 6% more damage with two-handed weapons",
               },
               {
                 from=29,
@@ -3107,7 +3710,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Du läufst schneller",
+                fxEN="You run faster",
               },
               {
                 from=30,
@@ -3118,7 +3723,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Jeder Crit steigert deinen Schaden für eine Weile, stapelbar",
+                fxEN="Every crit raises your damage for a while, stacking",
               },
               {
                 from=33,
@@ -3129,7 +3736,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Richturteile geben dir einen Teil des Siegel-Manas zurück",
+                fxEN="Judgements refund part of your seal's mana",
               },
               {
                 from=35,
@@ -3140,7 +3749,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Vergeltung",
                 ms=false,
+                treeEN="Retribution",
                 fx="Deine Intelligenz stärkt jetzt auch deinen Zauberschaden",
+                fxEN="Your intellect now boosts your spell damage too",
               },
               {
                 from=40,
@@ -3151,7 +3762,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Vergeltung",
                 ms=true,
+                treeEN="Retribution",
                 fx="Deine Angriffe laden dein Siegel auf - beim Siegelwechsel entlädt sich alles",
+                fxEN="Your attacks charge up your seal - switching seals unleashes it all",
               },
               {
                 from=41,
@@ -3162,7 +3775,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Mehr Stärke für mehr Nahkampfschaden",
+                fxEN="More strength for more melee damage",
               },
               {
                 from=46,
@@ -3173,7 +3788,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Siegel und Richturteile verursachen mehr Schaden",
+                fxEN="Seals and Judgements deal more damage",
               },
               {
                 from=51,
@@ -3184,7 +3801,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Weihe, Heiliger Zorn und Exorzismus kosten deutlich weniger Mana",
+                fxEN="Consecration, Holy Wrath and Exorcism cost much less mana",
               },
               {
                 from=53,
@@ -3195,7 +3814,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Reinigen wird billiger, Exorzismus und Heiliger Zorn sind öfter bereit",
+                fxEN="Cleanse gets cheaper, Exorcism and Holy Wrath are ready more often",
               },
               {
                 from=55,
@@ -3206,7 +3827,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heiliges Licht, Lichtblitz und Heiliger Schock heilen kräftiger",
+                fxEN="Holy Light, Flash of Light and Holy Shock heal for more",
               },
               {
                 from=56,
@@ -3217,7 +3840,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Deine Heilig-Zauber verfehlen seltener",
+                fxEN="Your Holy spells miss less often",
               },
               {
                 from=58,
@@ -3228,7 +3853,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Treffer unterbrechen deine Heilzauber seltener",
+                fxEN="Hits interrupt your healing spells less often",
               },
             },
             dist="20/0/31",
@@ -3239,7 +3866,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Reinigen wird billiger, Exorzismus und Heiliger Zorn sind öfter bereit",
+                fxEN="Cleanse gets cheaper, Exorcism and Holy Wrath are ready more often",
               },
             },
             minus={
@@ -3249,6 +3878,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Healing Light",
@@ -3256,6 +3886,7 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Heilig",
+                treeEN="Holy",
               },
             },
           },
@@ -3267,6 +3898,10 @@ TalentKompassData = {
       changes={"Gezielter Schuss ist kein Talent mehr: grundlegend ab 20","Fallen teilen sich 30 s Abklingzeit","Pets skalieren mit deiner Ausrüstung, jede Familie hat eine eigene Fähigkeit","Überleben wird zur Nahkampf-Spec"},
       learn={"Pet-Training-Ränge bei Tierausbilder (Bite/Klaue, Knurren), Tier heilen und Tier füttern","Schlangenbiss, Arkaner Schuss, Mehrfachschuss, Aspekt des Falken, Mal des Jägers","Raptorstoß und Mungobiss fürs Nahkampf-Fenster, Totstellen, Eiskältefalle"},
       skip={"Wildtier ängstigen-Ränge (selten gebraucht)","Feuerbrandfalle-Ränge beim Leveln","Aspekt der Wildnis, wenn du keine Naturschaden-Gegner hast"},
+      nameEN="Hunter",
+      changesEN={"Aimed Shot is no longer a talent: baseline from 20","Traps share a 30 s cooldown","Pets scale with your gear, every family has its own ability","Survival becomes a melee spec"},
+      learnEN={"Pet training ranks from the pet trainer (Bite/Claw, Growl), Mend Pet and Feed Pet","Serpent Sting, Arcane Shot, Multi-Shot, Aspect of the Hawk, Hunter's Mark","Raptor Strike and Mongoose Bite for melee range, Feign Death, Freezing Trap"},
+      skipEN={"Scare Beast ranks (rarely needed)","Immolation Trap ranks while leveling","Aspect of the Wild if you don't face nature-damage enemies"},
       specs={
         {
           key="bm",
@@ -3287,7 +3922,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Deine automatischen Angriffe können dich kurz in Schuss-Rausch versetzen",
+              fxEN="Your automatic attacks can send you into a brief shooting frenzy",
             },
             {
               from=15,
@@ -3298,7 +3935,9 @@ TalentKompassData = {
               mx=2,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Du und dein Tier machen etwas mehr Schaden",
+              fxEN="You and your pet deal a little more damage",
             },
             {
               from=17,
@@ -3309,7 +3948,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Dein Tier bekommt mehr Leben und Rüstung",
+              fxEN="Your pet gets more health and armor",
             },
             {
               from=20,
@@ -3320,7 +3961,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Dein Tier ist draußen deutlich schneller",
+              fxEN="Your pet runs much faster outdoors",
             },
             {
               from=21,
@@ -3331,7 +3974,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke machen mehr Schaden",
+              fxEN="Pet and hawk deal more damage",
             },
             {
               from=25,
@@ -3342,7 +3987,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Ruft einen Falken, der auf Gegner herabstößt - bis zu zwei gleichzeitig",
+              fxEN="Calls a hawk that swoops down on enemies - up to two at once",
             },
             {
               from=26,
@@ -3353,7 +4000,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke treffen häufiger kritisch",
+              fxEN="Pet and hawk crit more often",
             },
             {
               from=31,
@@ -3364,7 +4013,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Dein Tier betäubt das Ziel für 3 Sekunden",
+              fxEN="Your pet stuns the target for 3 seconds",
             },
             {
               from=32,
@@ -3375,7 +4026,9 @@ TalentKompassData = {
               mx=2,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Du und dein Tier heilen sich ständig ein bisschen",
+              fxEN="You and your pet constantly heal a little",
             },
             {
               from=34,
@@ -3386,7 +4039,9 @@ TalentKompassData = {
               mx=2,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Dein Tier hat mehr Fokus, du regenerierst Mana auch beim Zaubern",
+              fxEN="Your pet has more focus, you regenerate mana while casting",
             },
             {
               from=35,
@@ -3397,7 +4052,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Crits deines Tiers lassen es eine Weile schneller zuschlagen",
+              fxEN="Your pet's crits make it attack faster for a while",
             },
             {
               from=40,
@@ -3408,7 +4065,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Dein Tier dreht 18 Sekunden lang richtig auf: halber Schaden obendrauf",
+              fxEN="Your pet goes all out for 18 seconds: half again as much damage",
             },
             {
               from=41,
@@ -3419,7 +4078,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Du triffst häufiger kritisch (bis +5 %)",
+              fxEN="You crit more often (up to +5%)",
             },
             {
               from=46,
@@ -3430,7 +4091,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+              fxEN="Part of your intellect becomes attack power",
             },
             {
               from=51,
@@ -3441,7 +4104,9 @@ TalentKompassData = {
               mx=2,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Schnellfeuer ist öfter bereit und stärkt den nächsten Schuss",
+              fxEN="Rapid Fire is ready more often and empowers your next shot",
             },
             {
               from=53,
@@ -3452,7 +4117,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Arkaner Schuss ist schneller wieder bereit",
+              fxEN="Arcane Shot is ready again sooner",
             },
             {
               from=56,
@@ -3463,7 +4130,9 @@ TalentKompassData = {
               mx=1,
               tree="Treffsicherheit",
               ms=true,
+              treeEN="Marksmanship",
               fx="Die ganze Gruppe bekommt mehr Fernkampf-Angriffskraft",
+              fxEN="Your whole group gets more ranged attack power",
             },
             {
               from=57,
@@ -3474,12 +4143,22 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Deine Fernkampf-Crits fallen deutlich größer aus",
+              fxEN="Your ranged crits are much bigger",
             },
           },
+          nameEN="Beast Mastery",
+          roleEN="Ranged · Pet",
+          capEN="Bestial Wrath",
+          m16EN="Summon Hawk (new)",
+          funEN="Pets now scale with your gear - Beast Mastery benefits the most.",
+          trapEN={"Looking for Aimed Shot in Marksmanship","Baseline from 20 - the points go into other talents."},
           alt={
             title="Falken-Jäger",
             desc="Falke beschwören (16) plus Pet-Familien-Fähigkeiten: Zwei Begleiter, zwei Rollen.",
+            titleEN="Hawk Hunter",
+            descEN="Summon Hawk (16) plus pet family abilities: two companions, two roles.",
             path={
               {
                 from=10,
@@ -3490,7 +4169,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Deine automatischen Angriffe können dich kurz in Schuss-Rausch versetzen",
+                fxEN="Your automatic attacks can send you into a brief shooting frenzy",
               },
               {
                 from=15,
@@ -3501,7 +4182,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Du und dein Tier machen etwas mehr Schaden",
+                fxEN="You and your pet deal a little more damage",
               },
               {
                 from=17,
@@ -3512,7 +4195,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Dein Tier bekommt mehr Leben und Rüstung",
+                fxEN="Your pet gets more health and armor",
               },
               {
                 from=20,
@@ -3523,7 +4208,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Tierherrschaft",
                 ms=true,
+                treeEN="Beast Mastery",
                 fx="Dein Tier ist draußen deutlich schneller",
+                fxEN="Your pet runs much faster outdoors",
               },
               {
                 from=21,
@@ -3534,7 +4221,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Tier und Falke machen mehr Schaden",
+                fxEN="Pet and hawk deal more damage",
               },
               {
                 from=25,
@@ -3545,7 +4234,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Tierherrschaft",
                 ms=true,
+                treeEN="Beast Mastery",
                 fx="Ruft einen Falken, der auf Gegner herabstößt - bis zu zwei gleichzeitig",
+                fxEN="Calls a hawk that swoops down on enemies - up to two at once",
               },
               {
                 from=26,
@@ -3556,7 +4247,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Tier und Falke machen mehr Schaden",
+                fxEN="Pet and hawk deal more damage",
               },
               {
                 from=27,
@@ -3567,7 +4260,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Tier und Falke treffen häufiger kritisch",
+                fxEN="Pet and hawk crit more often",
               },
               {
                 from=32,
@@ -3578,7 +4273,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Tierherrschaft",
                 ms=true,
+                treeEN="Beast Mastery",
                 fx="Dein Tier betäubt das Ziel für 3 Sekunden",
+                fxEN="Your pet stuns the target for 3 seconds",
               },
               {
                 from=33,
@@ -3589,7 +4286,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Dein Tier hat mehr Fokus, du regenerierst Mana auch beim Zaubern",
+                fxEN="Your pet has more focus, you regenerate mana while casting",
               },
               {
                 from=35,
@@ -3600,7 +4299,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Crits deines Tiers lassen es eine Weile schneller zuschlagen",
+                fxEN="Your pet's crits make it attack faster for a while",
               },
               {
                 from=40,
@@ -3611,7 +4312,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Tierherrschaft",
                 ms=true,
+                treeEN="Beast Mastery",
                 fx="Dein Tier dreht 18 Sekunden lang richtig auf: halber Schaden obendrauf",
+                fxEN="Your pet goes all out for 18 seconds: half again as much damage",
               },
               {
                 from=41,
@@ -3622,7 +4325,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 from=46,
@@ -3633,7 +4338,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+                fxEN="Part of your intellect becomes attack power",
               },
               {
                 from=51,
@@ -3644,7 +4351,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Schnellfeuer ist öfter bereit und stärkt den nächsten Schuss",
+                fxEN="Rapid Fire is ready more often and empowers your next shot",
               },
               {
                 from=53,
@@ -3655,7 +4364,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Arkaner Schuss ist schneller wieder bereit",
+                fxEN="Arcane Shot is ready again sooner",
               },
               {
                 from=56,
@@ -3666,7 +4377,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Treffsicherheit",
                 ms=true,
+                treeEN="Marksmanship",
                 fx="Die ganze Gruppe bekommt mehr Fernkampf-Angriffskraft",
+                fxEN="Your whole group gets more ranged attack power",
               },
               {
                 from=57,
@@ -3677,7 +4390,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Deine Fernkampf-Crits fallen deutlich größer aus",
+                fxEN="Your ranged crits are much bigger",
               },
             },
             dist="31/20/0",
@@ -3688,7 +4403,9 @@ TalentKompassData = {
                 d=1,
                 t=5,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
                 fx="Tier und Falke machen mehr Schaden",
+                fxEN="Pet and hawk deal more damage",
               },
               {
                 en="Bestial Discipline",
@@ -3696,7 +4413,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
                 fx="Dein Tier hat mehr Fokus, du regenerierst Mana auch beim Zaubern",
+                fxEN="Your pet has more focus, you regenerate mana while casting",
               },
             },
             minus={
@@ -3706,6 +4425,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
             },
           },
@@ -3729,7 +4449,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Du triffst häufiger kritisch (bis +5 %)",
+              fxEN="You crit more often (up to +5%)",
             },
             {
               from=15,
@@ -3740,7 +4462,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+              fxEN="Part of your intellect becomes attack power",
             },
             {
               from=20,
@@ -3751,7 +4475,9 @@ TalentKompassData = {
               mx=2,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Schnellfeuer ist öfter bereit und stärkt den nächsten Schuss",
+              fxEN="Rapid Fire is ready more often and empowers your next shot",
             },
             {
               from=22,
@@ -3762,7 +4488,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Arkaner Schuss ist schneller wieder bereit",
+              fxEN="Arcane Shot is ready again sooner",
             },
             {
               from=25,
@@ -3773,7 +4501,9 @@ TalentKompassData = {
               mx=1,
               tree="Treffsicherheit",
               ms=true,
+              treeEN="Marksmanship",
               fx="Die ganze Gruppe bekommt mehr Fernkampf-Angriffskraft",
+              fxEN="Your whole group gets more ranged attack power",
             },
             {
               from=26,
@@ -3784,7 +4514,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Deine Fernkampf-Crits fallen deutlich größer aus",
+              fxEN="Your ranged crits are much bigger",
             },
             {
               from=31,
@@ -3795,7 +4527,9 @@ TalentKompassData = {
               mx=3,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Mehrfachschuss, Gezielter Schuss und Salve machen mehr Schaden",
+              fxEN="Multi-Shot, Aimed Shot and Volley deal more damage",
             },
             {
               from=34,
@@ -3806,7 +4540,9 @@ TalentKompassData = {
               mx=3,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Schlangenbiss trifft härter, deine anderen Stiche werden besser",
+              fxEN="Serpent Sting hits harder, your other stings get better",
             },
             {
               from=35,
@@ -3817,7 +4553,9 @@ TalentKompassData = {
               mx=5,
               tree="Treffsicherheit",
               ms=false,
+              treeEN="Marksmanship",
               fx="Bis zu 5 % mehr Schaden mit Fernkampfwaffen",
+              fxEN="Up to 5% more damage with ranged weapons",
             },
             {
               from=40,
@@ -3828,7 +4566,9 @@ TalentKompassData = {
               mx=1,
               tree="Treffsicherheit",
               ms=true,
+              treeEN="Marksmanship",
               fx="Mächtiger Schuss, danach drei Schüsse mit 10 m mehr Reichweite",
+              fxEN="A mighty shot, then three shots with 10 yards of extra range",
             },
             {
               from=41,
@@ -3839,7 +4579,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Deine automatischen Angriffe können dich kurz in Schuss-Rausch versetzen",
+              fxEN="Your automatic attacks can send you into a brief shooting frenzy",
             },
             {
               from=46,
@@ -3850,7 +4592,9 @@ TalentKompassData = {
               mx=2,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Du und dein Tier machen etwas mehr Schaden",
+              fxEN="You and your pet deal a little more damage",
             },
             {
               from=48,
@@ -3861,7 +4605,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Dein Tier bekommt mehr Leben und Rüstung",
+              fxEN="Your pet gets more health and armor",
             },
             {
               from=51,
@@ -3872,7 +4618,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke machen mehr Schaden",
+              fxEN="Pet and hawk deal more damage",
             },
             {
               from=56,
@@ -3883,7 +4631,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Ruft einen Falken, der auf Gegner herabstößt - bis zu zwei gleichzeitig",
+              fxEN="Calls a hawk that swoops down on enemies - up to two at once",
             },
             {
               from=57,
@@ -3894,12 +4644,22 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke treffen häufiger kritisch",
+              fxEN="Pet and hawk crit more often",
             },
           },
+          nameEN="Marksmanship",
+          roleEN="Ranged",
+          capEN="Sniper Shot (new)",
+          m16EN="Trueshot Aura",
+          funEN="Lone Wolf lets you play without a pet - the lone sniper.",
+          trapEN={"Keeping your pet despite Lone Wolf","Lone Wolf rewards playing without a pet - make a conscious choice."},
           alt={
             title="Lone-Wolf-Scharfschütze",
             desc="Kein Pet, nur du und Heckenschützenschuss: ein völlig anderes Jäger-Gefühl.",
+            titleEN="Lone Wolf sniper",
+            descEN="No pet, just you and Sniper Shot: a completely different hunter feel.",
             path={
               {
                 from=10,
@@ -3910,7 +4670,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 from=15,
@@ -3921,7 +4683,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+                fxEN="Part of your intellect becomes attack power",
               },
               {
                 from=20,
@@ -3932,7 +4696,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Treffsicherheit",
                 ms=true,
+                treeEN="Marksmanship",
                 fx="Ohne Tier an deiner Seite machst du 15 % mehr Schaden",
+                fxEN="Without a pet at your side you deal 15% more damage",
               },
               {
                 from=21,
@@ -3943,7 +4709,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Schnellfeuer ist öfter bereit und stärkt den nächsten Schuss",
+                fxEN="Rapid Fire is ready more often and empowers your next shot",
               },
               {
                 from=23,
@@ -3954,7 +4722,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Arkaner Schuss ist schneller wieder bereit",
+                fxEN="Arcane Shot is ready again sooner",
               },
               {
                 from=25,
@@ -3965,7 +4735,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Treffsicherheit",
                 ms=true,
+                treeEN="Marksmanship",
                 fx="Die ganze Gruppe bekommt mehr Fernkampf-Angriffskraft",
+                fxEN="Your whole group gets more ranged attack power",
               },
               {
                 from=26,
@@ -3976,7 +4748,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Deine Fernkampf-Crits fallen deutlich größer aus",
+                fxEN="Your ranged crits are much bigger",
               },
               {
                 from=31,
@@ -3987,7 +4761,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Mehrfachschuss, Gezielter Schuss und Salve machen mehr Schaden",
+                fxEN="Multi-Shot, Aimed Shot and Volley deal more damage",
               },
               {
                 from=34,
@@ -3998,7 +4774,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Schlangenbiss trifft härter, deine anderen Stiche werden besser",
+                fxEN="Serpent Sting hits harder, your other stings get better",
               },
               {
                 from=35,
@@ -4009,7 +4787,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Treffsicherheit",
                 ms=false,
+                treeEN="Marksmanship",
                 fx="Bis zu 5 % mehr Schaden mit Fernkampfwaffen",
+                fxEN="Up to 5% more damage with ranged weapons",
               },
               {
                 from=40,
@@ -4020,7 +4800,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Treffsicherheit",
                 ms=true,
+                treeEN="Marksmanship",
                 fx="Mächtiger Schuss, danach drei Schüsse mit 10 m mehr Reichweite",
+                fxEN="A mighty shot, then three shots with 10 yards of extra range",
               },
               {
                 from=41,
@@ -4031,7 +4813,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Mehr Schaden gegen die Kreaturenart, die du gerade verfolgst",
+                fxEN="More damage against the creature type you're tracking",
               },
               {
                 from=46,
@@ -4042,7 +4826,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Mehr maximales Leben (bis +10 %)",
+                fxEN="More maximum health (up to +10%)",
               },
               {
                 from=51,
@@ -4053,7 +4839,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Du triffst öfter und wirst kürzer verlangsamt",
+                fxEN="You hit more often and are slowed for a shorter time",
               },
               {
                 from=54,
@@ -4064,7 +4852,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Überleben",
                 ms=true,
+                treeEN="Survival",
                 fx="10 Sekunden lang weichst du viel öfter aus und parierst mehr",
+                fxEN="For 10 seconds you dodge and parry much more",
               },
               {
                 from=55,
@@ -4075,7 +4865,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Deine Fallen halten länger oder tun mehr weh",
+                fxEN="Your traps last longer or hurt more",
               },
               {
                 from=57,
@@ -4086,7 +4878,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Deine Fallen und Totstellen werden seltener widerstanden",
+                fxEN="Your traps and Feign Death are resisted less often",
               },
               {
                 from=59,
@@ -4097,7 +4891,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Fallen halten Gegner zusätzlich kurz fest",
+                fxEN="Traps also root enemies briefly",
               },
             },
             dist="0/31/20",
@@ -4108,7 +4904,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Treffsicherheit",
+                treeEN="Marksmanship",
                 fx="Ohne Tier an deiner Seite machst du 15 % mehr Schaden",
+                fxEN="Without a pet at your side you deal 15% more damage",
               },
               {
                 en="Improved Tracking",
@@ -4116,7 +4914,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Mehr Schaden gegen die Kreaturenart, die du gerade verfolgst",
+                fxEN="More damage against the creature type you're tracking",
               },
               {
                 en="Survivalist",
@@ -4124,7 +4924,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Mehr maximales Leben (bis +10 %)",
+                fxEN="More maximum health (up to +10%)",
               },
               {
                 en="Surefooted",
@@ -4132,7 +4934,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Du triffst öfter und wirst kürzer verlangsamt",
+                fxEN="You hit more often and are slowed for a shorter time",
               },
               {
                 en="Deterrence",
@@ -4140,7 +4944,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="10 Sekunden lang weichst du viel öfter aus und parierst mehr",
+                fxEN="For 10 seconds you dodge and parry much more",
               },
               {
                 en="Clever Traps",
@@ -4148,7 +4954,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Deine Fallen halten länger oder tun mehr weh",
+                fxEN="Your traps last longer or hurt more",
               },
               {
                 en="Survival Tactics",
@@ -4156,7 +4964,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Deine Fallen und Totstellen werden seltener widerstanden",
+                fxEN="Your traps and Feign Death are resisted less often",
               },
               {
                 en="Entrapment",
@@ -4164,7 +4974,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Fallen halten Gegner zusätzlich kurz fest",
+                fxEN="Traps also root enemies briefly",
               },
             },
             minus={
@@ -4174,6 +4986,7 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Treffsicherheit",
+                treeEN="Marksmanship",
               },
               {
                 en="Deadly Aspects",
@@ -4181,6 +4994,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
               {
                 en="Focused Fire",
@@ -4188,6 +5002,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
               {
                 en="Endurance Training",
@@ -4195,6 +5010,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
               {
                 en="Unleashed Fury",
@@ -4202,6 +5018,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
               {
                 en="Summon Hawk",
@@ -4209,6 +5026,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
               {
                 en="Ferocity",
@@ -4216,6 +5034,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Tierherrschaft",
+                treeEN="Beast Mastery",
               },
             },
           },
@@ -4239,7 +5058,9 @@ TalentKompassData = {
               mx=5,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Mehr Schaden gegen die Kreaturenart, die du gerade verfolgst",
+              fxEN="More damage against the creature type you're tracking",
             },
             {
               from=15,
@@ -4250,7 +5071,9 @@ TalentKompassData = {
               mx=2,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Deine Nahkampf-Fähigkeiten treffen öfter kritisch",
+              fxEN="Your melee abilities crit more often",
             },
             {
               from=17,
@@ -4261,7 +5084,9 @@ TalentKompassData = {
               mx=5,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Mehr maximales Leben (bis +10 %)",
+              fxEN="More maximum health (up to +10%)",
             },
             {
               from=20,
@@ -4272,7 +5097,9 @@ TalentKompassData = {
               mx=3,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Du triffst öfter und wirst kürzer verlangsamt",
+              fxEN="You hit more often and are slowed for a shorter time",
             },
             {
               from=23,
@@ -4283,7 +5110,9 @@ TalentKompassData = {
               mx=1,
               tree="Überleben",
               ms=true,
+              treeEN="Survival",
               fx="10 Sekunden lang weichst du viel öfter aus und parierst mehr",
+              fxEN="For 10 seconds you dodge and parry much more",
             },
             {
               from=24,
@@ -4294,7 +5123,9 @@ TalentKompassData = {
               mx=2,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Deine Fallen halten länger oder tun mehr weh",
+              fxEN="Your traps last longer or hurt more",
             },
             {
               from=25,
@@ -4305,7 +5136,9 @@ TalentKompassData = {
               mx=1,
               tree="Überleben",
               ms=true,
+              treeEN="Survival",
               fx="Konter nach einer Parade - und der Gegner sitzt 5 Sekunden fest",
+              fxEN="Strike back after a parry - and the enemy is rooted for 5 seconds",
             },
             {
               from=26,
@@ -4316,7 +5149,9 @@ TalentKompassData = {
               mx=5,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Nahkampf-Crits tun mehr weh, deine Nebenhand ganz besonders",
+              fxEN="Melee crits hurt more, your off-hand especially",
             },
             {
               from=31,
@@ -4327,7 +5162,9 @@ TalentKompassData = {
               mx=1,
               tree="Überleben",
               ms=true,
+              treeEN="Survival",
               fx="Tritt mit vollem Waffenschaden, danach kurz schneller unterwegs",
+              fxEN="A kick with full weapon damage, then a short burst of speed",
             },
             {
               from=32,
@@ -4338,7 +5175,9 @@ TalentKompassData = {
               mx=2,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Gegen markierte Ziele bekommst du öfter einen Mungobiss geschenkt",
+              fxEN="Against marked targets you get free Mongoose Bites more often",
             },
             {
               from=34,
@@ -4349,7 +5188,9 @@ TalentKompassData = {
               mx=2,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Fallen und Nahkampf werden billiger, Crits geben Mana zurück",
+              fxEN="Traps and melee get cheaper, crits give mana back",
             },
             {
               from=35,
@@ -4360,7 +5201,9 @@ TalentKompassData = {
               mx=5,
               tree="Überleben",
               ms=false,
+              treeEN="Survival",
               fx="Mehr Beweglichkeit (bis +15 %)",
+              fxEN="More agility (up to +15%)",
             },
             {
               from=40,
@@ -4371,7 +5214,9 @@ TalentKompassData = {
               mx=1,
               tree="Überleben",
               ms=true,
+              treeEN="Survival",
               fx="Mungobiss reißt zusätzlich eine blutende Wunde",
+              fxEN="Mongoose Bite also tears a bleeding wound",
             },
             {
               from=41,
@@ -4382,7 +5227,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Deine automatischen Angriffe können dich kurz in Schuss-Rausch versetzen",
+              fxEN="Your automatic attacks can send you into a brief shooting frenzy",
             },
             {
               from=46,
@@ -4393,7 +5240,9 @@ TalentKompassData = {
               mx=2,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Du und dein Tier machen etwas mehr Schaden",
+              fxEN="You and your pet deal a little more damage",
             },
             {
               from=48,
@@ -4404,7 +5253,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Dein Tier bekommt mehr Leben und Rüstung",
+              fxEN="Your pet gets more health and armor",
             },
             {
               from=51,
@@ -4415,7 +5266,9 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke machen mehr Schaden",
+              fxEN="Pet and hawk deal more damage",
             },
             {
               from=56,
@@ -4426,7 +5279,9 @@ TalentKompassData = {
               mx=1,
               tree="Tierherrschaft",
               ms=true,
+              treeEN="Beast Mastery",
               fx="Ruft einen Falken, der auf Gegner herabstößt - bis zu zwei gleichzeitig",
+              fxEN="Calls a hawk that swoops down on enemies - up to two at once",
             },
             {
               from=57,
@@ -4437,12 +5292,22 @@ TalentKompassData = {
               mx=5,
               tree="Tierherrschaft",
               ms=false,
+              treeEN="Beast Mastery",
               fx="Tier und Falke treffen häufiger kritisch",
+              fxEN="Pet and hawk crit more often",
             },
           },
+          nameEN="Survival",
+          roleEN="Melee",
+          capEN="Lacerating Strikes (new)",
+          m16EN="Counterattack (moved)",
+          funEN="Survival is real melee now - the hunter with a spear instead of a bow.",
+          trapEN={"Playing Survival at range","Survival is melee now - an agility melee weapon is a must."},
           alt={
             title="Fallen-Nahkämpfer",
             desc="Einfangen, Falleneffizienz und Disziplin des Überlebenskünstlers statt maximalem Nahkampfschaden: Gegner kommen nie in Ruhe an dich heran.",
+            titleEN="Trap brawler",
+            descEN="Entrapment, Clever Traps and Survivalist's Discipline instead of maximum melee damage: enemies never reach you in peace.",
             path={
               {
                 from=10,
@@ -4453,7 +5318,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Mehr Schaden gegen die Kreaturenart, die du gerade verfolgst",
+                fxEN="More damage against the creature type you're tracking",
               },
               {
                 from=15,
@@ -4464,7 +5331,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Fallen halten Gegner zusätzlich kurz fest",
+                fxEN="Traps also root enemies briefly",
               },
               {
                 from=20,
@@ -4475,7 +5344,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Deine Fallen halten länger oder tun mehr weh",
+                fxEN="Your traps last longer or hurt more",
               },
               {
                 from=22,
@@ -4486,7 +5357,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Du triffst öfter und wirst kürzer verlangsamt",
+                fxEN="You hit more often and are slowed for a shorter time",
               },
               {
                 from=25,
@@ -4497,7 +5370,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Deine Fallen und Totstellen werden seltener widerstanden",
+                fxEN="Your traps and Feign Death are resisted less often",
               },
               {
                 from=27,
@@ -4508,7 +5383,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Überleben",
                 ms=true,
+                treeEN="Survival",
                 fx="Konter nach einer Parade - und der Gegner sitzt 5 Sekunden fest",
+                fxEN="Strike back after a parry - and the enemy is rooted for 5 seconds",
               },
               {
                 from=28,
@@ -4519,7 +5396,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Nahkampf-Crits tun mehr weh, deine Nebenhand ganz besonders",
+                fxEN="Melee crits hurt more, your off-hand especially",
               },
               {
                 from=30,
@@ -4530,7 +5409,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Fallen und Abschreckung sind öfter bereit",
+                fxEN="Traps and Deterrence are ready more often",
               },
               {
                 from=32,
@@ -4541,7 +5422,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Fallen und Nahkampf werden billiger, Crits geben Mana zurück",
+                fxEN="Traps and melee get cheaper, crits give mana back",
               },
               {
                 from=34,
@@ -4552,7 +5435,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Deine Nahkampf-Fähigkeiten treffen öfter kritisch",
+                fxEN="Your melee abilities crit more often",
               },
               {
                 from=35,
@@ -4563,7 +5448,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Überleben",
                 ms=false,
+                treeEN="Survival",
                 fx="Mehr Beweglichkeit (bis +15 %)",
+                fxEN="More agility (up to +15%)",
               },
               {
                 from=40,
@@ -4574,7 +5461,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Überleben",
                 ms=true,
+                treeEN="Survival",
                 fx="Mungobiss reißt zusätzlich eine blutende Wunde",
+                fxEN="Mongoose Bite also tears a bleeding wound",
               },
               {
                 from=41,
@@ -4585,7 +5474,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Deine automatischen Angriffe können dich kurz in Schuss-Rausch versetzen",
+                fxEN="Your automatic attacks can send you into a brief shooting frenzy",
               },
               {
                 from=46,
@@ -4596,7 +5487,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Du und dein Tier machen etwas mehr Schaden",
+                fxEN="You and your pet deal a little more damage",
               },
               {
                 from=48,
@@ -4607,7 +5500,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Dein Tier bekommt mehr Leben und Rüstung",
+                fxEN="Your pet gets more health and armor",
               },
               {
                 from=51,
@@ -4618,7 +5513,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Tier und Falke machen mehr Schaden",
+                fxEN="Pet and hawk deal more damage",
               },
               {
                 from=56,
@@ -4629,7 +5526,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Tierherrschaft",
                 ms=true,
+                treeEN="Beast Mastery",
                 fx="Ruft einen Falken, der auf Gegner herabstößt - bis zu zwei gleichzeitig",
+                fxEN="Calls a hawk that swoops down on enemies - up to two at once",
               },
               {
                 from=57,
@@ -4640,7 +5539,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Tierherrschaft",
                 ms=false,
+                treeEN="Beast Mastery",
                 fx="Tier und Falke treffen häufiger kritisch",
+                fxEN="Pet and hawk crit more often",
               },
             },
             dist="20/0/31",
@@ -4651,7 +5552,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Fallen halten Gegner zusätzlich kurz fest",
+                fxEN="Traps also root enemies briefly",
               },
               {
                 en="Clever Traps",
@@ -4659,7 +5562,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Deine Fallen halten länger oder tun mehr weh",
+                fxEN="Your traps last longer or hurt more",
               },
               {
                 en="Survival Tactics",
@@ -4667,7 +5572,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Deine Fallen und Totstellen werden seltener widerstanden",
+                fxEN="Your traps and Feign Death are resisted less often",
               },
               {
                 en="Survivalist's Discipline",
@@ -4675,7 +5582,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Fallen und Abschreckung sind öfter bereit",
+                fxEN="Traps and Deterrence are ready more often",
               },
               {
                 en="Resourcefulness",
@@ -4683,7 +5592,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
                 fx="Fallen und Nahkampf werden billiger, Crits geben Mana zurück",
+                fxEN="Traps and melee get cheaper, crits give mana back",
               },
             },
             minus={
@@ -4693,6 +5604,7 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Überleben",
+                treeEN="Survival",
               },
               {
                 en="Survivalist",
@@ -4700,6 +5612,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Überleben",
+                treeEN="Survival",
               },
               {
                 en="Deterrence",
@@ -4707,6 +5620,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Überleben",
+                treeEN="Survival",
               },
               {
                 en="Predator's Edge",
@@ -4714,6 +5628,7 @@ TalentKompassData = {
                 d=3,
                 t=2,
                 tree="Überleben",
+                treeEN="Survival",
               },
               {
                 en="Strider Kick",
@@ -4721,6 +5636,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Überleben",
+                treeEN="Survival",
               },
               {
                 en="Expose Prey",
@@ -4728,6 +5644,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Überleben",
+                treeEN="Survival",
               },
             },
           },
@@ -4739,6 +5656,10 @@ TalentKompassData = {
       changes={"Kopfnuss bricht Stealth nicht mehr","Einhand-Äxte erlaubt; Waffen-Spezialisierungen entfernt","Rüstung schwächen entspricht fünf Rüstung zerreißen","Poised (18) und Shank (24) grundlegend","Mord, Thousand Cuts, Quietus entfernt"},
       learn={"Finsterer Stoß, Ausweiden, Zerhäckseln, Tritt, Kopfnuss, Verschwinden, Sprinten, Nierenhieb","Gifte (Quest ab Stufe 20) - Sofort wirkendes Gift und Verkrüppelndes Gift","Meucheln und Hinterhalt nur, wenn du Dolche spielst"},
       skip={"Meucheln und Hinterhalt-Ränge, wenn du Schwerter/Streitkolben nutzt","Erdrosseln-Ränge, außer als Täuschung-Opener","Ablenken, Fallen entdecken (nur in bestimmten Dungeons)","Rüstung schwächen-Ränge, solange kein Raid sie verlangt"},
+      nameEN="Rogue",
+      changesEN={"Sap no longer breaks stealth","One-handed axes allowed; weapon specializations removed","Expose Armor equals five Sunder Armors","Poised (18) and Shank (24) are baseline","Murder, Thousand Cuts, Quietus removed"},
+      learnEN={"Sinister Strike, Eviscerate, Slice and Dice, Kick, Sap, Vanish, Sprint, Kidney Shot","Poisons (quest from level 20) - Instant Poison and Crippling Poison","Backstab and Ambush only if you play daggers"},
+      skipEN={"Backstab and Ambush ranks if you use swords/maces","Garrote ranks, except as a Subtlety opener","Distract, Detect Traps (only in certain dungeons)","Expose Armor ranks unless a raid asks for them"},
       specs={
         {
           key="assa",
@@ -4759,7 +5680,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Du triffst häufiger kritisch - auch mit Giften",
+              fxEN="You crit more often - poisons too",
             },
             {
               from=15,
@@ -4770,7 +5693,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Finisher lassen manchmal einen Combo-Punkt übrig",
+              fxEN="Finishers sometimes leave a combo point behind",
             },
             {
               from=18,
@@ -4781,7 +5706,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Zerhäckseln hält länger an",
+              fxEN="Slice and Dice lasts longer",
             },
             {
               from=20,
@@ -4792,7 +5719,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Crits bestimmter Angriffe richten mehr Schaden an",
+              fxEN="Crits from certain attacks deal more damage",
             },
             {
               from=22,
@@ -4803,7 +5732,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Mehr maximale Energie",
+              fxEN="More maximum energy",
             },
             {
               from=24,
@@ -4814,7 +5745,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Deine Blutungen und Erdrosseln halten länger",
+              fxEN="Your bleeds and Garrote last longer",
             },
             {
               from=25,
@@ -4825,7 +5758,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Dein nächster Angriff wird garantiert kritisch",
+              fxEN="Your next attack is a guaranteed crit",
             },
             {
               from=26,
@@ -4836,7 +5771,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Deine Gifte richten mehr Schaden an",
+              fxEN="Your poisons deal more damage",
             },
             {
               from=31,
@@ -4847,7 +5784,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Finisher können dir eine Ladung Energie zurückgeben",
+              fxEN="Finishers can refund a chunk of energy",
             },
             {
               from=34,
@@ -4858,7 +5797,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Gifte lösen öfter aus und halten länger",
+              fxEN="Poisons proc more often and last longer",
             },
             {
               from=35,
@@ -4869,7 +5810,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Crits deiner Combo-Angriffe bringen einen Combo-Punkt extra",
+              fxEN="Crits from your combo attacks grant an extra combo point",
             },
             {
               from=38,
@@ -4880,7 +5823,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Shank verstärkt deine Gifte für ein paar Sekunden",
+              fxEN="Shank boosts your poisons for a few seconds",
             },
             {
               from=39,
@@ -4891,7 +5836,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Betäubte Gegner nehmen mehr Schaden von dir",
+              fxEN="Stunned enemies take more damage from you",
             },
             {
               from=40,
@@ -4902,7 +5849,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Zustechen mit beiden Waffen: zwei Combo-Punkte, extra stark gegen vergiftete Ziele",
+              fxEN="Stab with both weapons: two combo points, extra strong against poisoned targets",
             },
             {
               from=41,
@@ -4913,7 +5862,9 @@ TalentKompassData = {
               mx=5,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Meucheln, Erdrosseln, Hinterhalt und Verstümmeln machen mehr Schaden",
+              fxEN="Backstab, Garrote, Ambush and Mutilate deal more damage",
             },
             {
               from=46,
@@ -4924,7 +5875,9 @@ TalentKompassData = {
               mx=2,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Fieser Trick und Erdrosseln werden billiger, Erdrosseln geht auch von vorn",
+              fxEN="Cheap Shot and Garrote get cheaper, Garrote works from the front too",
             },
             {
               from=48,
@@ -4935,7 +5888,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Hinterhalt trifft viel öfter kritisch",
+              fxEN="Ambush crits much more often",
             },
             {
               from=51,
@@ -4946,7 +5901,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Deine Eröffnungsangriffe bringen einen Combo-Punkt extra",
+              fxEN="Your openers grant an extra combo point",
             },
             {
               from=54,
@@ -4957,7 +5914,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+              fxEN="You ignore armor, and bleeds hurt more",
             },
             {
               from=56,
@@ -4968,7 +5927,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Schlag, der dich ausweichender macht - danach Hinterhalt auch ohne Verstohlenheit",
+              fxEN="A strike that makes you harder to hit - then Ambush works even without stealth",
             },
             {
               from=57,
@@ -4979,7 +5940,9 @@ TalentKompassData = {
               mx=2,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Verschwinden und Blenden sind schneller wieder bereit",
+              fxEN="Vanish and Blind are ready again sooner",
             },
             {
               from=59,
@@ -4990,7 +5953,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+              fxEN="You ignore armor, and bleeds hurt more",
             },
             {
               from=60,
@@ -5001,12 +5966,22 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Holt dir aus der Distanz zwei Combo-Punkte auf ein Ziel",
+              fxEN="Gives you two combo points on a target from range",
             },
           },
+          nameEN="Assassination",
+          roleEN="Melee",
+          capEN="Mutilate (new)",
+          m16EN="Cold Blood (moved down from 21)",
+          funEN="Mutilate comes to Classic - daggers in both hands, right away.",
+          trapEN={"Looking for Dagger Specialization","Removed. Mutilate still needs two daggers."},
           alt={
             title="Einhand-Axt-Schurke",
             desc="Einhand-Äxte sind jetzt erlaubt - ein Schurke mit Beilen.",
+            titleEN="One-handed axe rogue",
+            descEN="One-handed axes are allowed now - a rogue with hatchets.",
           },
         },
         {
@@ -5028,7 +6003,9 @@ TalentKompassData = {
               mx=3,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Ausweiden haut deutlich mehr raus",
+              fxEN="Eviscerate hits a lot harder",
             },
             {
               from=13,
@@ -5039,7 +6016,9 @@ TalentKompassData = {
               mx=2,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Finsterer Stoß und Blutsturz kosten weniger Energie",
+              fxEN="Sinister Strike and Hemorrhage cost less energy",
             },
             {
               from=15,
@@ -5050,7 +6029,9 @@ TalentKompassData = {
               mx=3,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Du verfehlst seltener",
+              fxEN="You miss less often",
             },
             {
               from=18,
@@ -5061,7 +6042,9 @@ TalentKompassData = {
               mx=3,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Du parierst häufiger",
+              fxEN="You parry more often",
             },
             {
               from=20,
@@ -5072,7 +6055,9 @@ TalentKompassData = {
               mx=2,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Sprinten und Entrinnen sind schneller wieder bereit",
+              fxEN="Sprint and Evasion are ready again sooner",
             },
             {
               from=21,
@@ -5083,7 +6068,9 @@ TalentKompassData = {
               mx=2,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Poised spart dir noch mehr Energie",
+              fxEN="Poised saves you even more energy",
             },
             {
               from=23,
@@ -5094,7 +6081,9 @@ TalentKompassData = {
               mx=5,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Du weichst häufiger aus",
+              fxEN="You dodge more often",
             },
             {
               from=25,
@@ -5105,7 +6094,9 @@ TalentKompassData = {
               mx=1,
               tree="Kampf",
               ms=true,
+              treeEN="Combat",
               fx="Ausweiden wird deutlich billiger",
+              fxEN="Eviscerate gets much cheaper",
             },
             {
               from=26,
@@ -5116,7 +6107,9 @@ TalentKompassData = {
               mx=3,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Finsterer Stoß und Ausweiden machen mehr Schaden",
+              fxEN="Sinister Strike and Eviscerate deal more damage",
             },
             {
               from=29,
@@ -5127,7 +6120,9 @@ TalentKompassData = {
               mx=2,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Gegner parieren seltener und weichen dir seltener aus",
+              fxEN="Enemies parry and dodge you less often",
             },
             {
               from=30,
@@ -5138,7 +6133,9 @@ TalentKompassData = {
               mx=1,
               tree="Kampf",
               ms=true,
+              treeEN="Combat",
               fx="Kurz schneller zuschlagen und dabei ein zweites Ziel mittreffen",
+              fxEN="Strike faster for a short time and hit a second target along the way",
             },
             {
               from=31,
@@ -5149,7 +6146,9 @@ TalentKompassData = {
               mx=2,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Deine Nebenhand trifft massiv härter",
+              fxEN="Your off-hand hits massively harder",
             },
             {
               from=33,
@@ -5160,7 +6159,9 @@ TalentKompassData = {
               mx=5,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Je nach Waffentyp Extra-Angriffe, mehr Crit oder Rüstungsdurchschlag",
+              fxEN="Depending on weapon type: extra attacks, more crit or armor penetration",
             },
             {
               from=35,
@@ -5171,7 +6172,9 @@ TalentKompassData = {
               mx=5,
               tree="Kampf",
               ms=false,
+              treeEN="Combat",
               fx="Shank liefert mehr Energie und ist öfter einsatzbereit",
+              fxEN="Shank gives more energy and is ready more often",
             },
             {
               from=40,
@@ -5182,7 +6185,9 @@ TalentKompassData = {
               mx=1,
               tree="Kampf",
               ms=true,
+              treeEN="Combat",
               fx="15 Sekunden lang füllt sich deine Energie doppelt so schnell",
+              fxEN="For 15 seconds your energy refills twice as fast",
             },
             {
               from=41,
@@ -5193,7 +6198,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Du triffst häufiger kritisch - auch mit Giften",
+              fxEN="You crit more often - poisons too",
             },
             {
               from=46,
@@ -5204,7 +6211,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Finisher lassen manchmal einen Combo-Punkt übrig",
+              fxEN="Finishers sometimes leave a combo point behind",
             },
             {
               from=49,
@@ -5215,7 +6224,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Zerhäckseln hält länger an",
+              fxEN="Slice and Dice lasts longer",
             },
             {
               from=51,
@@ -5226,7 +6237,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Crits bestimmter Angriffe richten mehr Schaden an",
+              fxEN="Crits from certain attacks deal more damage",
             },
             {
               from=53,
@@ -5237,7 +6250,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Mehr maximale Energie",
+              fxEN="More maximum energy",
             },
             {
               from=55,
@@ -5248,7 +6263,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Nach einem Kill trifft dein nächster Angriff viel öfter kritisch",
+              fxEN="After a kill your next attack crits much more often",
             },
             {
               from=56,
@@ -5259,7 +6276,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Dein nächster Angriff wird garantiert kritisch",
+              fxEN="Your next attack is a guaranteed crit",
             },
             {
               from=57,
@@ -5270,12 +6289,22 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Deine Gifte richten mehr Schaden an",
+              fxEN="Your poisons deal more damage",
             },
           },
+          nameEN="Combat",
+          roleEN="Melee",
+          capEN="Adrenaline Rush",
+          m16EN="Flawless Execution (new)",
+          funEN="Without Sword Specialization, Combat depends far less on weapon types.",
+          trapEN={"Planning Sword Specialization","Removed. Flawless Execution (16) is the new core."},
           alt={
             title="Kopfnuss-Stealth-Kampf",
             desc="Kopfnuss bricht Stealth nicht mehr: Kampf-Schurke, der Gruppen ausschaltet und weiterschleicht.",
+            titleEN="Sap-stealth Combat",
+            descEN="Sap no longer breaks stealth: a Combat rogue who takes out groups and keeps sneaking.",
             path={
               {
                 from=10,
@@ -5286,7 +6315,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Ausweiden haut deutlich mehr raus",
+                fxEN="Eviscerate hits a lot harder",
               },
               {
                 from=13,
@@ -5297,7 +6328,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Finsterer Stoß und Blutsturz kosten weniger Energie",
+                fxEN="Sinister Strike and Hemorrhage cost less energy",
               },
               {
                 from=15,
@@ -5308,7 +6341,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du verfehlst seltener",
+                fxEN="You miss less often",
               },
               {
                 from=18,
@@ -5319,7 +6354,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du parierst häufiger",
+                fxEN="You parry more often",
               },
               {
                 from=20,
@@ -5330,7 +6367,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Sprinten und Entrinnen sind schneller wieder bereit",
+                fxEN="Sprint and Evasion are ready again sooner",
               },
               {
                 from=21,
@@ -5341,7 +6380,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Poised spart dir noch mehr Energie",
+                fxEN="Poised saves you even more energy",
               },
               {
                 from=23,
@@ -5352,7 +6393,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 from=25,
@@ -5363,7 +6406,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Kampf",
                 ms=true,
+                treeEN="Combat",
                 fx="Ausweiden wird deutlich billiger",
+                fxEN="Eviscerate gets much cheaper",
               },
               {
                 from=26,
@@ -5374,7 +6419,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Finsterer Stoß und Ausweiden machen mehr Schaden",
+                fxEN="Sinister Strike and Eviscerate deal more damage",
               },
               {
                 from=29,
@@ -5385,7 +6432,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Gegner parieren seltener und weichen dir seltener aus",
+                fxEN="Enemies parry and dodge you less often",
               },
               {
                 from=30,
@@ -5396,7 +6445,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Kampf",
                 ms=true,
+                treeEN="Combat",
                 fx="Kurz schneller zuschlagen und dabei ein zweites Ziel mittreffen",
+                fxEN="Strike faster for a short time and hit a second target along the way",
               },
               {
                 from=31,
@@ -5407,7 +6458,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Deine Nebenhand trifft massiv härter",
+                fxEN="Your off-hand hits massively harder",
               },
               {
                 from=33,
@@ -5418,7 +6471,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Je nach Waffentyp Extra-Angriffe, mehr Crit oder Rüstungsdurchschlag",
+                fxEN="Depending on weapon type: extra attacks, more crit or armor penetration",
               },
               {
                 from=35,
@@ -5429,7 +6484,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Shank liefert mehr Energie und ist öfter einsatzbereit",
+                fxEN="Shank gives more energy and is ready more often",
               },
               {
                 from=40,
@@ -5440,7 +6497,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Kampf",
                 ms=true,
+                treeEN="Combat",
                 fx="15 Sekunden lang füllt sich deine Energie doppelt so schnell",
+                fxEN="For 15 seconds your energy refills twice as fast",
               },
               {
                 from=41,
@@ -5451,7 +6510,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Gegner entdecken dich beim Schleichen schwerer",
+                fxEN="Enemies have a harder time spotting you in stealth",
               },
               {
                 from=44,
@@ -5462,7 +6523,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Meucheln, Erdrosseln, Hinterhalt und Verstümmeln machen mehr Schaden",
+                fxEN="Backstab, Garrote, Ambush and Mutilate deal more damage",
               },
               {
                 from=46,
@@ -5473,7 +6536,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Kopfnuss und Blenden kosten weniger Energie",
+                fxEN="Sap and Blind cost less energy",
               },
               {
                 from=48,
@@ -5484,7 +6549,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Schneller beim Schleichen, Verstohlenheit öfter bereit",
+                fxEN="Faster while stealthed, Stealth ready more often",
               },
               {
                 from=51,
@@ -5495,7 +6562,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Holt dir aus der Distanz zwei Combo-Punkte auf ein Ziel",
+                fxEN="Gives you two combo points on a target from range",
               },
               {
                 from=52,
@@ -5506,7 +6575,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Deine Eröffnungsangriffe bringen einen Combo-Punkt extra",
+                fxEN="Your openers grant an extra combo point",
               },
               {
                 from=55,
@@ -5517,7 +6588,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+                fxEN="You ignore armor, and bleeds hurt more",
               },
               {
                 from=56,
@@ -5528,7 +6601,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Kopfnuss trifft ein zweites Ziel, danach bist du schneller weg",
+                fxEN="Sap hits a second target, then you're faster to get away",
               },
               {
                 from=58,
@@ -5539,7 +6614,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Verschwinden und Blenden sind schneller wieder bereit",
+                fxEN="Vanish and Blind are ready again sooner",
               },
               {
                 from=60,
@@ -5550,7 +6627,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Schlag, der dich ausweichender macht - danach Hinterhalt auch ohne Verstohlenheit",
+                fxEN="A strike that makes you harder to hit - then Ambush works even without stealth",
               },
             },
             dist="0/31/20",
@@ -5561,7 +6640,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Gegner entdecken dich beim Schleichen schwerer",
+                fxEN="Enemies have a harder time spotting you in stealth",
               },
               {
                 en="Opportunity",
@@ -5569,7 +6650,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Meucheln, Erdrosseln, Hinterhalt und Verstümmeln machen mehr Schaden",
+                fxEN="Backstab, Garrote, Ambush and Mutilate deal more damage",
               },
               {
                 en="Dirty Tricks",
@@ -5577,7 +6660,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Kopfnuss und Blenden kosten weniger Energie",
+                fxEN="Sap and Blind cost less energy",
               },
               {
                 en="Camouflage",
@@ -5585,7 +6670,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Schneller beim Schleichen, Verstohlenheit öfter bereit",
+                fxEN="Faster while stealthed, Stealth ready more often",
               },
               {
                 en="Premeditation",
@@ -5593,7 +6680,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Holt dir aus der Distanz zwei Combo-Punkte auf ein Ziel",
+                fxEN="Gives you two combo points on a target from range",
               },
               {
                 en="Initiative",
@@ -5601,7 +6690,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Deine Eröffnungsangriffe bringen einen Combo-Punkt extra",
+                fxEN="Your openers grant an extra combo point",
               },
               {
                 en="Serrated Blades",
@@ -5609,7 +6700,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+                fxEN="You ignore armor, and bleeds hurt more",
               },
               {
                 en="Quick Getaway",
@@ -5617,7 +6710,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Kopfnuss trifft ein zweites Ziel, danach bist du schneller weg",
+                fxEN="Sap hits a second target, then you're faster to get away",
               },
               {
                 en="Elusiveness",
@@ -5625,7 +6720,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Verschwinden und Blenden sind schneller wieder bereit",
+                fxEN="Vanish and Blind are ready again sooner",
               },
               {
                 en="Ghostly Strike",
@@ -5633,7 +6730,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Täuschung",
+                treeEN="Subtlety",
                 fx="Schlag, der dich ausweichender macht - danach Hinterhalt auch ohne Verstohlenheit",
+                fxEN="A strike that makes you harder to hit - then Ambush works even without stealth",
               },
             },
             minus={
@@ -5643,6 +6742,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Ruthlessness",
@@ -5650,6 +6750,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Improved Slice and Dice",
@@ -5657,6 +6758,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Lethality",
@@ -5664,6 +6766,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Vigor",
@@ -5671,6 +6774,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Remorseless Attacks",
@@ -5678,6 +6782,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Cold Blood",
@@ -5685,6 +6790,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Vile Poisons",
@@ -5692,6 +6798,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
             },
           },
@@ -5715,7 +6822,9 @@ TalentKompassData = {
               mx=5,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Meucheln, Erdrosseln, Hinterhalt und Verstümmeln machen mehr Schaden",
+              fxEN="Backstab, Garrote, Ambush and Mutilate deal more damage",
             },
             {
               from=15,
@@ -5726,7 +6835,9 @@ TalentKompassData = {
               mx=2,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Fieser Trick und Erdrosseln werden billiger, Erdrosseln geht auch von vorn",
+              fxEN="Cheap Shot and Garrote get cheaper, Garrote works from the front too",
             },
             {
               from=17,
@@ -5737,7 +6848,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Hinterhalt trifft viel öfter kritisch",
+              fxEN="Ambush crits much more often",
             },
             {
               from=20,
@@ -5748,7 +6861,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Deine Eröffnungsangriffe bringen einen Combo-Punkt extra",
+              fxEN="Your openers grant an extra combo point",
             },
             {
               from=23,
@@ -5759,7 +6874,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Holt dir aus der Distanz zwei Combo-Punkte auf ein Ziel",
+              fxEN="Gives you two combo points on a target from range",
             },
             {
               from=24,
@@ -5770,7 +6887,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+              fxEN="You ignore armor, and bleeds hurt more",
             },
             {
               from=25,
@@ -5781,7 +6900,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Schlag, der dich ausweichender macht - danach Hinterhalt auch ohne Verstohlenheit",
+              fxEN="A strike that makes you harder to hit - then Ambush works even without stealth",
             },
             {
               from=26,
@@ -5792,7 +6913,9 @@ TalentKompassData = {
               mx=2,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Verschwinden und Blenden sind schneller wieder bereit",
+              fxEN="Vanish and Blind are ready again sooner",
             },
             {
               from=28,
@@ -5803,7 +6926,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+              fxEN="You ignore armor, and bleeds hurt more",
             },
             {
               from=30,
@@ -5814,7 +6939,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Kräftiger Schlag, der deine Blutungen verstärkt",
+              fxEN="A heavy strike that boosts your bleeds",
             },
             {
               from=31,
@@ -5825,7 +6952,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Setzt deine anderen Abklingzeiten zurück - zweiter Fluchtversuch",
+              fxEN="Resets your other cooldowns - a second escape attempt",
             },
             {
               from=32,
@@ -5836,7 +6965,9 @@ TalentKompassData = {
               mx=2,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Kopfnuss trifft ein zweites Ziel, danach bist du schneller weg",
+              fxEN="Sap hits a second target, then you're faster to get away",
             },
             {
               from=34,
@@ -5847,7 +6978,9 @@ TalentKompassData = {
               mx=3,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Schneller beim Schleichen, Verstohlenheit öfter bereit",
+              fxEN="Faster while stealthed, Stealth ready more often",
             },
             {
               from=35,
@@ -5858,7 +6991,9 @@ TalentKompassData = {
               mx=5,
               tree="Täuschung",
               ms=false,
+              treeEN="Subtlety",
               fx="Shank kann dir zwei Combo-Punkte bringen; Finisher werden billiger",
+              fxEN="Shank can give you two combo points; finishers get cheaper",
             },
             {
               from=40,
@@ -5869,7 +7004,9 @@ TalentKompassData = {
               mx=1,
               tree="Täuschung",
               ms=true,
+              treeEN="Subtlety",
               fx="Markiert das Ziel: 6 Sekunden später entlädt sich ein Teil deines Schadens noch einmal",
+              fxEN="Marks the target: 6 seconds later part of your damage strikes again",
             },
             {
               from=41,
@@ -5880,7 +7017,9 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Du triffst häufiger kritisch - auch mit Giften",
+              fxEN="You crit more often - poisons too",
             },
             {
               from=46,
@@ -5891,7 +7030,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Finisher lassen manchmal einen Combo-Punkt übrig",
+              fxEN="Finishers sometimes leave a combo point behind",
             },
             {
               from=49,
@@ -5902,7 +7043,9 @@ TalentKompassData = {
               mx=3,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Zerhäckseln hält länger an",
+              fxEN="Slice and Dice lasts longer",
             },
             {
               from=51,
@@ -5913,7 +7056,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Crits bestimmter Angriffe richten mehr Schaden an",
+              fxEN="Crits from certain attacks deal more damage",
             },
             {
               from=53,
@@ -5924,7 +7069,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Mehr maximale Energie",
+              fxEN="More maximum energy",
             },
             {
               from=55,
@@ -5935,7 +7082,9 @@ TalentKompassData = {
               mx=2,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Nach einem Kill trifft dein nächster Angriff viel öfter kritisch",
+              fxEN="After a kill your next attack crits much more often",
             },
             {
               from=56,
@@ -5946,7 +7095,9 @@ TalentKompassData = {
               mx=1,
               tree="Meucheln",
               ms=true,
+              treeEN="Assassination",
               fx="Dein nächster Angriff wird garantiert kritisch",
+              fxEN="Your next attack is a guaranteed crit",
             },
             {
               from=57,
@@ -5957,12 +7108,22 @@ TalentKompassData = {
               mx=5,
               tree="Meucheln",
               ms=false,
+              treeEN="Assassination",
               fx="Deine Gifte richten mehr Schaden an",
+              fxEN="Your poisons deal more damage",
             },
           },
+          nameEN="Subtlety",
+          roleEN="Melee",
+          capEN="Death Mark (new)",
+          m16EN="Ghostly Strike",
+          funEN="Premeditation early in the tree, Death Mark as the capstone: Subtlety becomes a finisher spec.",
+          trapEN={"Expecting Premeditation as the capstone","It now sits in row 3 - Death Mark is the 31-point talent."},
           alt={
             title="Death-Mark-Assassine",
             desc="Zweitbaum Kampf statt Meucheln: Gnadenstoß verstärkt Todesmal, Perfekte Ausführung verbilligt Ausweiden - alles auf einen perfekten Finisher.",
+            titleEN="Death Mark assassin",
+            descEN="Combat as secondary tree instead of Assassination: Coup de Grace boosts Death Mark, Flawless Execution makes Eviscerate cheaper - everything for one perfect finisher.",
             path={
               {
                 from=10,
@@ -5973,7 +7134,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Meucheln, Erdrosseln, Hinterhalt und Verstümmeln machen mehr Schaden",
+                fxEN="Backstab, Garrote, Ambush and Mutilate deal more damage",
               },
               {
                 from=15,
@@ -5984,7 +7147,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Fieser Trick und Erdrosseln werden billiger, Erdrosseln geht auch von vorn",
+                fxEN="Cheap Shot and Garrote get cheaper, Garrote works from the front too",
               },
               {
                 from=17,
@@ -5995,7 +7160,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Hinterhalt trifft viel öfter kritisch",
+                fxEN="Ambush crits much more often",
               },
               {
                 from=20,
@@ -6006,7 +7173,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Deine Eröffnungsangriffe bringen einen Combo-Punkt extra",
+                fxEN="Your openers grant an extra combo point",
               },
               {
                 from=23,
@@ -6017,7 +7186,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Holt dir aus der Distanz zwei Combo-Punkte auf ein Ziel",
+                fxEN="Gives you two combo points on a target from range",
               },
               {
                 from=24,
@@ -6028,7 +7199,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+                fxEN="You ignore armor, and bleeds hurt more",
               },
               {
                 from=25,
@@ -6039,7 +7212,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Schlag, der dich ausweichender macht - danach Hinterhalt auch ohne Verstohlenheit",
+                fxEN="A strike that makes you harder to hit - then Ambush works even without stealth",
               },
               {
                 from=26,
@@ -6050,7 +7225,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Verschwinden und Blenden sind schneller wieder bereit",
+                fxEN="Vanish and Blind are ready again sooner",
               },
               {
                 from=28,
@@ -6061,7 +7238,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Du ignorierst Rüstung, und Blutungen tun mehr weh",
+                fxEN="You ignore armor, and bleeds hurt more",
               },
               {
                 from=30,
@@ -6072,7 +7251,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Kräftiger Schlag, der deine Blutungen verstärkt",
+                fxEN="A heavy strike that boosts your bleeds",
               },
               {
                 from=31,
@@ -6083,7 +7264,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Setzt deine anderen Abklingzeiten zurück - zweiter Fluchtversuch",
+                fxEN="Resets your other cooldowns - a second escape attempt",
               },
               {
                 from=32,
@@ -6094,7 +7277,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Kopfnuss trifft ein zweites Ziel, danach bist du schneller weg",
+                fxEN="Sap hits a second target, then you're faster to get away",
               },
               {
                 from=34,
@@ -6105,7 +7290,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Schneller beim Schleichen, Verstohlenheit öfter bereit",
+                fxEN="Faster while stealthed, Stealth ready more often",
               },
               {
                 from=35,
@@ -6116,7 +7303,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Täuschung",
                 ms=false,
+                treeEN="Subtlety",
                 fx="Shank kann dir zwei Combo-Punkte bringen; Finisher werden billiger",
+                fxEN="Shank can give you two combo points; finishers get cheaper",
               },
               {
                 from=40,
@@ -6127,7 +7316,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Täuschung",
                 ms=true,
+                treeEN="Subtlety",
                 fx="Markiert das Ziel: 6 Sekunden später entlädt sich ein Teil deines Schadens noch einmal",
+                fxEN="Marks the target: 6 seconds later part of your damage strikes again",
               },
               {
                 from=41,
@@ -6138,7 +7329,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Ausweiden haut deutlich mehr raus",
+                fxEN="Eviscerate hits a lot harder",
               },
               {
                 from=44,
@@ -6149,7 +7342,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Finsterer Stoß und Blutsturz kosten weniger Energie",
+                fxEN="Sinister Strike and Hemorrhage cost less energy",
               },
               {
                 from=46,
@@ -6160,7 +7355,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du verfehlst seltener",
+                fxEN="You miss less often",
               },
               {
                 from=49,
@@ -6171,7 +7368,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du parierst häufiger",
+                fxEN="You parry more often",
               },
               {
                 from=51,
@@ -6182,7 +7381,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Poised spart dir noch mehr Energie",
+                fxEN="Poised saves you even more energy",
               },
               {
                 from=53,
@@ -6193,7 +7394,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 from=56,
@@ -6204,7 +7407,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Kampf",
                 ms=true,
+                treeEN="Combat",
                 fx="Ausweiden wird deutlich billiger",
+                fxEN="Eviscerate gets much cheaper",
               },
               {
                 from=57,
@@ -6215,7 +7420,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Finsterer Stoß und Ausweiden machen mehr Schaden",
+                fxEN="Sinister Strike and Eviscerate deal more damage",
               },
               {
                 from=60,
@@ -6226,7 +7433,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Kampf",
                 ms=false,
+                treeEN="Combat",
                 fx="Gegner parieren seltener und weichen dir seltener aus",
+                fxEN="Enemies parry and dodge you less often",
               },
             },
             dist="0/20/31",
@@ -6237,7 +7446,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Ausweiden haut deutlich mehr raus",
+                fxEN="Eviscerate hits a lot harder",
               },
               {
                 en="Efficient Strikes",
@@ -6245,7 +7456,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Finsterer Stoß und Blutsturz kosten weniger Energie",
+                fxEN="Sinister Strike and Hemorrhage cost less energy",
               },
               {
                 en="Precision",
@@ -6253,7 +7466,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Du verfehlst seltener",
+                fxEN="You miss less often",
               },
               {
                 en="Deflection",
@@ -6261,7 +7476,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Du parierst häufiger",
+                fxEN="You parry more often",
               },
               {
                 en="Composure",
@@ -6269,7 +7486,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Poised spart dir noch mehr Energie",
+                fxEN="Poised saves you even more energy",
               },
               {
                 en="Lightning Reflexes",
@@ -6277,7 +7496,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 en="Flawless Execution",
@@ -6285,7 +7506,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Ausweiden wird deutlich billiger",
+                fxEN="Eviscerate gets much cheaper",
               },
               {
                 en="Aggression",
@@ -6293,7 +7516,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Finsterer Stoß und Ausweiden machen mehr Schaden",
+                fxEN="Sinister Strike and Eviscerate deal more damage",
               },
               {
                 en="Weapon Expertise",
@@ -6301,7 +7526,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Kampf",
+                treeEN="Combat",
                 fx="Gegner parieren seltener und weichen dir seltener aus",
+                fxEN="Enemies parry and dodge you less often",
               },
             },
             minus={
@@ -6311,6 +7538,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Ruthlessness",
@@ -6318,6 +7546,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Improved Slice and Dice",
@@ -6325,6 +7554,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Lethality",
@@ -6332,6 +7562,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Vigor",
@@ -6339,6 +7570,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Remorseless Attacks",
@@ -6346,6 +7578,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Cold Blood",
@@ -6353,6 +7586,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
               {
                 en="Vile Poisons",
@@ -6360,6 +7594,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Meucheln",
+                treeEN="Assassination",
               },
             },
           },
@@ -6371,6 +7606,10 @@ TalentKompassData = {
       changes={"Furchtzauberschutz und Verschlingende Seuche für alle Priester ab 20","Schattenwort: Tod ab 32 (kostet 30 % Leben bei Fehlschlag)","Göttlicher Willen grundlegend ab 30","Schattengestalt erlaubt alle Nicht-Heilzauber"},
       learn={"Machtwort: Schild, Erneuerung, Blitzheilung, Heilen/Große Heilung (mehrere Ränge behalten!)","Schattenwort: Schmerz, Gedankenschlag, Machtwort: Seelenstärke, Inneres Feuer","Psychischer Schrei, Verblassen, Magiebannung, Auferstehung"},
       skip={"Geringes Heilen, sobald du Heilen hast","Göttliche Pein-Ränge, wenn du Schatten spielst (Wand statt Göttliche Pein)","Gedankensicht, Gedankenbesänftigung, Untote fesseln-Ränge (situativ)","Heiliges Feuer-Ränge für Schatten"},
+      nameEN="Priest",
+      changesEN={"Fear Ward and Devouring Plague for all priests from 20","Shadow Word: Death from 32 (costs 30% health if it fails)","Divine Spirit baseline from 30","Shadowform allows all non-healing spells"},
+      learnEN={"Power Word: Shield, Renew, Flash Heal, Heal/Greater Heal (keep several ranks!)","Shadow Word: Pain, Mind Blast, Power Word: Fortitude, Inner Fire","Psychic Scream, Fade, Dispel Magic, Resurrection"},
+      skipEN={"Lesser Heal once you have Heal","Smite ranks if you play Shadow (wand instead of Smite)","Mind Vision, Mind Soothe, Shackle Undead ranks (situational)","Holy Fire ranks for Shadow"},
       specs={
         {
           key="disc",
@@ -6391,7 +7630,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber schaden und heilen etwas mehr",
+              fxEN="Instant spells deal and heal a little more",
             },
             {
               from=15,
@@ -6402,7 +7643,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Mehr Intelligenz, also mehr Mana",
+              fxEN="More intellect, so more mana",
             },
             {
               from=20,
@@ -6413,7 +7656,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+              fxEN="Your next spell is free and crits more often",
             },
             {
               from=21,
@@ -6424,7 +7669,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=24,
@@ -6435,7 +7682,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Machtwort: Schild fängt mehr Schaden ab",
+              fxEN="Power Word: Shield absorbs more damage",
             },
             {
               from=25,
@@ -6446,7 +7695,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Machtwort: Schild ist öfter bereit und billiger",
+              fxEN="Power Word: Shield is ready more often and cheaper",
             },
             {
               from=26,
@@ -6457,7 +7708,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Machtwort: Schild fängt mehr Schaden ab",
+              fxEN="Power Word: Shield absorbs more damage",
             },
             {
               from=28,
@@ -6468,7 +7721,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber und Göttliche Pein werden billiger",
+              fxEN="Instant spells and Smite get cheaper",
             },
             {
               from=30,
@@ -6479,7 +7734,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Kanalisierter Lichtstrahl: heilt einen Freund oder trifft einen Feind",
+              fxEN="Channeled beam of light: heals a friend or strikes a foe",
             },
             {
               from=31,
@@ -6490,7 +7747,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Mehr kritische Heilungen auf geschützte Ziele, Geschwächte Seele läuft schneller ab",
+              fxEN="More critical heals on shielded targets, Weakened Soul wears off faster",
             },
             {
               from=35,
@@ -6501,7 +7760,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Kritische Heilungen hinterlassen zusätzlich einen Schutzschild",
+              fxEN="Critical heals also leave a protective shield",
             },
             {
               from=38,
@@ -6512,7 +7773,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber und Göttliche Pein werden billiger",
+              fxEN="Instant spells and Smite get cheaper",
             },
             {
               from=39,
@@ -6523,7 +7786,9 @@ TalentKompassData = {
               mx=2,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Nach einem Crit gegen dich wirst du kaum noch unterbrochen",
+              fxEN="After a crit against you, you're barely interrupted anymore",
             },
             {
               from=40,
@@ -6534,7 +7799,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Pusht ein Ziel 15 Sekunden lang: mehr Schaden und mehr Heilung",
+              fxEN="Pumps up a target for 15 seconds: more damage and more healing",
             },
             {
               from=41,
@@ -6545,7 +7812,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Erneuerung heilt mehr",
+              fxEN="Renew heals for more",
             },
             {
               from=44,
@@ -6556,7 +7825,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber treffen und heilen öfter kritisch",
+              fxEN="Holy spells hit and heal for crits more often",
             },
             {
               from=46,
@@ -6567,7 +7838,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Göttliche Pein, Heiliges Feuer, Heilen und Große Heilung zaubern sich schneller",
+              fxEN="Smite, Holy Fire, Heal and Greater Heal cast faster",
             },
             {
               from=51,
@@ -6578,7 +7851,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Kritische Heilungen härten das Ziel mit zusätzlicher Rüstung",
+              fxEN="Critical heals toughen the target with extra armor",
             },
             {
               from=54,
@@ -6589,7 +7864,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Nach heftigen Treffern heilst du einen Teil davon zurück",
+              fxEN="After heavy hits you heal part of the damage back",
             },
             {
               from=55,
@@ -6600,7 +7877,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber treffen und heilen öfter kritisch",
+              fxEN="Holy spells hit and heal for crits more often",
             },
             {
               from=56,
@@ -6611,7 +7890,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Deine Heilzauber kosten weniger Mana",
+              fxEN="Your healing spells cost less mana",
             },
             {
               from=59,
@@ -6622,7 +7903,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Wenn du andere mit Blitzheilung heilst, heilst du dich zur Hälfte mit",
+              fxEN="Healing others with Flash Heal heals you for half as well",
             },
             {
               from=60,
@@ -6633,12 +7916,22 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber reichen weiter",
+              fxEN="Holy spells reach further",
             },
           },
+          nameEN="Discipline",
+          roleEN="Healer",
+          capEN="Power Infusion",
+          m16EN="Soul Warding",
+          funEN="Penance at 21 and Divine Aegis: Discipline becomes a healing style of its own.",
+          trapEN={"Wanting to talent Divine Spirit","Baseline from 30. Those points are free now."},
           alt={
             title="Sühne-Kampfpriester",
             desc="Sühne ab 21 schlägt auch zu: Disziplin als Solo-Spec mit Schild.",
+            titleEN="Penance battle priest",
+            descEN="Penance from 21 hits too: Discipline as a solo spec with a shield.",
             path={
               {
                 from=10,
@@ -6649,7 +7942,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Göttliche Pein und Sühne treffen Ziele mit deinen DoTs härter",
+                fxEN="Smite and Penance hit targets with your DoTs harder",
               },
               {
                 from=15,
@@ -6660,7 +7955,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Deine Heilig-Zauber verfehlen deutlich seltener",
+                fxEN="Your Holy spells miss far less often",
               },
               {
                 from=18,
@@ -6671,7 +7968,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Mehr Intelligenz, also mehr Mana",
+                fxEN="More intellect, so more mana",
               },
               {
                 from=20,
@@ -6682,7 +7981,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+                fxEN="Your next spell is free and crits more often",
               },
               {
                 from=21,
@@ -6693,7 +7994,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber und Göttliche Pein werden billiger",
+                fxEN="Instant spells and Smite get cheaper",
               },
               {
                 from=24,
@@ -6704,7 +8007,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=25,
@@ -6715,7 +8020,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Machtwort: Schild ist öfter bereit und billiger",
+                fxEN="Power Word: Shield is ready more often and cheaper",
               },
               {
                 from=26,
@@ -6726,7 +8033,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=28,
@@ -6737,7 +8046,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Mehr Intelligenz, also mehr Mana",
+                fxEN="More intellect, so more mana",
               },
               {
                 from=30,
@@ -6748,7 +8059,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Kanalisierter Lichtstrahl: heilt einen Freund oder trifft einen Feind",
+                fxEN="Channeled beam of light: heals a friend or strikes a foe",
               },
               {
                 from=31,
@@ -6759,7 +8072,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Mehr kritische Heilungen auf geschützte Ziele, Geschwächte Seele läuft schneller ab",
+                fxEN="More critical heals on shielded targets, Weakened Soul wears off faster",
               },
               {
                 from=35,
@@ -6770,7 +8085,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Kritische Heilungen hinterlassen zusätzlich einen Schutzschild",
+                fxEN="Critical heals also leave a protective shield",
               },
               {
                 from=38,
@@ -6781,7 +8098,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber schaden und heilen etwas mehr",
+                fxEN="Instant spells deal and heal a little more",
               },
               {
                 from=40,
@@ -6792,7 +8111,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Pusht ein Ziel 15 Sekunden lang: mehr Schaden und mehr Heilung",
+                fxEN="Pumps up a target for 15 seconds: more damage and more healing",
               },
               {
                 from=41,
@@ -6803,7 +8124,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heilig-Zauber treffen und heilen öfter kritisch",
+                fxEN="Holy spells hit and heal for crits more often",
               },
               {
                 from=46,
@@ -6814,7 +8137,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Göttliche Pein, Heiliges Feuer, Heilen und Große Heilung zaubern sich schneller",
+                fxEN="Smite, Holy Fire, Heal and Greater Heal cast faster",
               },
               {
                 from=51,
@@ -6825,7 +8150,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Nach heftigen Treffern heilst du einen Teil davon zurück",
+                fxEN="After heavy hits you heal part of the damage back",
               },
               {
                 from=54,
@@ -6836,7 +8163,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Kritische Heilungen härten das Ziel mit zusätzlicher Rüstung",
+                fxEN="Critical heals toughen the target with extra armor",
               },
               {
                 from=56,
@@ -6847,7 +8176,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Etwas mehr Heiligschaden",
+                fxEN="A bit more Holy damage",
               },
               {
                 from=58,
@@ -6858,7 +8189,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heilig-Zauber reichen weiter",
+                fxEN="Holy spells reach further",
               },
               {
                 from=60,
@@ -6869,7 +8202,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Deine Heilzauber kosten weniger Mana",
+                fxEN="Your healing spells cost less mana",
               },
             },
             dist="31/20/0",
@@ -6880,7 +8215,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Disziplin",
+                treeEN="Discipline",
                 fx="Göttliche Pein und Sühne treffen Ziele mit deinen DoTs härter",
+                fxEN="Smite and Penance hit targets with your DoTs harder",
               },
               {
                 en="Holy Precision",
@@ -6888,7 +8225,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Disziplin",
+                treeEN="Discipline",
                 fx="Deine Heilig-Zauber verfehlen deutlich seltener",
+                fxEN="Your Holy spells miss far less often",
               },
               {
                 en="Holy Specialization",
@@ -6896,7 +8235,9 @@ TalentKompassData = {
                 d=2,
                 t=5,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Heilig-Zauber treffen und heilen öfter kritisch",
+                fxEN="Holy spells hit and heal for crits more often",
               },
               {
                 en="Blessed Recovery",
@@ -6904,7 +8245,9 @@ TalentKompassData = {
                 d=2,
                 t=3,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Nach heftigen Treffern heilst du einen Teil davon zurück",
+                fxEN="After heavy hits you heal part of the damage back",
               },
               {
                 en="Searing Light",
@@ -6912,7 +8255,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Etwas mehr Heiligschaden",
+                fxEN="A bit more Holy damage",
               },
               {
                 en="Holy Reach",
@@ -6920,7 +8265,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Heilig-Zauber reichen weiter",
+                fxEN="Holy spells reach further",
               },
             },
             minus={
@@ -6930,6 +8277,7 @@ TalentKompassData = {
                 d=3,
                 t=2,
                 tree="Disziplin",
+                treeEN="Discipline",
               },
               {
                 en="Mental Strength",
@@ -6937,6 +8285,7 @@ TalentKompassData = {
                 d=1,
                 t=4,
                 tree="Disziplin",
+                treeEN="Discipline",
               },
               {
                 en="Improved Power Word: Shield",
@@ -6944,6 +8293,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Disziplin",
+                treeEN="Discipline",
               },
               {
                 en="Martyrdom",
@@ -6951,6 +8301,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Disziplin",
+                treeEN="Discipline",
               },
               {
                 en="Improved Renew",
@@ -6958,6 +8309,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Inspiration",
@@ -6965,6 +8317,7 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Improved Healing",
@@ -6972,6 +8325,7 @@ TalentKompassData = {
                 d=2,
                 t=1,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Holy Binding",
@@ -6979,6 +8333,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Heilig",
+                treeEN="Holy",
               },
             },
           },
@@ -7002,7 +8357,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Erneuerung heilt mehr",
+              fxEN="Renew heals for more",
             },
             {
               from=13,
@@ -7013,7 +8370,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber treffen und heilen öfter kritisch",
+              fxEN="Holy spells hit and heal for crits more often",
             },
             {
               from=15,
@@ -7024,7 +8383,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Göttliche Pein, Heiliges Feuer, Heilen und Große Heilung zaubern sich schneller",
+              fxEN="Smite, Holy Fire, Heal and Greater Heal cast faster",
             },
             {
               from=20,
@@ -7035,7 +8396,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Kritische Heilungen härten das Ziel mit zusätzlicher Rüstung",
+              fxEN="Critical heals toughen the target with extra armor",
             },
             {
               from=23,
@@ -7046,7 +8409,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber treffen und heilen öfter kritisch",
+              fxEN="Holy spells hit and heal for crits more often",
             },
             {
               from=25,
@@ -7057,7 +8422,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Wenn du andere mit Blitzheilung heilst, heilst du dich zur Hälfte mit",
+              fxEN="Healing others with Flash Heal heals you for half as well",
             },
             {
               from=26,
@@ -7068,7 +8435,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Deine Heilzauber kosten weniger Mana",
+              fxEN="Your healing spells cost less mana",
             },
             {
               from=29,
@@ -7079,7 +8448,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Heilig-Zauber reichen weiter",
+              fxEN="Holy spells reach further",
             },
             {
               from=30,
@@ -7090,7 +8461,9 @@ TalentKompassData = {
               mx=5,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Deine Willenskraft macht deine Heilungen stärker",
+              fxEN="Your spirit makes your heals stronger",
             },
             {
               from=35,
@@ -7101,7 +8474,9 @@ TalentKompassData = {
               mx=3,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Alle Heilungen fallen etwas größer aus",
+              fxEN="All heals are a bit bigger",
             },
             {
               from=38,
@@ -7112,7 +8487,9 @@ TalentKompassData = {
               mx=2,
               tree="Heilig",
               ms=false,
+              treeEN="Holy",
               fx="Wechselst du zwischen Heilzaubern, bekommst du Mana zurück",
+              fxEN="Switching between healing spells gives you mana back",
             },
             {
               from=40,
@@ -7123,7 +8500,9 @@ TalentKompassData = {
               mx=1,
               tree="Heilig",
               ms=true,
+              treeEN="Holy",
               fx="Heilt, sobald das Ziel Schaden nimmt, und springt dann zum Nächsten weiter",
+              fxEN="Heals as soon as the target takes damage, then jumps to the next one",
             },
             {
               from=41,
@@ -7134,7 +8513,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber schaden und heilen etwas mehr",
+              fxEN="Instant spells deal and heal a little more",
             },
             {
               from=46,
@@ -7145,7 +8526,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Mehr Intelligenz, also mehr Mana",
+              fxEN="More intellect, so more mana",
             },
             {
               from=51,
@@ -7156,7 +8539,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+              fxEN="Your next spell is free and crits more often",
             },
             {
               from=52,
@@ -7167,7 +8552,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=55,
@@ -7178,7 +8565,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Machtwort: Schild fängt mehr Schaden ab",
+              fxEN="Power Word: Shield absorbs more damage",
             },
             {
               from=56,
@@ -7189,7 +8578,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Machtwort: Schild ist öfter bereit und billiger",
+              fxEN="Power Word: Shield is ready more often and cheaper",
             },
             {
               from=57,
@@ -7200,7 +8591,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber und Göttliche Pein werden billiger",
+              fxEN="Instant spells and Smite get cheaper",
             },
             {
               from=60,
@@ -7211,12 +8604,22 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Machtwort: Schild fängt mehr Schaden ab",
+              fxEN="Power Word: Shield absorbs more damage",
             },
           },
+          nameEN="Holy",
+          roleEN="Healer",
+          capEN="Prayer of Mending (new)",
+          m16EN="Holy Binding (replaced Binding Heal on Nov 2)",
+          funEN="Lightwell is gone - Prayer of Mending is the new capstone.",
+          trapEN={"Looking for Lightwell","It's no longer the capstone - Prayer of Mending replaces it."},
           alt={
             title="Robuster Binding-Heiler",
             desc="Zauberschutz und Gesegnete Erholung statt Göttlicher Furor, dazu Heilige Bindung: ein Heiler, der selbst viel aushält - ideal für kleine Gruppen.",
+            titleEN="Sturdy Binding healer",
+            descEN="Spell Warding and Blessed Recovery instead of Divine Fury, plus Holy Binding: a healer who takes a beating - great for small groups.",
             path={
               {
                 from=10,
@@ -7227,7 +8630,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Erneuerung heilt mehr",
+                fxEN="Renew heals for more",
               },
               {
                 from=13,
@@ -7238,7 +8643,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heilig-Zauber treffen und heilen öfter kritisch",
+                fxEN="Holy spells hit and heal for crits more often",
               },
               {
                 from=15,
@@ -7249,7 +8656,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Du nimmst weniger Zauberschaden",
+                fxEN="You take less spell damage",
               },
               {
                 from=20,
@@ -7260,7 +8669,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Nach heftigen Treffern heilst du einen Teil davon zurück",
+                fxEN="After heavy hits you heal part of the damage back",
               },
               {
                 from=23,
@@ -7271,7 +8682,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Kritische Heilungen härten das Ziel mit zusätzlicher Rüstung",
+                fxEN="Critical heals toughen the target with extra armor",
               },
               {
                 from=25,
@@ -7282,7 +8695,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Wenn du andere mit Blitzheilung heilst, heilst du dich zur Hälfte mit",
+                fxEN="Healing others with Flash Heal heals you for half as well",
               },
               {
                 from=26,
@@ -7293,7 +8708,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Deine Heilzauber kosten weniger Mana",
+                fxEN="Your healing spells cost less mana",
               },
               {
                 from=29,
@@ -7304,7 +8721,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Heilig-Zauber reichen weiter",
+                fxEN="Holy spells reach further",
               },
               {
                 from=30,
@@ -7315,7 +8734,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Wechselst du zwischen Heilzaubern, bekommst du Mana zurück",
+                fxEN="Switching between healing spells gives you mana back",
               },
               {
                 from=32,
@@ -7326,7 +8747,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Deine Willenskraft macht deine Heilungen stärker",
+                fxEN="Your spirit makes your heals stronger",
               },
               {
                 from=35,
@@ -7337,7 +8760,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Alle Heilungen fallen etwas größer aus",
+                fxEN="All heals are a bit bigger",
               },
               {
                 from=38,
@@ -7348,7 +8773,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Heilig",
                 ms=false,
+                treeEN="Holy",
                 fx="Treffer unterbrechen deine Zauber seltener",
+                fxEN="Hits interrupt your spells less often",
               },
               {
                 from=40,
@@ -7359,7 +8786,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Heilig",
                 ms=true,
+                treeEN="Holy",
                 fx="Heilt, sobald das Ziel Schaden nimmt, und springt dann zum Nächsten weiter",
+                fxEN="Heals as soon as the target takes damage, then jumps to the next one",
               },
               {
                 from=41,
@@ -7370,7 +8799,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber schaden und heilen etwas mehr",
+                fxEN="Instant spells deal and heal a little more",
               },
               {
                 from=46,
@@ -7381,7 +8812,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Mehr Intelligenz, also mehr Mana",
+                fxEN="More intellect, so more mana",
               },
               {
                 from=51,
@@ -7392,7 +8825,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+                fxEN="Your next spell is free and crits more often",
               },
               {
                 from=52,
@@ -7403,7 +8838,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=55,
@@ -7414,7 +8851,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Machtwort: Schild fängt mehr Schaden ab",
+                fxEN="Power Word: Shield absorbs more damage",
               },
               {
                 from=56,
@@ -7425,7 +8864,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Machtwort: Schild ist öfter bereit und billiger",
+                fxEN="Power Word: Shield is ready more often and cheaper",
               },
               {
                 from=57,
@@ -7436,7 +8877,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber und Göttliche Pein werden billiger",
+                fxEN="Instant spells and Smite get cheaper",
               },
               {
                 from=60,
@@ -7447,7 +8890,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Machtwort: Schild fängt mehr Schaden ab",
+                fxEN="Power Word: Shield absorbs more damage",
               },
             },
             dist="20/31/0",
@@ -7458,7 +8903,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Du nimmst weniger Zauberschaden",
+                fxEN="You take less spell damage",
               },
               {
                 en="Blessed Recovery",
@@ -7466,7 +8913,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Nach heftigen Treffern heilst du einen Teil davon zurück",
+                fxEN="After heavy hits you heal part of the damage back",
               },
               {
                 en="Twilight Focus",
@@ -7474,7 +8923,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
                 fx="Treffer unterbrechen deine Zauber seltener",
+                fxEN="Hits interrupt your spells less often",
               },
             },
             minus={
@@ -7484,6 +8935,7 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Divine Fury",
@@ -7491,6 +8943,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Inspiration",
@@ -7498,6 +8951,7 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Heilig",
+                treeEN="Holy",
               },
               {
                 en="Spiritual Guidance",
@@ -7505,6 +8959,7 @@ TalentKompassData = {
                 d=2,
                 t=3,
                 tree="Heilig",
+                treeEN="Holy",
               },
             },
           },
@@ -7528,7 +8983,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Deine Schattenzauber verfehlen seltener",
+              fxEN="Your Shadow spells miss less often",
             },
             {
               from=15,
@@ -7539,7 +8996,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Gedankenschlag ist schneller wieder bereit",
+              fxEN="Mind Blast is ready again sooner",
             },
             {
               from=18,
@@ -7550,7 +9009,9 @@ TalentKompassData = {
               mx=2,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Schattenwort: Schmerz wirkt länger",
+              fxEN="Shadow Word: Pain lasts longer",
             },
             {
               from=20,
@@ -7561,7 +9022,9 @@ TalentKompassData = {
               mx=1,
               tree="Schatten",
               ms=true,
+              treeEN="Shadow",
               fx="Kanalisierter Schattenschaden, der den Gegner stark verlangsamt",
+              fxEN="Channeled Shadow damage that heavily slows the enemy",
             },
             {
               from=21,
@@ -7572,7 +9035,9 @@ TalentKompassData = {
               mx=2,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Gedankenschinden wird mit jedem Tick stärker",
+              fxEN="Mind Flay grows stronger with every tick",
             },
             {
               from=23,
@@ -7583,7 +9048,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Nach einem Kill sprudelt dein Mana doppelt so schnell zurück",
+              fxEN="After a kill your mana flows back twice as fast",
             },
             {
               from=25,
@@ -7594,7 +9061,9 @@ TalentKompassData = {
               mx=1,
               tree="Schatten",
               ms=true,
+              treeEN="Shadow",
               fx="Dein Schattenschaden heilt deine ganze Gruppe",
+              fxEN="Your Shadow damage heals your whole group",
             },
             {
               from=26,
@@ -7605,7 +9074,9 @@ TalentKompassData = {
               mx=3,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Deine Schattenzauber machen das Ziel anfälliger für Schattenschaden",
+              fxEN="Your Shadow spells make the target more vulnerable to Shadow damage",
             },
             {
               from=29,
@@ -7616,7 +9087,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Gedankenschlag ist schneller wieder bereit",
+              fxEN="Mind Blast is ready again sooner",
             },
             {
               from=30,
@@ -7627,7 +9100,9 @@ TalentKompassData = {
               mx=1,
               tree="Schatten",
               ms=true,
+              treeEN="Shadow",
               fx="Lässt den Gegner 5 Sekunden lang verstummen",
+              fxEN="Silences the enemy for 5 seconds",
             },
             {
               from=31,
@@ -7638,7 +9113,9 @@ TalentKompassData = {
               mx=2,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Verschlingende Seuche wird billiger und springt beim Tod des Ziels weiter",
+              fxEN="Devouring Plague gets cheaper and jumps on when the target dies",
             },
             {
               from=33,
@@ -7649,7 +9126,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Gedankenschlag und Gedankenschinden füllen deine Willenskraft auf",
+              fxEN="Mind Blast and Mind Flay replenish your spirit",
             },
             {
               from=35,
@@ -7660,7 +9139,9 @@ TalentKompassData = {
               mx=5,
               tree="Schatten",
               ms=false,
+              treeEN="Shadow",
               fx="Bis zu 10 % mehr Schattenschaden",
+              fxEN="Up to 10% more Shadow damage",
             },
             {
               from=40,
@@ -7671,7 +9152,9 @@ TalentKompassData = {
               mx=1,
               tree="Schatten",
               ms=true,
+              treeEN="Shadow",
               fx="Mehr Schattenschaden, halbe Zauberkosten, weniger körperlicher Schaden - nur keine Heilzauber",
+              fxEN="More Shadow damage, half spell costs, less physical damage taken - but no healing spells",
             },
             {
               from=41,
@@ -7682,7 +9165,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber schaden und heilen etwas mehr",
+              fxEN="Instant spells deal and heal a little more",
             },
             {
               from=46,
@@ -7693,7 +9178,9 @@ TalentKompassData = {
               mx=5,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Mehr Intelligenz, also mehr Mana",
+              fxEN="More intellect, so more mana",
             },
             {
               from=51,
@@ -7704,7 +9191,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+              fxEN="Your next spell is free and crits more often",
             },
             {
               from=52,
@@ -7715,7 +9204,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=55,
@@ -7726,7 +9217,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber und Göttliche Pein werden billiger",
+              fxEN="Instant spells and Smite get cheaper",
             },
             {
               from=56,
@@ -7737,7 +9230,9 @@ TalentKompassData = {
               mx=1,
               tree="Disziplin",
               ms=true,
+              treeEN="Discipline",
               fx="Machtwort: Schild ist öfter bereit und billiger",
+              fxEN="Power Word: Shield is ready more often and cheaper",
             },
             {
               from=57,
@@ -7748,7 +9243,9 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Machtwort: Schild fängt mehr Schaden ab",
+              fxEN="Power Word: Shield absorbs more damage",
             },
             {
               from=60,
@@ -7759,12 +9256,22 @@ TalentKompassData = {
               mx=3,
               tree="Disziplin",
               ms=false,
+              treeEN="Discipline",
               fx="Sofortzauber und Göttliche Pein werden billiger",
+              fxEN="Instant spells and Smite get cheaper",
             },
           },
+          nameEN="Shadow",
+          roleEN="Ranged",
+          capEN="Shadowform",
+          m16EN="Vampiric Embrace (moved)",
+          funEN="Shadowform now allows all non-healing spells - Fear Ward and utility without shifting out.",
+          trapEN={"Leaving Shadowform for utility","No longer needed - only healing spells require shifting out."},
           alt={
             title="Shadow-Word-Death-Duellant",
             desc="SW: Death ab 32 für alle Priester: Schatten-Finisher im PvP, aber 30 % Leben Risiko.",
+            titleEN="Shadow Word: Death duelist",
+            descEN="SW: Death from 32 for all priests: a shadow finisher for PvP, at the risk of 30% health.",
             path={
               {
                 from=10,
@@ -7775,7 +9282,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Deine Schattenzauber verfehlen seltener",
+                fxEN="Your Shadow spells miss less often",
               },
               {
                 from=15,
@@ -7786,7 +9295,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Gedankenschlag ist schneller wieder bereit",
+                fxEN="Mind Blast is ready again sooner",
               },
               {
                 from=18,
@@ -7797,7 +9308,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Schattenwort: Schmerz wirkt länger",
+                fxEN="Shadow Word: Pain lasts longer",
               },
               {
                 from=20,
@@ -7808,7 +9321,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schatten",
                 ms=true,
+                treeEN="Shadow",
                 fx="Kanalisierter Schattenschaden, der den Gegner stark verlangsamt",
+                fxEN="Channeled Shadow damage that heavily slows the enemy",
               },
               {
                 from=21,
@@ -7819,7 +9334,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Gedankenschinden wird mit jedem Tick stärker",
+                fxEN="Mind Flay grows stronger with every tick",
               },
               {
                 from=23,
@@ -7830,7 +9347,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Schattenzauber reichen weiter",
+                fxEN="Shadow spells reach further",
               },
               {
                 from=25,
@@ -7841,7 +9360,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schatten",
                 ms=true,
+                treeEN="Shadow",
                 fx="Dein Schattenschaden heilt deine ganze Gruppe",
+                fxEN="Your Shadow damage heals your whole group",
               },
               {
                 from=26,
@@ -7852,7 +9373,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Deine Schattenzauber machen das Ziel anfälliger für Schattenschaden",
+                fxEN="Your Shadow spells make the target more vulnerable to Shadow damage",
               },
               {
                 from=29,
@@ -7863,7 +9386,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Psychischer Schrei ist schneller wieder bereit",
+                fxEN="Psychic Scream is ready again sooner",
               },
               {
                 from=30,
@@ -7874,7 +9399,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schatten",
                 ms=true,
+                treeEN="Shadow",
                 fx="Lässt den Gegner 5 Sekunden lang verstummen",
+                fxEN="Silences the enemy for 5 seconds",
               },
               {
                 from=31,
@@ -7885,7 +9412,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Gedankenschlag und Gedankenschinden füllen deine Willenskraft auf",
+                fxEN="Mind Blast and Mind Flay replenish your spirit",
               },
               {
                 from=33,
@@ -7896,7 +9425,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Gedankenschlag ist schneller wieder bereit",
+                fxEN="Mind Blast is ready again sooner",
               },
               {
                 from=35,
@@ -7907,7 +9438,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Schattenwort: Tod trifft angeschlagene Gegner öfter kritisch",
+                fxEN="Shadow Word: Death crits wounded enemies more often",
               },
               {
                 from=37,
@@ -7918,7 +9451,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Schatten",
                 ms=false,
+                treeEN="Shadow",
                 fx="Bis zu 10 % mehr Schattenschaden",
+                fxEN="Up to 10% more Shadow damage",
               },
               {
                 from=40,
@@ -7929,7 +9464,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Schatten",
                 ms=true,
+                treeEN="Shadow",
                 fx="Mehr Schattenschaden, halbe Zauberkosten, weniger körperlicher Schaden - nur keine Heilzauber",
+                fxEN="More Shadow damage, half spell costs, less physical damage taken - but no healing spells",
               },
               {
                 from=41,
@@ -7940,7 +9477,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber schaden und heilen etwas mehr",
+                fxEN="Instant spells deal and heal a little more",
               },
               {
                 from=46,
@@ -7951,7 +9490,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Mehr Intelligenz, also mehr Mana",
+                fxEN="More intellect, so more mana",
               },
               {
                 from=51,
@@ -7962,7 +9503,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Dein nächster Zauber ist gratis und trifft öfter kritisch",
+                fxEN="Your next spell is free and crits more often",
               },
               {
                 from=52,
@@ -7973,7 +9516,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=55,
@@ -7984,7 +9529,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber und Göttliche Pein werden billiger",
+                fxEN="Instant spells and Smite get cheaper",
               },
               {
                 from=56,
@@ -7995,7 +9542,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Disziplin",
                 ms=true,
+                treeEN="Discipline",
                 fx="Machtwort: Schild ist öfter bereit und billiger",
+                fxEN="Power Word: Shield is ready more often and cheaper",
               },
               {
                 from=57,
@@ -8006,7 +9555,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Machtwort: Schild fängt mehr Schaden ab",
+                fxEN="Power Word: Shield absorbs more damage",
               },
               {
                 from=60,
@@ -8017,7 +9568,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Disziplin",
                 ms=false,
+                treeEN="Discipline",
                 fx="Sofortzauber und Göttliche Pein werden billiger",
+                fxEN="Instant spells and Smite get cheaper",
               },
             },
             dist="20/0/31",
@@ -8028,7 +9581,9 @@ TalentKompassData = {
                 d=1,
                 t=5,
                 tree="Schatten",
+                treeEN="Shadow",
                 fx="Gedankenschlag ist schneller wieder bereit",
+                fxEN="Mind Blast is ready again sooner",
               },
               {
                 en="Shadow Reach",
@@ -8036,7 +9591,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Schatten",
+                treeEN="Shadow",
                 fx="Schattenzauber reichen weiter",
+                fxEN="Shadow spells reach further",
               },
               {
                 en="Improved Psychic Scream",
@@ -8044,7 +9601,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Schatten",
+                treeEN="Shadow",
                 fx="Psychischer Schrei ist schneller wieder bereit",
+                fxEN="Psychic Scream is ready again sooner",
               },
               {
                 en="Early Demise",
@@ -8052,7 +9611,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Schatten",
+                treeEN="Shadow",
                 fx="Schattenwort: Tod trifft angeschlagene Gegner öfter kritisch",
+                fxEN="Shadow Word: Death crits wounded enemies more often",
               },
             },
             minus={
@@ -8062,6 +9623,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Schatten",
+                treeEN="Shadow",
               },
               {
                 en="Devouring Contagion",
@@ -8069,6 +9631,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Schatten",
+                treeEN="Shadow",
               },
               {
                 en="Darkness",
@@ -8076,6 +9639,7 @@ TalentKompassData = {
                 d=2,
                 t=3,
                 tree="Schatten",
+                treeEN="Shadow",
               },
             },
           },
@@ -8087,6 +9651,10 @@ TalentKompassData = {
       changes={"Totem-Leiste mit Presets; Call of the Elements (20) setzt vier Totems","Buff-Totems halten 5 Minuten, Waffen-Verzauberungen 60 Minuten","Lavaeruption entfernt, Ruf des Donners hinzugefügt, Elementarbeherrschung heißt Blitzbeherrschung","Sturmschlag: 100 % Waffenschaden, 8 s Abklingzeit (10. Nov.)"},
       learn={"Blitzschlag, Erdschock, Flammenschock, Blitzschlagschild","Waffe des Felsbeißers -> ab 30 Waffe des Windzorns (Verstärkung)","Welle der Heilung (mehrere Ränge), Geringe Welle der Heilung, Kettenheilung","Totem der Erdstärke, Totem der luftgleichen Anmut, Totem der Manaquelle, Totem des Windzorns"},
       skip={"Totem der Feuernova-Ränge beim Leveln","Frostschock-Ränge, wenn du nicht kitest","Totem der Steinklaue höhere Ränge","Waffe der Flammenzunge für Zweihand-Verstärkung (Windfury ist besser)"},
+      nameEN="Shaman",
+      changesEN={"Totem bar with presets; Call of the Elements (20) drops four totems","Buff totems last 5 minutes, weapon imbues 60 minutes","Lava Burst removed, Call of Thunder added, Elemental Mastery is now Lightning Mastery","Stormstrike: 100% weapon damage, 8 s cooldown (Nov 10)"},
+      learnEN={"Lightning Bolt, Earth Shock, Flame Shock, Lightning Shield","Rockbiter Weapon -> from 30 Windfury Weapon (Enhancement)","Healing Wave (several ranks), Lesser Healing Wave, Chain Heal","Strength of Earth, Grace of Air, Mana Spring, Windfury Totem"},
+      skipEN={"Fire Nova Totem ranks while leveling","Frost Shock ranks if you don't kite","Stoneclaw Totem higher ranks","Flametongue Weapon for two-handed Enhancement (Windfury is better)"},
       specs={
         {
           key="ele",
@@ -8107,7 +9675,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Schocks und Blitze kosten weniger Mana",
+              fxEN="Shocks and lightning spells cost less mana",
             },
             {
               from=15,
@@ -8118,7 +9688,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Blitzschlag, Kettenblitz und Erdschock machen mehr Schaden",
+              fxEN="Lightning Bolt, Chain Lightning and Earth Shock deal more damage",
             },
             {
               from=20,
@@ -8129,7 +9701,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="Ab und zu kostet dein nächster Zauber gar nichts",
+              fxEN="Every now and then your next spell costs nothing",
             },
             {
               from=21,
@@ -8140,7 +9714,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Blitzschlag und Kettenblitz zaubern sich schneller",
+              fxEN="Lightning Bolt and Chain Lightning cast faster",
             },
             {
               from=24,
@@ -8151,7 +9727,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Feuertotems und Flammenschock brennen heißer",
+              fxEN="Fire totems and Flame Shock burn hotter",
             },
             {
               from=25,
@@ -8162,7 +9740,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="Totem der Erdbindung kann Gegner 5 Sekunden festhalten",
+              fxEN="Earthbind Totem can root enemies for 5 seconds",
             },
             {
               from=26,
@@ -8173,7 +9753,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Treffer unterbrechen deine Blitze seltener",
+              fxEN="Hits interrupt your lightning spells less often",
             },
             {
               from=29,
@@ -8184,7 +9766,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Nach einem Zauber-Crit triffst du im Nahkampf öfter kritisch",
+              fxEN="After a spell crit you crit more often in melee",
             },
             {
               from=30,
@@ -8195,7 +9779,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="Blitzschlag und Kettenblitz treffen öfter kritisch",
+              fxEN="Lightning Bolt and Chain Lightning crit more often",
             },
             {
               from=31,
@@ -8206,7 +9792,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Deine Blitze feuern manchmal eine kostenlose Kopie hinterher",
+              fxEN="Your lightning spells sometimes fire a free copy",
             },
             {
               from=34,
@@ -8217,7 +9805,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Deine Schocks sind schneller wieder bereit",
+              fxEN="Your shocks are ready again sooner",
             },
             {
               from=35,
@@ -8228,7 +9818,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Kritische Zaubertreffer richten viel mehr Schaden an",
+              fxEN="Critical spell hits deal much more damage",
             },
             {
               from=40,
@@ -8239,7 +9831,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="15 Sekunden lang schnellere Blitzschläge, Kettenblitz ohne Wartezeit",
+              fxEN="15 seconds of faster Lightning Bolts, Chain Lightning without cooldown",
             },
             {
               from=41,
@@ -8250,7 +9844,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilzauber werden billiger und verfehlen seltener",
+              fxEN="Healing spells get cheaper and miss less often",
             },
             {
               from=46,
@@ -8261,7 +9857,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=49,
@@ -8272,7 +9870,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Totems kosten weniger Mana",
+              fxEN="Totems cost less mana",
             },
             {
               from=51,
@@ -8283,7 +9883,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Wasserkugeln um dich, die bei Treffern Mana zurückgeben",
+              fxEN="Water orbs around you that restore mana when you're hit",
             },
             {
               from=52,
@@ -8294,7 +9896,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Treffer unterbrechen deine Heilzauber seltener",
+              fxEN="Hits interrupt your healing spells less often",
             },
             {
               from=55,
@@ -8305,7 +9909,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Kritische Heilungen geben dem Ziel zusätzliche Rüstung",
+              fxEN="Critical heals give the target extra armor",
             },
             {
               from=56,
@@ -8316,7 +9922,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Totem, das deiner Gruppe 12 Sekunden lang Mana zurückgibt",
+              fxEN="A totem that gives your group mana back for 12 seconds",
             },
             {
               from=57,
@@ -8327,12 +9935,22 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Deine Heilungen werden öfter kritisch",
+              fxEN="Your heals crit more often",
             },
           },
+          nameEN="Elemental",
+          roleEN="Ranged",
+          capEN="Lightning Mastery (renamed)",
+          m16EN="Earthbound (since Oct 15)",
+          funEN="Elemental focuses on Lightning Bolt and Chain Lightning.",
+          trapEN={"Planning around Lava Burst","Removed. Call of Thunder is new."},
           alt={
             title="Erdgebundener Elementar",
             desc="Erdgebunden (16) mit Totem-Presets - Elementar als Totem-Stratege.",
+            titleEN="Earthbound Elemental",
+            descEN="Earthbound (16) with totem presets - Elemental as a totem strategist.",
             path={
               {
                 from=10,
@@ -8343,7 +9961,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Schocks und Blitze kosten weniger Mana",
+                fxEN="Shocks and lightning spells cost less mana",
               },
               {
                 from=15,
@@ -8354,7 +9974,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Blitzschlag, Kettenblitz und Erdschock machen mehr Schaden",
+                fxEN="Lightning Bolt, Chain Lightning and Earth Shock deal more damage",
               },
               {
                 from=20,
@@ -8365,7 +9987,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Elementar",
                 ms=true,
+                treeEN="Elemental",
                 fx="Ab und zu kostet dein nächster Zauber gar nichts",
+                fxEN="Every now and then your next spell costs nothing",
               },
               {
                 from=21,
@@ -8376,7 +10000,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Blitzschlag und Kettenblitz zaubern sich schneller",
+                fxEN="Lightning Bolt and Chain Lightning cast faster",
               },
               {
                 from=24,
@@ -8387,7 +10013,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Feuertotems und Flammenschock brennen heißer",
+                fxEN="Fire totems and Flame Shock burn hotter",
               },
               {
                 from=25,
@@ -8398,7 +10026,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Elementar",
                 ms=true,
+                treeEN="Elemental",
                 fx="Totem der Erdbindung kann Gegner 5 Sekunden festhalten",
+                fxEN="Earthbind Totem can root enemies for 5 seconds",
               },
               {
                 from=26,
@@ -8409,7 +10039,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Treffer unterbrechen deine Blitze seltener",
+                fxEN="Hits interrupt your lightning spells less often",
               },
               {
                 from=29,
@@ -8420,7 +10052,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Nach einem Zauber-Crit triffst du im Nahkampf öfter kritisch",
+                fxEN="After a spell crit you crit more often in melee",
               },
               {
                 from=30,
@@ -8431,7 +10065,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Elementar",
                 ms=true,
+                treeEN="Elemental",
                 fx="Blitzschlag und Kettenblitz treffen öfter kritisch",
+                fxEN="Lightning Bolt and Chain Lightning crit more often",
               },
               {
                 from=31,
@@ -8442,7 +10078,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Deine Blitze feuern manchmal eine kostenlose Kopie hinterher",
+                fxEN="Your lightning spells sometimes fire a free copy",
               },
               {
                 from=34,
@@ -8453,7 +10091,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Deine Schocks sind schneller wieder bereit",
+                fxEN="Your shocks are ready again sooner",
               },
               {
                 from=35,
@@ -8464,7 +10104,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Elementar",
                 ms=false,
+                treeEN="Elemental",
                 fx="Kritische Zaubertreffer richten viel mehr Schaden an",
+                fxEN="Critical spell hits deal much more damage",
               },
               {
                 from=40,
@@ -8475,7 +10117,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Elementar",
                 ms=true,
+                treeEN="Elemental",
                 fx="15 Sekunden lang schnellere Blitzschläge, Kettenblitz ohne Wartezeit",
+                fxEN="15 seconds of faster Lightning Bolts, Chain Lightning without cooldown",
               },
               {
                 from=41,
@@ -8486,7 +10130,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Steinklauen- und Erdbindungstotem werden kräftiger",
+                fxEN="Stoneclaw and Earthbind Totem get stronger",
               },
               {
                 from=43,
@@ -8497,7 +10143,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 from=46,
@@ -8508,7 +10156,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Schutztotems wirken stärker",
+                fxEN="Your protective totems are more effective",
               },
               {
                 from=48,
@@ -8519,7 +10169,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Blitzschlagschild trifft Angreifer härter",
+                fxEN="Lightning Shield hits attackers harder",
               },
               {
                 from=51,
@@ -8530,7 +10182,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+                fxEN="Shocks and Lightning Shield cost almost half as much",
               },
               {
                 from=52,
@@ -8541,7 +10195,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 from=55,
@@ -8552,7 +10208,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Waffenverzauberungen werden stärker",
+                fxEN="Your weapon imbues get stronger",
               },
               {
                 from=56,
@@ -8563,7 +10221,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+                fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
               },
               {
                 from=57,
@@ -8574,7 +10234,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Mehr Ausdauer, also mehr Leben",
+                fxEN="More stamina, so more health",
               },
             },
             dist="31/20/0",
@@ -8585,7 +10247,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Steinklauen- und Erdbindungstotem werden kräftiger",
+                fxEN="Stoneclaw and Earthbind Totem get stronger",
               },
               {
                 en="Thundering Strikes",
@@ -8593,7 +10257,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 en="Guardian Totems",
@@ -8601,7 +10267,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Deine Schutztotems wirken stärker",
+                fxEN="Your protective totems are more effective",
               },
               {
                 en="Improved Lightning Shield",
@@ -8609,7 +10277,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Blitzschlagschild trifft Angreifer härter",
+                fxEN="Lightning Shield hits attackers harder",
               },
               {
                 en="Shamanistic Focus",
@@ -8617,7 +10287,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+                fxEN="Shocks and Lightning Shield cost almost half as much",
               },
               {
                 en="Anticipation",
@@ -8625,7 +10297,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 en="Elemental Weapons",
@@ -8633,7 +10307,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Deine Waffenverzauberungen werden stärker",
+                fxEN="Your weapon imbues get stronger",
               },
               {
                 en="Stormstrike",
@@ -8641,7 +10317,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+                fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
               },
               {
                 en="Toughness",
@@ -8649,7 +10327,9 @@ TalentKompassData = {
                 d=4,
                 t=4,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Mehr Ausdauer, also mehr Leben",
+                fxEN="More stamina, so more health",
               },
             },
             minus={
@@ -8659,6 +10339,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Mindfulness",
@@ -8666,6 +10347,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Totemic Focus",
@@ -8673,6 +10355,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Water Shield",
@@ -8680,6 +10363,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Healing Focus",
@@ -8687,6 +10371,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Ancestral Healing",
@@ -8694,6 +10379,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Mana Tide Totem",
@@ -8701,6 +10387,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
               {
                 en="Tidal Mastery",
@@ -8708,6 +10395,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
               },
             },
           },
@@ -8731,7 +10419,9 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Du triffst häufiger kritisch (bis +5 %)",
+              fxEN="You crit more often (up to +5%)",
             },
             {
               from=15,
@@ -8742,7 +10432,9 @@ TalentKompassData = {
               mx=3,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+              fxEN="Part of your intellect becomes attack power",
             },
             {
               from=18,
@@ -8753,7 +10445,9 @@ TalentKompassData = {
               mx=3,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Blitzschlagschild trifft Angreifer härter",
+              fxEN="Lightning Shield hits attackers harder",
             },
             {
               from=20,
@@ -8764,7 +10458,9 @@ TalentKompassData = {
               mx=3,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Deine Waffenverzauberungen werden stärker",
+              fxEN="Your weapon imbues get stronger",
             },
             {
               from=23,
@@ -8775,7 +10471,9 @@ TalentKompassData = {
               mx=1,
               tree="Verstärkung",
               ms=true,
+              treeEN="Enhancement",
               fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+              fxEN="Shocks and Lightning Shield cost almost half as much",
             },
             {
               from=24,
@@ -8786,7 +10484,9 @@ TalentKompassData = {
               mx=3,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Du weichst häufiger aus",
+              fxEN="You dodge more often",
             },
             {
               from=25,
@@ -8797,7 +10497,9 @@ TalentKompassData = {
               mx=1,
               tree="Verstärkung",
               ms=true,
+              treeEN="Enhancement",
               fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+              fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
             },
             {
               from=26,
@@ -8808,7 +10510,9 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Ein Crit lässt dich drei Schläge lang deutlich schneller zuschlagen",
+              fxEN="A crit makes your next three swings much faster",
             },
             {
               from=31,
@@ -8819,7 +10523,9 @@ TalentKompassData = {
               mx=2,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Sturmschlag bringt Mana zurück und kann sofort wieder bereit sein",
+              fxEN="Stormstrike returns mana and can be ready again instantly",
             },
             {
               from=33,
@@ -8830,7 +10536,9 @@ TalentKompassData = {
               mx=1,
               tree="Verstärkung",
               ms=true,
+              treeEN="Enhancement",
               fx="Du kannst parieren; die Bedrohung passt sich deiner Waffenverzauberung an",
+              fxEN="You can parry; your threat adapts to your weapon imbue",
             },
             {
               from=34,
@@ -8841,7 +10549,9 @@ TalentKompassData = {
               mx=2,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Deine Intelligenz stärkt Zauberschaden und Heilung",
+              fxEN="Your intellect boosts spell damage and healing",
             },
             {
               from=35,
@@ -8852,7 +10562,9 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Sammelt Ladungen, die deinen nächsten Blitzschlag verstärken",
+              fxEN="Builds up charges that empower your next Lightning Bolt",
             },
             {
               from=40,
@@ -8863,7 +10575,9 @@ TalentKompassData = {
               mx=1,
               tree="Verstärkung",
               ms=true,
+              treeEN="Enhancement",
               fx="25 Sekunden lang schlägst du deutlich schneller zu",
+              fxEN="For 25 seconds you attack much faster",
             },
             {
               from=41,
@@ -8874,7 +10588,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Schocks und Blitze kosten weniger Mana",
+              fxEN="Shocks and lightning spells cost less mana",
             },
             {
               from=46,
@@ -8885,7 +10601,9 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Blitzschlag, Kettenblitz und Erdschock machen mehr Schaden",
+              fxEN="Lightning Bolt, Chain Lightning and Earth Shock deal more damage",
             },
             {
               from=51,
@@ -8896,7 +10614,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="Ab und zu kostet dein nächster Zauber gar nichts",
+              fxEN="Every now and then your next spell costs nothing",
             },
             {
               from=52,
@@ -8907,7 +10627,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Nach einem Zauber-Crit triffst du im Nahkampf öfter kritisch",
+              fxEN="After a spell crit you crit more often in melee",
             },
             {
               from=55,
@@ -8918,7 +10640,9 @@ TalentKompassData = {
               mx=3,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Feuertotems und Flammenschock brennen heißer",
+              fxEN="Fire totems and Flame Shock burn hotter",
             },
             {
               from=56,
@@ -8929,7 +10653,9 @@ TalentKompassData = {
               mx=1,
               tree="Elementar",
               ms=true,
+              treeEN="Elemental",
               fx="Totem der Erdbindung kann Gegner 5 Sekunden festhalten",
+              fxEN="Earthbind Totem can root enemies for 5 seconds",
             },
             {
               from=57,
@@ -8940,12 +10666,22 @@ TalentKompassData = {
               mx=5,
               tree="Elementar",
               ms=false,
+              treeEN="Elemental",
               fx="Deine Schocks sind schneller wieder bereit",
+              fxEN="Your shocks are ready again sooner",
             },
           },
+          nameEN="Enhancement",
+          roleEN="Melee",
+          capEN="Rage of the Farseer (new)",
+          m16EN="Stormstrike (moved down from 31)",
+          funEN="Stormstrike at just 16 points - Enhancement comes together much earlier.",
+          trapEN={"Waiting for Stormstrike until 31","Stormstrike is now at 16 - playable much earlier."},
           alt={
             title="Wasser-Enhancement",
             desc="Zweitbaum Wiederherstellung statt Elementar: Wasserschild, Mana Tide und stärkere Totems - ein Nahkämpfer, dem nie das Mana ausgeht.",
+            titleEN="Water Enhancement",
+            descEN="Restoration as secondary tree instead of Elemental: Water Shield, Mana Tide and stronger totems - a melee who never runs out of mana.",
             path={
               {
                 from=10,
@@ -8956,7 +10692,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 from=15,
@@ -8967,7 +10705,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+                fxEN="Part of your intellect becomes attack power",
               },
               {
                 from=18,
@@ -8978,7 +10718,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Blitzschlagschild trifft Angreifer härter",
+                fxEN="Lightning Shield hits attackers harder",
               },
               {
                 from=20,
@@ -8989,7 +10731,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Waffenverzauberungen werden stärker",
+                fxEN="Your weapon imbues get stronger",
               },
               {
                 from=23,
@@ -9000,7 +10744,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+                fxEN="Shocks and Lightning Shield cost almost half as much",
               },
               {
                 from=24,
@@ -9011,7 +10757,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 from=25,
@@ -9022,7 +10770,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+                fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
               },
               {
                 from=26,
@@ -9033,7 +10783,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Ein Crit lässt dich drei Schläge lang deutlich schneller zuschlagen",
+                fxEN="A crit makes your next three swings much faster",
               },
               {
                 from=31,
@@ -9044,7 +10796,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Sturmschlag bringt Mana zurück und kann sofort wieder bereit sein",
+                fxEN="Stormstrike returns mana and can be ready again instantly",
               },
               {
                 from=33,
@@ -9055,7 +10809,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Du kannst parieren; die Bedrohung passt sich deiner Waffenverzauberung an",
+                fxEN="You can parry; your threat adapts to your weapon imbue",
               },
               {
                 from=34,
@@ -9066,7 +10822,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Intelligenz stärkt Zauberschaden und Heilung",
+                fxEN="Your intellect boosts spell damage and healing",
               },
               {
                 from=35,
@@ -9077,7 +10835,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Sammelt Ladungen, die deinen nächsten Blitzschlag verstärken",
+                fxEN="Builds up charges that empower your next Lightning Bolt",
               },
               {
                 from=40,
@@ -9088,7 +10848,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="25 Sekunden lang schlägst du deutlich schneller zu",
+                fxEN="For 25 seconds you attack much faster",
               },
               {
                 from=41,
@@ -9099,7 +10861,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilzauber werden billiger und verfehlen seltener",
+                fxEN="Healing spells get cheaper and miss less often",
               },
               {
                 from=46,
@@ -9110,7 +10874,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=49,
@@ -9121,7 +10887,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Totems kosten weniger Mana",
+                fxEN="Totems cost less mana",
               },
               {
                 from=51,
@@ -9132,7 +10900,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Wasserkugeln um dich, die bei Treffern Mana zurückgeben",
+                fxEN="Water orbs around you that restore mana when you're hit",
               },
               {
                 from=52,
@@ -9143,7 +10913,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Treffer unterbrechen deine Heilzauber seltener",
+                fxEN="Hits interrupt your healing spells less often",
               },
               {
                 from=55,
@@ -9154,7 +10926,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Kritische Heilungen geben dem Ziel zusätzliche Rüstung",
+                fxEN="Critical heals give the target extra armor",
               },
               {
                 from=56,
@@ -9165,7 +10939,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Totem, das deiner Gruppe 12 Sekunden lang Mana zurückgibt",
+                fxEN="A totem that gives your group mana back for 12 seconds",
               },
               {
                 from=57,
@@ -9176,7 +10952,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Manaquelle- und Heilungsflut-Totem wirken stärker",
+                fxEN="Mana Spring and Healing Stream Totem are more effective",
               },
             },
             dist="0/31/20",
@@ -9187,7 +10965,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Heilzauber werden billiger und verfehlen seltener",
+                fxEN="Healing spells get cheaper and miss less often",
               },
               {
                 en="Mindfulness",
@@ -9195,7 +10975,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 en="Totemic Focus",
@@ -9203,7 +10985,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Totems kosten weniger Mana",
+                fxEN="Totems cost less mana",
               },
               {
                 en="Water Shield",
@@ -9211,7 +10995,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Wasserkugeln um dich, die bei Treffern Mana zurückgeben",
+                fxEN="Water orbs around you that restore mana when you're hit",
               },
               {
                 en="Healing Focus",
@@ -9219,7 +11005,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Treffer unterbrechen deine Heilzauber seltener",
+                fxEN="Hits interrupt your healing spells less often",
               },
               {
                 en="Ancestral Healing",
@@ -9227,7 +11015,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Kritische Heilungen geben dem Ziel zusätzliche Rüstung",
+                fxEN="Critical heals give the target extra armor",
               },
               {
                 en="Mana Tide Totem",
@@ -9235,7 +11025,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Totem, das deiner Gruppe 12 Sekunden lang Mana zurückgibt",
+                fxEN="A totem that gives your group mana back for 12 seconds",
               },
               {
                 en="Restorative Totems",
@@ -9243,7 +11035,9 @@ TalentKompassData = {
                 d=4,
                 t=4,
                 tree="Wiederherstellung",
+                treeEN="Restoration",
                 fx="Manaquelle- und Heilungsflut-Totem wirken stärker",
+                fxEN="Mana Spring and Healing Stream Totem are more effective",
               },
             },
             minus={
@@ -9253,6 +11047,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Concussion",
@@ -9260,6 +11055,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Elemental Focus",
@@ -9267,6 +11063,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Elemental Devastation",
@@ -9274,6 +11071,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Call of Flame",
@@ -9281,6 +11079,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Earthbound",
@@ -9288,6 +11087,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
               {
                 en="Reverberation",
@@ -9295,6 +11095,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Elementar",
+                treeEN="Elemental",
               },
             },
           },
@@ -9318,7 +11119,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Welle der Heilung zaubert sich schneller",
+              fxEN="Healing Wave casts faster",
             },
             {
               from=15,
@@ -9329,7 +11132,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilzauber werden billiger und verfehlen seltener",
+              fxEN="Healing spells get cheaper and miss less often",
             },
             {
               from=20,
@@ -9340,7 +11145,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Wasserkugeln um dich, die bei Treffern Mana zurückgeben",
+              fxEN="Water orbs around you that restore mana when you're hit",
             },
             {
               from=21,
@@ -9351,7 +11158,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Treffer unterbrechen deine Heilzauber seltener",
+              fxEN="Hits interrupt your healing spells less often",
             },
             {
               from=24,
@@ -9362,7 +11171,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Kritische Heilungen geben dem Ziel zusätzliche Rüstung",
+              fxEN="Critical heals give the target extra armor",
             },
             {
               from=25,
@@ -9373,7 +11184,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Totem, das deiner Gruppe 12 Sekunden lang Mana zurückgibt",
+              fxEN="A totem that gives your group mana back for 12 seconds",
             },
             {
               from=26,
@@ -9384,7 +11197,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Deine Heilungen werden öfter kritisch",
+              fxEN="Your heals crit more often",
             },
             {
               from=31,
@@ -9395,7 +11210,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Dein nächster Naturzauber geht sofort",
+              fxEN="Your next Nature spell is instant",
             },
             {
               from=32,
@@ -9406,7 +11223,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Welle der Heilung heilt mehr",
+              fxEN="Healing Wave heals for more",
             },
             {
               from=35,
@@ -9417,7 +11236,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=40,
@@ -9428,7 +11249,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Sofortige Heilung über Zeit, die eine folgende Kettenheilung verstärkt",
+              fxEN="Instant heal over time that empowers a following Chain Heal",
             },
             {
               from=41,
@@ -9439,7 +11262,9 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Mehr Intelligenz, also mehr Mana",
+              fxEN="More intellect, so more mana",
             },
             {
               from=46,
@@ -9450,7 +11275,9 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Du triffst häufiger kritisch (bis +5 %)",
+              fxEN="You crit more often (up to +5%)",
             },
             {
               from=51,
@@ -9461,7 +11288,9 @@ TalentKompassData = {
               mx=1,
               tree="Verstärkung",
               ms=true,
+              treeEN="Enhancement",
               fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+              fxEN="Shocks and Lightning Shield cost almost half as much",
             },
             {
               from=52,
@@ -9472,7 +11301,9 @@ TalentKompassData = {
               mx=2,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Deine Schutztotems wirken stärker",
+              fxEN="Your protective totems are more effective",
             },
             {
               from=54,
@@ -9483,7 +11314,9 @@ TalentKompassData = {
               mx=3,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Du weichst häufiger aus",
+              fxEN="You dodge more often",
             },
             {
               from=56,
@@ -9494,12 +11327,22 @@ TalentKompassData = {
               mx=5,
               tree="Verstärkung",
               ms=false,
+              treeEN="Enhancement",
               fx="Mehr Ausdauer, also mehr Leben",
+              fxEN="More stamina, so more health",
             },
           },
+          nameEN="Restoration",
+          roleEN="Healer",
+          capEN="Riptide (new)",
+          m16EN="Mana Tide Totem (moved down from 31)",
+          funEN="Riptide and Mana Tide earlier: Restoration becomes more mobile.",
+          trapEN={"Expecting Mana Tide as the 31-point talent","It's now at 16; Riptide is the capstone."},
           alt={
             title="Springflut-Kampfschamane",
             desc="Springflut plus Verstärkungs-Punkte: Heilschamane für Solo-Inhalte.",
+            titleEN="Riptide battle shaman",
+            descEN="Riptide plus Enhancement points: a healing shaman for solo content.",
             path={
               {
                 from=10,
@@ -9510,7 +11353,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Welle der Heilung zaubert sich schneller",
+                fxEN="Healing Wave casts faster",
               },
               {
                 from=15,
@@ -9521,7 +11366,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilzauber werden billiger und verfehlen seltener",
+                fxEN="Healing spells get cheaper and miss less often",
               },
               {
                 from=20,
@@ -9532,7 +11379,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Wasserkugeln um dich, die bei Treffern Mana zurückgeben",
+                fxEN="Water orbs around you that restore mana when you're hit",
               },
               {
                 from=21,
@@ -9543,7 +11392,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Treffer unterbrechen deine Heilzauber seltener",
+                fxEN="Hits interrupt your healing spells less often",
               },
               {
                 from=24,
@@ -9554,7 +11405,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Kritische Heilungen geben dem Ziel zusätzliche Rüstung",
+                fxEN="Critical heals give the target extra armor",
               },
               {
                 from=25,
@@ -9565,7 +11418,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Totem, das deiner Gruppe 12 Sekunden lang Mana zurückgibt",
+                fxEN="A totem that gives your group mana back for 12 seconds",
               },
               {
                 from=26,
@@ -9576,7 +11431,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Deine Heilungen werden öfter kritisch",
+                fxEN="Your heals crit more often",
               },
               {
                 from=31,
@@ -9587,7 +11444,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Dein nächster Naturzauber geht sofort",
+                fxEN="Your next Nature spell is instant",
               },
               {
                 from=32,
@@ -9598,7 +11457,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Welle der Heilung heilt mehr",
+                fxEN="Healing Wave heals for more",
               },
               {
                 from=35,
@@ -9609,7 +11470,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=40,
@@ -9620,7 +11483,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Sofortige Heilung über Zeit, die eine folgende Kettenheilung verstärkt",
+                fxEN="Instant heal over time that empowers a following Chain Heal",
               },
               {
                 from=41,
@@ -9631,7 +11496,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du triffst häufiger kritisch (bis +5 %)",
+                fxEN="You crit more often (up to +5%)",
               },
               {
                 from=46,
@@ -9642,7 +11509,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+                fxEN="Part of your intellect becomes attack power",
               },
               {
                 from=49,
@@ -9653,7 +11522,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Blitzschlagschild trifft Angreifer härter",
+                fxEN="Lightning Shield hits attackers harder",
               },
               {
                 from=51,
@@ -9664,7 +11535,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Schocks und Blitzschlagschild werden fast halb so teuer",
+                fxEN="Shocks and Lightning Shield cost almost half as much",
               },
               {
                 from=52,
@@ -9675,7 +11548,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Deine Waffenverzauberungen werden stärker",
+                fxEN="Your weapon imbues get stronger",
               },
               {
                 from=55,
@@ -9686,7 +11561,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Du weichst häufiger aus",
+                fxEN="You dodge more often",
               },
               {
                 from=56,
@@ -9697,7 +11574,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Verstärkung",
                 ms=true,
+                treeEN="Enhancement",
                 fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+                fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
               },
               {
                 from=57,
@@ -9708,7 +11587,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Verstärkung",
                 ms=false,
+                treeEN="Enhancement",
                 fx="Ein Crit lässt dich drei Schläge lang deutlich schneller zuschlagen",
+                fxEN="A crit makes your next three swings much faster",
               },
             },
             dist="0/20/31",
@@ -9719,7 +11600,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Deine Intelligenz wird teilweise zu Angriffskraft",
+                fxEN="Part of your intellect becomes attack power",
               },
               {
                 en="Improved Lightning Shield",
@@ -9727,7 +11610,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Blitzschlagschild trifft Angreifer härter",
+                fxEN="Lightning Shield hits attackers harder",
               },
               {
                 en="Elemental Weapons",
@@ -9735,7 +11620,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Deine Waffenverzauberungen werden stärker",
+                fxEN="Your weapon imbues get stronger",
               },
               {
                 en="Stormstrike",
@@ -9743,7 +11630,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Doppelschlag mit voller Waffe - dein nächster Blitz oder Erdschock trifft härter",
+                fxEN="Double strike with full weapon damage - your next lightning spell or Earth Shock hits harder",
               },
               {
                 en="Flurry",
@@ -9751,7 +11640,9 @@ TalentKompassData = {
                 d=4,
                 t=4,
                 tree="Verstärkung",
+                treeEN="Enhancement",
                 fx="Ein Crit lässt dich drei Schläge lang deutlich schneller zuschlagen",
+                fxEN="A crit makes your next three swings much faster",
               },
             },
             minus={
@@ -9761,6 +11652,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Verstärkung",
+                treeEN="Enhancement",
               },
               {
                 en="Guardian Totems",
@@ -9768,6 +11660,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Verstärkung",
+                treeEN="Enhancement",
               },
               {
                 en="Anticipation",
@@ -9775,6 +11668,7 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Verstärkung",
+                treeEN="Enhancement",
               },
               {
                 en="Toughness",
@@ -9782,6 +11676,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Verstärkung",
+                treeEN="Enhancement",
               },
             },
           },
@@ -9793,6 +11688,10 @@ TalentKompassData = {
       changes={"Frostfeuerblitz ab 40 für alle Magier","Arkanschlag und Eislanze mit 11 Punkten","Aufwärmen in Feuer; Kälteeinbruch mit 21 Punkten in Frost","Stechendes Eis und Arkaner Fokus entfernt"},
       learn={"Frostblitz bzw. Feuerball (dein Hauptzauber - alle Ränge), Frostnova, Blinzeln, Gegenzauber","Conjure Food/Water (jeder Rang!), Arkane Intelligenz, Verwandlung","Arkane Explosion für AoE-Farmen, Blizzard, Hervorrufung"},
       skip={"Feuerzauberschutz/Frostzauberschutz-Ränge (nur situativ)","Manaschild-Ränge","Dampen/Magie verstärken","Versengen-Ränge als Frost-Magier","Feuerball-Ränge als Frost-Magier (nach Stufe ~20)"},
+      nameEN="Mage",
+      changesEN={"Frostfire Bolt from 40 for all mages","Arcane Blast and Ice Lance at 11 points","Heating Up in Fire; Cold Snap at 21 points in Frost","Piercing Ice and Arcane Focus removed"},
+      learnEN={"Frostbolt or Fireball (your main spell - all ranks), Frost Nova, Blink, Counterspell","Conjure Food/Water (every rank!), Arcane Intellect, Polymorph","Arcane Explosion for AoE farming, Blizzard, Evocation"},
+      skipEN={"Fire Ward/Frost Ward ranks (situational only)","Mana Shield ranks","Dampen/Amplify Magic","Scorch ranks as a Frost mage","Fireball ranks as a Frost mage (after level ~20)"},
       specs={
         {
           key="arcane",
@@ -9813,7 +11712,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Arkane Geschosse und Arkanschlag werden seltener unterbrochen",
+              fxEN="Arcane Missiles and Arcane Blast are interrupted less often",
             },
             {
               from=15,
@@ -9824,7 +11725,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ab und zu kostet dein nächster Zauber gar nichts",
+              fxEN="Every now and then your next spell costs nothing",
             },
             {
               from=20,
@@ -9835,7 +11738,9 @@ TalentKompassData = {
               mx=1,
               tree="Arkan",
               ms=true,
+              treeEN="Arcane",
               fx="Jeder Arkanschlag stärkt den nächsten - macht ihn aber auch teurer",
+              fxEN="Each Arcane Blast empowers the next - but also makes it more expensive",
             },
             {
               from=21,
@@ -9846,7 +11751,9 @@ TalentKompassData = {
               mx=3,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Arkanzauber treffen öfter kritisch",
+              fxEN="Arcane spells crit more often",
             },
             {
               from=24,
@@ -9857,7 +11764,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Manchmal werden Arkane Geschosse schnell und gratis",
+              fxEN="Sometimes Arcane Missiles become fast and free",
             },
             {
               from=25,
@@ -9868,7 +11777,9 @@ TalentKompassData = {
               mx=1,
               tree="Arkan",
               ms=true,
+              treeEN="Arcane",
               fx="Arkanzauber, der umso stärker trifft, je mehr Mana du maximal hast",
+              fxEN="An arcane spell that hits harder the more maximum mana you have",
             },
             {
               from=26,
@@ -9879,7 +11790,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Manchmal werden Arkane Geschosse schnell und gratis",
+              fxEN="Sometimes Arcane Missiles become fast and free",
             },
             {
               from=27,
@@ -9890,7 +11803,9 @@ TalentKompassData = {
               mx=3,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=30,
@@ -9901,7 +11816,9 @@ TalentKompassData = {
               mx=1,
               tree="Arkan",
               ms=true,
+              treeEN="Arcane",
               fx="Dein nächster Zauber geht sofort",
+              fxEN="Your next spell is instant",
             },
             {
               from=31,
@@ -9912,7 +11829,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Mehr Intelligenz, und Arkan-Crits fallen größer aus",
+              fxEN="More intellect, and arcane crits are bigger",
             },
             {
               from=35,
@@ -9923,7 +11842,9 @@ TalentKompassData = {
               mx=3,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Mehr Zauberschaden und mehr Crits",
+              fxEN="More spell damage and more crits",
             },
             {
               from=38,
@@ -9934,7 +11855,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Mehr Intelligenz, und Arkan-Crits fallen größer aus",
+              fxEN="More intellect, and arcane crits are bigger",
             },
             {
               from=39,
@@ -9945,7 +11868,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Gegner widerstehen dir seltener, und du ziehst weniger Aggro",
+              fxEN="Enemies resist you less often and you draw less threat",
             },
             {
               from=40,
@@ -9956,7 +11881,9 @@ TalentKompassData = {
               mx=1,
               tree="Arkan",
               ms=true,
+              treeEN="Arcane",
               fx="15 Sekunden lang deutlich mehr Schaden - aber auch höhere Kosten",
+              fxEN="15 seconds of much more damage - at a higher cost",
             },
             {
               from=41,
@@ -9967,7 +11894,9 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Deine Zauber verfehlen seltener",
+              fxEN="Your spells miss less often",
             },
             {
               from=44,
@@ -9978,7 +11907,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Deine Frost-Rüstungen und dein Frostzauberschutz werden stärker",
+              fxEN="Your frost armors and Frost Ward get stronger",
             },
             {
               from=46,
@@ -9989,7 +11920,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostnova ist schneller wieder bereit",
+              fxEN="Frost Nova is ready again sooner",
             },
             {
               from=48,
@@ -10000,7 +11933,9 @@ TalentKompassData = {
               mx=5,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frost-Crits richten viel mehr Schaden an",
+              fxEN="Frost crits deal much more damage",
             },
             {
               from=52,
@@ -10011,7 +11946,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="Schnelle Eislanze, dreifacher Schaden gegen eingefrorene Ziele",
+              fxEN="Fast ice lance, triple damage against frozen targets",
             },
             {
               from=53,
@@ -10022,7 +11959,9 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostzauber kosten weniger Mana",
+              fxEN="Frost spells cost less mana",
             },
             {
               from=56,
@@ -10033,7 +11972,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostzauber reichen weiter",
+              fxEN="Frost spells reach further",
             },
             {
               from=57,
@@ -10044,7 +11985,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="10 Sekunden lang unverwundbar im Eisblock",
+              fxEN="Invulnerable in a block of ice for 10 seconds",
             },
             {
               from=58,
@@ -10055,12 +11998,22 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Gegen eingefrorene Ziele triffst du viel öfter kritisch",
+              fxEN="You crit far more often against frozen targets",
             },
           },
+          nameEN="Arcane",
+          roleEN="Ranged",
+          capEN="Arcane Power",
+          m16EN="Arcane Wrath (since Oct 15)",
+          funEN="Arcane Blast at 11 points finally makes Arcane a real rotation spec.",
+          trapEN={"Planning Arcane Focus","Removed."},
           alt={
             title="Arkan-Feuer-Stapler",
             desc="Zweitbaum Feuer: Verbrennung gibt Arkanschlag mehr Crit, Beschleuniger macht Arkaner Zorn schneller. Ungewohnt, aber stimmig.",
+            titleEN="Arcane-Fire stacker",
+            descEN="Fire as secondary tree: Incineration gives Arcane Blast more crit, Accelerant speeds up Arcane Wrath. Unusual, but it works.",
             path={
               {
                 from=10,
@@ -10071,7 +12024,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Arkane Geschosse und Arkanschlag werden seltener unterbrochen",
+                fxEN="Arcane Missiles and Arcane Blast are interrupted less often",
               },
               {
                 from=15,
@@ -10082,7 +12037,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Ab und zu kostet dein nächster Zauber gar nichts",
+                fxEN="Every now and then your next spell costs nothing",
               },
               {
                 from=20,
@@ -10093,7 +12050,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Arkan",
                 ms=true,
+                treeEN="Arcane",
                 fx="Jeder Arkanschlag stärkt den nächsten - macht ihn aber auch teurer",
+                fxEN="Each Arcane Blast empowers the next - but also makes it more expensive",
               },
               {
                 from=21,
@@ -10104,7 +12063,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Arkanzauber treffen öfter kritisch",
+                fxEN="Arcane spells crit more often",
               },
               {
                 from=24,
@@ -10115,7 +12076,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Manchmal werden Arkane Geschosse schnell und gratis",
+                fxEN="Sometimes Arcane Missiles become fast and free",
               },
               {
                 from=25,
@@ -10126,7 +12089,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Arkan",
                 ms=true,
+                treeEN="Arcane",
                 fx="Arkanzauber, der umso stärker trifft, je mehr Mana du maximal hast",
+                fxEN="An arcane spell that hits harder the more maximum mana you have",
               },
               {
                 from=26,
@@ -10137,7 +12102,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Manchmal werden Arkane Geschosse schnell und gratis",
+                fxEN="Sometimes Arcane Missiles become fast and free",
               },
               {
                 from=27,
@@ -10148,7 +12115,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=30,
@@ -10159,7 +12128,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Arkan",
                 ms=true,
+                treeEN="Arcane",
                 fx="Dein nächster Zauber geht sofort",
+                fxEN="Your next spell is instant",
               },
               {
                 from=31,
@@ -10170,7 +12141,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Mehr Intelligenz, und Arkan-Crits fallen größer aus",
+                fxEN="More intellect, and arcane crits are bigger",
               },
               {
                 from=35,
@@ -10181,7 +12154,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Mehr Zauberschaden und mehr Crits",
+                fxEN="More spell damage and more crits",
               },
               {
                 from=38,
@@ -10192,7 +12167,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Mehr Intelligenz, und Arkan-Crits fallen größer aus",
+                fxEN="More intellect, and arcane crits are bigger",
               },
               {
                 from=39,
@@ -10203,7 +12180,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Gegner widerstehen dir seltener, und du ziehst weniger Aggro",
+                fxEN="Enemies resist you less often and you draw less threat",
               },
               {
                 from=40,
@@ -10214,7 +12193,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Arkan",
                 ms=true,
+                treeEN="Arcane",
                 fx="15 Sekunden lang deutlich mehr Schaden - aber auch höhere Kosten",
+                fxEN="15 seconds of much more damage - at a higher cost",
               },
               {
                 from=41,
@@ -10225,7 +12206,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+                fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
               },
               {
                 from=46,
@@ -10236,7 +12219,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerball, Frostfeuerblitz und Arkaner Zorn zaubern sich schneller",
+                fxEN="Fireball, Frostfire Bolt and Arcane Wrath cast faster",
               },
               {
                 from=51,
@@ -10247,7 +12232,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Seltener unterbrochen und weniger Aggro beim Zaubern",
+                fxEN="Interrupted less often and less threat while casting",
               },
               {
                 from=54,
@@ -10258,7 +12245,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerzauber können den Gegner kurz betäuben",
+                fxEN="Fire spells can briefly stun the enemy",
               },
               {
                 from=56,
@@ -10269,7 +12258,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerschlag ist öfter bereit und reicht weiter",
+                fxEN="Fire Blast is ready more often and reaches further",
               },
               {
                 from=58,
@@ -10280,7 +12271,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerzauber reichen weiter",
+                fxEN="Fire spells reach further",
               },
               {
                 from=60,
@@ -10291,7 +12284,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuer-Crits setzen das Ziel zusätzlich in Brand",
+                fxEN="Fire crits also set the target ablaze",
               },
             },
             dist="31/20/0",
@@ -10302,7 +12297,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+                fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
               },
               {
                 en="Accelerant",
@@ -10310,7 +12307,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuerball, Frostfeuerblitz und Arkaner Zorn zaubern sich schneller",
+                fxEN="Fireball, Frostfire Bolt and Arcane Wrath cast faster",
               },
               {
                 en="Burning Soul",
@@ -10318,7 +12317,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Seltener unterbrochen und weniger Aggro beim Zaubern",
+                fxEN="Interrupted less often and less threat while casting",
               },
               {
                 en="Impact",
@@ -10326,7 +12327,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuerzauber können den Gegner kurz betäuben",
+                fxEN="Fire spells can briefly stun the enemy",
               },
               {
                 en="Improved Fire Blast",
@@ -10334,7 +12337,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuerschlag ist öfter bereit und reicht weiter",
+                fxEN="Fire Blast is ready more often and reaches further",
               },
               {
                 en="Flame Throwing",
@@ -10342,7 +12347,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuerzauber reichen weiter",
+                fxEN="Fire spells reach further",
               },
               {
                 en="Ignite",
@@ -10350,7 +12357,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Feuer",
+                treeEN="Fire",
                 fx="Feuer-Crits setzen das Ziel zusätzlich in Brand",
+                fxEN="Fire crits also set the target ablaze",
               },
             },
             minus={
@@ -10360,6 +12369,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Frost Warding",
@@ -10367,6 +12377,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Improved Frost Nova",
@@ -10374,6 +12385,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Ice Shards",
@@ -10381,6 +12393,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Ice Lance",
@@ -10388,6 +12401,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Frost Channeling",
@@ -10395,6 +12409,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Arctic Reach",
@@ -10402,6 +12417,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Ice Block",
@@ -10409,6 +12425,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Shatter",
@@ -10416,6 +12433,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
             },
           },
@@ -10439,7 +12457,9 @@ TalentKompassData = {
               mx=5,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuerball, Frostfeuerblitz und Arkaner Zorn zaubern sich schneller",
+              fxEN="Fireball, Frostfire Bolt and Arcane Wrath cast faster",
             },
             {
               from=15,
@@ -10450,7 +12470,9 @@ TalentKompassData = {
               mx=5,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuer-Crits setzen das Ziel zusätzlich in Brand",
+              fxEN="Fire crits also set the target ablaze",
             },
             {
               from=20,
@@ -10461,7 +12483,9 @@ TalentKompassData = {
               mx=1,
               tree="Feuer",
               ms=true,
+              treeEN="Fire",
               fx="Riesiger Feuerball, der danach weiterbrennt",
+              fxEN="A huge fireball that keeps on burning",
             },
             {
               from=21,
@@ -10472,7 +12496,9 @@ TalentKompassData = {
               mx=2,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuerschlag ist öfter bereit und reicht weiter",
+              fxEN="Fire Blast is ready more often and reaches further",
             },
             {
               from=23,
@@ -10483,7 +12509,9 @@ TalentKompassData = {
               mx=5,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+              fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
             },
             {
               from=25,
@@ -10494,7 +12522,9 @@ TalentKompassData = {
               mx=1,
               tree="Feuer",
               ms=true,
+              treeEN="Fire",
               fx="Feuer-Crits machen deinen nächsten Pyroschlag schneller",
+              fxEN="Fire crits make your next Pyroblast faster",
             },
             {
               from=26,
@@ -10505,7 +12535,9 @@ TalentKompassData = {
               mx=3,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuer- und Frost-Crits geben dir Mana zurück",
+              fxEN="Fire and frost crits give you mana back",
             },
             {
               from=29,
@@ -10516,7 +12548,9 @@ TalentKompassData = {
               mx=3,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Versengen macht das Ziel anfälliger für Feuer",
+              fxEN="Scorch makes the target more vulnerable to fire",
             },
             {
               from=30,
@@ -10527,7 +12561,9 @@ TalentKompassData = {
               mx=3,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuerzauber treffen öfter kritisch",
+              fxEN="Fire spells crit more often",
             },
             {
               from=33,
@@ -10538,7 +12574,9 @@ TalentKompassData = {
               mx=1,
               tree="Feuer",
               ms=true,
+              treeEN="Fire",
               fx="Feuerwelle um dich herum, die Gegner verlangsamt",
+              fxEN="A wave of fire around you that slows enemies",
             },
             {
               from=34,
@@ -10549,7 +12587,9 @@ TalentKompassData = {
               mx=3,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Versengen macht das Ziel anfälliger für Feuer",
+              fxEN="Scorch makes the target more vulnerable to fire",
             },
             {
               from=35,
@@ -10560,7 +12600,9 @@ TalentKompassData = {
               mx=3,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Je mehr deiner Feuereffekte auf dem Ziel liegen, desto mehr Feuerschaden",
+              fxEN="The more of your fire effects on the target, the more fire damage",
             },
             {
               from=38,
@@ -10571,7 +12613,9 @@ TalentKompassData = {
               mx=5,
               tree="Feuer",
               ms=false,
+              treeEN="Fire",
               fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+              fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
             },
             {
               from=40,
@@ -10582,7 +12626,9 @@ TalentKompassData = {
               mx=1,
               tree="Feuer",
               ms=true,
+              treeEN="Fire",
               fx="Deine Feuerzauber treffen immer öfter kritisch - bis drei Crits gelandet sind",
+              fxEN="Your fire spells crit more and more often - until three crits have landed",
             },
             {
               from=41,
@@ -10593,7 +12639,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Dein Zauberstab macht mehr Schaden",
+              fxEN="Your wand deals more damage",
             },
             {
               from=43,
@@ -10604,7 +12652,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Arkane Geschosse und Arkanschlag werden seltener unterbrochen",
+              fxEN="Arcane Missiles and Arcane Blast are interrupted less often",
             },
             {
               from=46,
@@ -10615,7 +12665,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ab und zu kostet dein nächster Zauber gar nichts",
+              fxEN="Every now and then your next spell costs nothing",
             },
             {
               from=51,
@@ -10626,7 +12678,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Gegner widerstehen dir seltener, und du ziehst weniger Aggro",
+              fxEN="Enemies resist you less often and you draw less threat",
             },
             {
               from=53,
@@ -10637,7 +12691,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Mehr Widerstände, und widerstandene Zauber geben Mana zurück",
+              fxEN="More resistances, and resisted spells give mana back",
             },
             {
               from=55,
@@ -10648,7 +12704,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Manchmal werden Arkane Geschosse schnell und gratis",
+              fxEN="Sometimes Arcane Missiles become fast and free",
             },
             {
               from=56,
@@ -10659,7 +12717,9 @@ TalentKompassData = {
               mx=3,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=59,
@@ -10670,12 +12730,22 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Gegenzauber lässt das Ziel zusätzlich verstummen",
+              fxEN="Counterspell also silences the target",
             },
           },
+          nameEN="Fire",
+          roleEN="Ranged",
+          capEN="Combustion",
+          m16EN="Heating Up (new)",
+          funEN="Heating Up brings the retail-style fire rhythm to Azeroth.",
+          trapEN={"Casting without the Heating Up rhythm","Heating Up wants consecutive crits - build your rotation around it."},
           alt={
             title="Frostfeuer-Magier",
             desc="Frostfeuerblitz ab 40 mit Feuer- und Frost-Punkten - ein Hybrid in Optik und Spiel.",
+            titleEN="Frostfire mage",
+            descEN="Frostfire Bolt from 40 with Fire and Frost points - a hybrid in looks and play.",
             path={
               {
                 from=10,
@@ -10686,7 +12756,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerball, Frostfeuerblitz und Arkaner Zorn zaubern sich schneller",
+                fxEN="Fireball, Frostfire Bolt and Arcane Wrath cast faster",
               },
               {
                 from=15,
@@ -10697,7 +12769,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuer-Crits setzen das Ziel zusätzlich in Brand",
+                fxEN="Fire crits also set the target ablaze",
               },
               {
                 from=20,
@@ -10708,7 +12782,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Feuer",
                 ms=true,
+                treeEN="Fire",
                 fx="Riesiger Feuerball, der danach weiterbrennt",
+                fxEN="A huge fireball that keeps on burning",
               },
               {
                 from=21,
@@ -10719,7 +12795,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerschlag ist öfter bereit und reicht weiter",
+                fxEN="Fire Blast is ready more often and reaches further",
               },
               {
                 from=23,
@@ -10730,7 +12808,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+                fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
               },
               {
                 from=25,
@@ -10741,7 +12821,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Feuer",
                 ms=true,
+                treeEN="Fire",
                 fx="Feuer-Crits machen deinen nächsten Pyroschlag schneller",
+                fxEN="Fire crits make your next Pyroblast faster",
               },
               {
                 from=26,
@@ -10752,7 +12834,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuer- und Frost-Crits geben dir Mana zurück",
+                fxEN="Fire and frost crits give you mana back",
               },
               {
                 from=29,
@@ -10763,7 +12847,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Versengen macht das Ziel anfälliger für Feuer",
+                fxEN="Scorch makes the target more vulnerable to fire",
               },
               {
                 from=30,
@@ -10774,7 +12860,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerzauber treffen öfter kritisch",
+                fxEN="Fire spells crit more often",
               },
               {
                 from=33,
@@ -10785,7 +12873,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Feuer",
                 ms=true,
+                treeEN="Fire",
                 fx="Feuerwelle um dich herum, die Gegner verlangsamt",
+                fxEN="A wave of fire around you that slows enemies",
               },
               {
                 from=34,
@@ -10796,7 +12886,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Versengen macht das Ziel anfälliger für Feuer",
+                fxEN="Scorch makes the target more vulnerable to fire",
               },
               {
                 from=35,
@@ -10807,7 +12899,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Je mehr deiner Feuereffekte auf dem Ziel liegen, desto mehr Feuerschaden",
+                fxEN="The more of your fire effects on the target, the more fire damage",
               },
               {
                 from=38,
@@ -10818,7 +12912,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Feuer",
                 ms=false,
+                treeEN="Fire",
                 fx="Feuerschlag, Eislanze, Arkanschlag und Versengen treffen öfter kritisch",
+                fxEN="Fire Blast, Ice Lance, Arcane Blast and Scorch crit more often",
               },
               {
                 from=40,
@@ -10829,7 +12925,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Feuer",
                 ms=true,
+                treeEN="Fire",
                 fx="Deine Feuerzauber treffen immer öfter kritisch - bis drei Crits gelandet sind",
+                fxEN="Your fire spells crit more and more often - until three crits have landed",
               },
               {
                 from=41,
@@ -10840,7 +12938,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Deine Zauber verfehlen seltener",
+                fxEN="Your spells miss less often",
               },
               {
                 from=44,
@@ -10851,7 +12951,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostblitz zaubert sich schneller",
+                fxEN="Frostbolt casts faster",
               },
               {
                 from=46,
@@ -10862,7 +12964,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frost-Crits richten viel mehr Schaden an",
+                fxEN="Frost crits deal much more damage",
               },
               {
                 from=51,
@@ -10873,7 +12977,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="Schnelle Eislanze, dreifacher Schaden gegen eingefrorene Ziele",
+                fxEN="Fast ice lance, triple damage against frozen targets",
               },
               {
                 from=52,
@@ -10884,7 +12990,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostzauber kosten weniger Mana",
+                fxEN="Frost spells cost less mana",
               },
               {
                 from=55,
@@ -10895,7 +13003,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostnova ist schneller wieder bereit",
+                fxEN="Frost Nova is ready again sooner",
               },
               {
                 from=56,
@@ -10906,7 +13016,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="10 Sekunden lang unverwundbar im Eisblock",
+                fxEN="Invulnerable in a block of ice for 10 seconds",
               },
               {
                 from=57,
@@ -10917,7 +13029,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostzauber reichen weiter",
+                fxEN="Frost spells reach further",
               },
               {
                 from=59,
@@ -10928,7 +13042,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Deine Kälteeffekte halten länger und bremsen stärker",
+                fxEN="Your chill effects last longer and slow harder",
               },
             },
             dist="0/31/20",
@@ -10939,7 +13055,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Deine Zauber verfehlen seltener",
+                fxEN="Your spells miss less often",
               },
               {
                 en="Improved Frostbolt",
@@ -10947,7 +13065,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frostblitz zaubert sich schneller",
+                fxEN="Frostbolt casts faster",
               },
               {
                 en="Ice Shards",
@@ -10955,7 +13075,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frost-Crits richten viel mehr Schaden an",
+                fxEN="Frost crits deal much more damage",
               },
               {
                 en="Ice Lance",
@@ -10963,7 +13085,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Schnelle Eislanze, dreifacher Schaden gegen eingefrorene Ziele",
+                fxEN="Fast ice lance, triple damage against frozen targets",
               },
               {
                 en="Frost Channeling",
@@ -10971,7 +13095,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frostzauber kosten weniger Mana",
+                fxEN="Frost spells cost less mana",
               },
               {
                 en="Improved Frost Nova",
@@ -10979,7 +13105,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frostnova ist schneller wieder bereit",
+                fxEN="Frost Nova is ready again sooner",
               },
               {
                 en="Ice Block",
@@ -10987,7 +13115,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Frost",
+                treeEN="Frost",
                 fx="10 Sekunden lang unverwundbar im Eisblock",
+                fxEN="Invulnerable in a block of ice for 10 seconds",
               },
               {
                 en="Arctic Reach",
@@ -10995,7 +13125,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frostzauber reichen weiter",
+                fxEN="Frost spells reach further",
               },
               {
                 en="Permafrost",
@@ -11003,7 +13135,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Deine Kälteeffekte halten länger und bremsen stärker",
+                fxEN="Your chill effects last longer and slow harder",
               },
             },
             minus={
@@ -11013,6 +13147,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Improved Channeling",
@@ -11020,6 +13155,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Arcane Concentration",
@@ -11027,6 +13163,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Arcane Subtlety",
@@ -11034,6 +13171,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Magic Absorption",
@@ -11041,6 +13179,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Missile Barrage",
@@ -11048,6 +13187,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Arcane Meditation",
@@ -11055,6 +13195,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
               {
                 en="Improved Counterspell",
@@ -11062,6 +13203,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Arkan",
+                treeEN="Arcane",
               },
             },
           },
@@ -11085,7 +13227,9 @@ TalentKompassData = {
               mx=5,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostblitz zaubert sich schneller",
+              fxEN="Frostbolt casts faster",
             },
             {
               from=15,
@@ -11096,7 +13240,9 @@ TalentKompassData = {
               mx=5,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frost-Crits richten viel mehr Schaden an",
+              fxEN="Frost crits deal much more damage",
             },
             {
               from=20,
@@ -11107,7 +13253,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="Schnelle Eislanze, dreifacher Schaden gegen eingefrorene Ziele",
+              fxEN="Fast ice lance, triple damage against frozen targets",
             },
             {
               from=21,
@@ -11118,7 +13266,9 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostzauber kosten weniger Mana",
+              fxEN="Frost spells cost less mana",
             },
             {
               from=24,
@@ -11129,7 +13279,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostnova ist schneller wieder bereit",
+              fxEN="Frost Nova is ready again sooner",
             },
             {
               from=25,
@@ -11140,7 +13292,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="10 Sekunden lang unverwundbar im Eisblock",
+              fxEN="Invulnerable in a block of ice for 10 seconds",
             },
             {
               from=26,
@@ -11151,7 +13305,9 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Gegen eingefrorene Ziele triffst du viel öfter kritisch",
+              fxEN="You crit far more often against frozen targets",
             },
             {
               from=29,
@@ -11162,7 +13318,9 @@ TalentKompassData = {
               mx=3,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Deine Zauber verfehlen seltener",
+              fxEN="Your spells miss less often",
             },
             {
               from=30,
@@ -11173,7 +13331,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="Alle Frost-Abklingzeiten auf einen Schlag zurücksetzen",
+              fxEN="Resets all your Frost cooldowns at once",
             },
             {
               from=31,
@@ -11184,7 +13344,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Gegner gelten manchmal als eingefroren, obwohl sie es nicht sind",
+              fxEN="Enemies sometimes count as frozen even when they're not",
             },
             {
               from=33,
@@ -11195,7 +13357,9 @@ TalentKompassData = {
               mx=2,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostzauber reichen weiter",
+              fxEN="Frost spells reach further",
             },
             {
               from=35,
@@ -11206,7 +13370,9 @@ TalentKompassData = {
               mx=5,
               tree="Frost",
               ms=false,
+              treeEN="Frost",
               fx="Frostblitz macht das Ziel nach und nach anfälliger für Frost",
+              fxEN="Frostbolt gradually makes the target more vulnerable to frost",
             },
             {
               from=40,
@@ -11217,7 +13383,9 @@ TalentKompassData = {
               mx=1,
               tree="Frost",
               ms=true,
+              treeEN="Frost",
               fx="Eisschild, der Schaden schluckt - dazu mehr Frostschaden",
+              fxEN="An ice shield that soaks damage - plus more frost damage",
             },
             {
               from=41,
@@ -11228,7 +13396,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Dein Zauberstab macht mehr Schaden",
+              fxEN="Your wand deals more damage",
             },
             {
               from=43,
@@ -11239,7 +13409,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Arkane Geschosse und Arkanschlag werden seltener unterbrochen",
+              fxEN="Arcane Missiles and Arcane Blast are interrupted less often",
             },
             {
               from=46,
@@ -11250,7 +13422,9 @@ TalentKompassData = {
               mx=5,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ab und zu kostet dein nächster Zauber gar nichts",
+              fxEN="Every now and then your next spell costs nothing",
             },
             {
               from=51,
@@ -11261,7 +13435,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Gegner widerstehen dir seltener, und du ziehst weniger Aggro",
+              fxEN="Enemies resist you less often and you draw less threat",
             },
             {
               from=53,
@@ -11272,7 +13448,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Mehr Widerstände, und widerstandene Zauber geben Mana zurück",
+              fxEN="More resistances, and resisted spells give mana back",
             },
             {
               from=55,
@@ -11283,7 +13461,9 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Manchmal werden Arkane Geschosse schnell und gratis",
+              fxEN="Sometimes Arcane Missiles become fast and free",
             },
             {
               from=56,
@@ -11294,7 +13474,9 @@ TalentKompassData = {
               mx=3,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=59,
@@ -11305,12 +13487,22 @@ TalentKompassData = {
               mx=2,
               tree="Arkan",
               ms=false,
+              treeEN="Arcane",
               fx="Gegenzauber lässt das Ziel zusätzlich verstummen",
+              fxEN="Counterspell also silences the target",
             },
           },
+          nameEN="Frost",
+          roleEN="Ranged",
+          capEN="Ice Barrier",
+          m16EN="Ice Block (moved)",
+          funEN="Ice Lance at 11 points plus the Shatter mindset: Frost feels more modern.",
+          trapEN={"Looking for Piercing Ice","Removed (Oct 23)."},
           alt={
             title="Ice-Lance-Kiter",
             desc="Eislanze ab 11 mit Frostnova: kiten wie in modernem WoW, aber in Azeroth von 2004.",
+            titleEN="Ice Lance kiter",
+            descEN="Ice Lance from 11 with Frost Nova: kite like in modern WoW, but in the Azeroth of 2004.",
             path={
               {
                 from=10,
@@ -11321,7 +13513,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostblitz zaubert sich schneller",
+                fxEN="Frostbolt casts faster",
               },
               {
                 from=15,
@@ -11332,7 +13526,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Deine Kälteeffekte können Gegner einfrieren",
+                fxEN="Your chill effects can freeze enemies",
               },
               {
                 from=18,
@@ -11343,7 +13539,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostnova ist schneller wieder bereit",
+                fxEN="Frost Nova is ready again sooner",
               },
               {
                 from=20,
@@ -11354,7 +13552,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="Schnelle Eislanze, dreifacher Schaden gegen eingefrorene Ziele",
+                fxEN="Fast ice lance, triple damage against frozen targets",
               },
               {
                 from=21,
@@ -11365,7 +13565,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Deine Kälteeffekte halten länger und bremsen stärker",
+                fxEN="Your chill effects last longer and slow harder",
               },
               {
                 from=24,
@@ -11376,7 +13578,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frost-Crits richten viel mehr Schaden an",
+                fxEN="Frost crits deal much more damage",
               },
               {
                 from=25,
@@ -11387,7 +13591,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="10 Sekunden lang unverwundbar im Eisblock",
+                fxEN="Invulnerable in a block of ice for 10 seconds",
               },
               {
                 from=26,
@@ -11398,7 +13604,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Gegen eingefrorene Ziele triffst du viel öfter kritisch",
+                fxEN="You crit far more often against frozen targets",
               },
               {
                 from=29,
@@ -11409,7 +13617,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frost-Crits richten viel mehr Schaden an",
+                fxEN="Frost crits deal much more damage",
               },
               {
                 from=30,
@@ -11420,7 +13630,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Kältekegel macht mehr Schaden",
+                fxEN="Cone of Cold deals more damage",
               },
               {
                 from=33,
@@ -11431,7 +13643,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="Alle Frost-Abklingzeiten auf einen Schlag zurücksetzen",
+                fxEN="Resets all your Frost cooldowns at once",
               },
               {
                 from=34,
@@ -11442,7 +13656,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Gegner gelten manchmal als eingefroren, obwohl sie es nicht sind",
+                fxEN="Enemies sometimes count as frozen even when they're not",
               },
               {
                 from=35,
@@ -11453,7 +13669,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Frost",
                 ms=false,
+                treeEN="Frost",
                 fx="Frostblitz macht das Ziel nach und nach anfälliger für Frost",
+                fxEN="Frostbolt gradually makes the target more vulnerable to frost",
               },
               {
                 from=40,
@@ -11464,7 +13682,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Frost",
                 ms=true,
+                treeEN="Frost",
                 fx="Eisschild, der Schaden schluckt - dazu mehr Frostschaden",
+                fxEN="An ice shield that soaks damage - plus more frost damage",
               },
               {
                 from=41,
@@ -11475,7 +13695,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Dein Zauberstab macht mehr Schaden",
+                fxEN="Your wand deals more damage",
               },
               {
                 from=43,
@@ -11486,7 +13708,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Arkane Geschosse und Arkanschlag werden seltener unterbrochen",
+                fxEN="Arcane Missiles and Arcane Blast are interrupted less often",
               },
               {
                 from=46,
@@ -11497,7 +13721,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Ab und zu kostet dein nächster Zauber gar nichts",
+                fxEN="Every now and then your next spell costs nothing",
               },
               {
                 from=51,
@@ -11508,7 +13734,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Gegner widerstehen dir seltener, und du ziehst weniger Aggro",
+                fxEN="Enemies resist you less often and you draw less threat",
               },
               {
                 from=53,
@@ -11519,7 +13747,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Mehr Widerstände, und widerstandene Zauber geben Mana zurück",
+                fxEN="More resistances, and resisted spells give mana back",
               },
               {
                 from=55,
@@ -11530,7 +13760,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Manchmal werden Arkane Geschosse schnell und gratis",
+                fxEN="Sometimes Arcane Missiles become fast and free",
               },
               {
                 from=56,
@@ -11541,7 +13773,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=59,
@@ -11552,7 +13786,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Arkan",
                 ms=false,
+                treeEN="Arcane",
                 fx="Gegenzauber lässt das Ziel zusätzlich verstummen",
+                fxEN="Counterspell also silences the target",
               },
             },
             dist="20/0/31",
@@ -11563,7 +13799,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Deine Kälteeffekte können Gegner einfrieren",
+                fxEN="Your chill effects can freeze enemies",
               },
               {
                 en="Improved Frost Nova",
@@ -11571,7 +13809,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Frostnova ist schneller wieder bereit",
+                fxEN="Frost Nova is ready again sooner",
               },
               {
                 en="Permafrost",
@@ -11579,7 +13819,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Deine Kälteeffekte halten länger und bremsen stärker",
+                fxEN="Your chill effects last longer and slow harder",
               },
               {
                 en="Improved Cone of Cold",
@@ -11587,7 +13829,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Frost",
+                treeEN="Frost",
                 fx="Kältekegel macht mehr Schaden",
+                fxEN="Cone of Cold deals more damage",
               },
             },
             minus={
@@ -11597,6 +13841,7 @@ TalentKompassData = {
                 d=3,
                 t=2,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Frost Channeling",
@@ -11604,6 +13849,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Precision",
@@ -11611,6 +13857,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Fingers of Frost",
@@ -11618,6 +13865,7 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Frost",
+                treeEN="Frost",
               },
               {
                 en="Arctic Reach",
@@ -11625,6 +13873,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Frost",
+                treeEN="Frost",
               },
             },
           },
@@ -11636,6 +13885,10 @@ TalentKompassData = {
       changes={"Fluch der Pein und Fluch der Verdammnis werden zu Banes; Fluch der Schatten entfernt","Feuerstein und Zauberstein werden Waffen-Verzauberungen","Sukkubus-Linie wird zu Sayaad (Inkubus/Sukkubus)","Zermürben-Schaden am 10. Nov. um 30 % gesenkt; Dämonen-Leben +15 %"},
       learn={"Verderbnis, Fluch der Pein, Schattenblitz, Feuerbrand, Aderlass, Blutsauger, Seelendieb","Furcht, Schreckensgeheul, Todesmantel","Dämonen-Quests: Leerwandler (10), Sukkubus (20), Teufelsjäger (30)"},
       skip={"Fluch der Schwäche-Ränge nach Stufe ~20","Fluch der Tollkühnheit höhere Ränge (PvE nutzlos)","Mana entziehen, Dämonen spüren, Unendlicher Atem-Ränge","Feuerregen-Ränge beim Leveln (teuer)","Lebenslinie-Ränge"},
+      nameEN="Warlock",
+      changesEN={"Curse of Agony and Curse of Doom become Banes; Curse of Shadow removed","Firestone and Spellstone become weapon imbues","The Succubus line becomes Sayaad (Incubus/Succubus)","Wrack damage lowered by 30% on Nov 10; demon health +15%"},
+      learnEN={"Corruption, Curse of Agony, Shadow Bolt, Immolate, Life Tap, Drain Life, Drain Soul","Fear, Howl of Terror, Death Coil","Demon quests: Voidwalker (10), Succubus (20), Felhunter (30)"},
+      skipEN={"Curse of Weakness ranks after level ~20","Curse of Recklessness higher ranks (useless in PvE)","Drain Mana, Sense Demons, Unending Breath ranks","Rain of Fire ranks while leveling (expensive)","Health Funnel ranks"},
       specs={
         {
           key="aff",
@@ -11656,7 +13909,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Verderbnis wird zum Sofortzauber und etwas stärker",
+              fxEN="Corruption becomes instant and a bit stronger",
             },
             {
               from=15,
@@ -11667,7 +13922,9 @@ TalentKompassData = {
               mx=3,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Deine Entzugszauber werden stärker",
+              fxEN="Your drain spells get stronger",
             },
             {
               from=18,
@@ -11678,7 +13935,9 @@ TalentKompassData = {
               mx=2,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Kills mit Seelendieb füllen dein Mana schneller auf",
+              fxEN="Kills with Drain Soul refill your mana faster",
             },
             {
               from=20,
@@ -11689,7 +13948,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Dein nächster Fluch oder dein nächstes Omen wird deutlich stärker",
+              fxEN="Your next curse or bane becomes much stronger",
             },
             {
               from=21,
@@ -11700,7 +13961,9 @@ TalentKompassData = {
               mx=2,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Omen der Pein macht mehr Schaden",
+              fxEN="Bane of Agony deals more damage",
             },
             {
               from=23,
@@ -11711,7 +13974,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Deine Zauber verfehlen seltener",
+              fxEN="Your spells miss less often",
             },
             {
               from=25,
@@ -11722,7 +13987,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Fluch, der das Ziel stark verlangsamt",
+              fxEN="A curse that heavily slows the target",
             },
             {
               from=26,
@@ -11733,7 +14000,9 @@ TalentKompassData = {
               mx=2,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Manchmal wird dein nächster Schattenblitz zum Sofortzauber",
+              fxEN="Sometimes your next Shadow Bolt becomes instant",
             },
             {
               from=28,
@@ -11744,7 +14013,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Schattenzauber treffen öfter kritisch",
+              fxEN="Shadow spells crit more often",
             },
             {
               from=30,
@@ -11755,7 +14026,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Saugt dem Ziel 30 Sekunden lang Leben ab und heilt dich damit",
+              fxEN="Drains life from the target for 30 seconds and heals you with it",
             },
             {
               from=31,
@@ -11766,7 +14039,9 @@ TalentKompassData = {
               mx=3,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Entzug wird stärker, je mehr deiner DoTs auf dem Ziel liegen",
+              fxEN="Drains get stronger the more of your DoTs are on the target",
             },
             {
               from=34,
@@ -11777,7 +14052,9 @@ TalentKompassData = {
               mx=3,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="DoTs und Entzugszauber können kritisch treffen",
+              fxEN="DoTs and drain spells can crit",
             },
             {
               from=35,
@@ -11788,7 +14065,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Mehr Schattenschaden",
+              fxEN="More Shadow damage",
             },
             {
               from=40,
@@ -11799,7 +14078,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Kanalisierter Zauber, während dessen deine DoTs doppelt so schnell ticken",
+              fxEN="Channeled spell during which your DoTs tick twice as fast",
             },
             {
               from=41,
@@ -11810,7 +14091,9 @@ TalentKompassData = {
               mx=5,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Mehr Ausdauer, also mehr Leben",
+              fxEN="More stamina, so more health",
             },
             {
               from=46,
@@ -11821,7 +14104,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Du und dein Dämon haben mehr Leben und Mana",
+              fxEN="You and your demon have more health and mana",
             },
             {
               from=49,
@@ -11832,7 +14117,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Dämon heilt sich an deinem Schaden und bekommt Mana von deinem Aderlass",
+              fxEN="Your demon heals from your damage and gets mana from your Life Tap",
             },
             {
               from=51,
@@ -11843,7 +14130,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dämonen beschwörst du schneller und billiger",
+              fxEN="You summon demons faster and cheaper",
             },
             {
               from=53,
@@ -11854,7 +14143,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Die Fähigkeiten deines Leerwandlers werden stärker",
+              fxEN="Your Voidwalker's abilities get stronger",
             },
             {
               from=56,
@@ -11865,7 +14156,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Deine nächste Dämonenbeschwörung geht fast sofort",
+              fxEN="Your next demon summon is almost instant",
             },
             {
               from=57,
@@ -11876,7 +14169,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dämonenhaut und Dämonenrüstung werden stärker",
+              fxEN="Demon Skin and Demon Armor get stronger",
             },
             {
               from=59,
@@ -11887,12 +14182,22 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Wichtel wird stärker",
+              fxEN="Your imp gets stronger",
             },
           },
+          nameEN="Affliction",
+          roleEN="Ranged",
+          capEN="Wrack (new)",
+          m16EN="Curse of Exhaustion",
+          funEN="Banes and Wrack: Affliction now clearly separates curses and banes.",
+          trapEN={"Treating Curse of Agony as a curse","It's a Bane now - it no longer shares the slot with other curses."},
           alt={
             title="Exhaustion-Kiter mit Lavahaut",
             desc="Fluch der Erschöpfung zum Kiten, im Zweitbaum Zerstörung für Geschmolzene Haut (-10 % Schaden) und Schattenbrand: schwer zu fassen und schwer zu töten.",
+            titleEN="Exhaustion kiter with molten skin",
+            descEN="Curse of Exhaustion for kiting, Destruction as secondary tree for Molten Skin (-10% damage taken) and Shadowburn: hard to catch and hard to kill.",
             path={
               {
                 from=10,
@@ -11903,7 +14208,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Verderbnis wird zum Sofortzauber und etwas stärker",
+                fxEN="Corruption becomes instant and a bit stronger",
               },
               {
                 from=15,
@@ -11914,7 +14221,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Deine Entzugszauber werden stärker",
+                fxEN="Your drain spells get stronger",
               },
               {
                 from=18,
@@ -11925,7 +14234,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Kills mit Seelendieb füllen dein Mana schneller auf",
+                fxEN="Kills with Drain Soul refill your mana faster",
               },
               {
                 from=20,
@@ -11936,7 +14247,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gebrechen",
                 ms=true,
+                treeEN="Affliction",
                 fx="Dein nächster Fluch oder dein nächstes Omen wird deutlich stärker",
+                fxEN="Your next curse or bane becomes much stronger",
               },
               {
                 from=21,
@@ -11947,7 +14260,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Omen der Pein macht mehr Schaden",
+                fxEN="Bane of Agony deals more damage",
               },
               {
                 from=23,
@@ -11958,7 +14273,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Deine Zauber verfehlen seltener",
+                fxEN="Your spells miss less often",
               },
               {
                 from=25,
@@ -11969,7 +14286,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gebrechen",
                 ms=true,
+                treeEN="Affliction",
                 fx="Fluch, der das Ziel stark verlangsamt",
+                fxEN="A curse that heavily slows the target",
               },
               {
                 from=26,
@@ -11980,7 +14299,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Manchmal wird dein nächster Schattenblitz zum Sofortzauber",
+                fxEN="Sometimes your next Shadow Bolt becomes instant",
               },
               {
                 from=28,
@@ -11991,7 +14312,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Schattenzauber treffen öfter kritisch",
+                fxEN="Shadow spells crit more often",
               },
               {
                 from=30,
@@ -12002,7 +14325,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gebrechen",
                 ms=true,
+                treeEN="Affliction",
                 fx="Saugt dem Ziel 30 Sekunden lang Leben ab und heilt dich damit",
+                fxEN="Drains life from the target for 30 seconds and heals you with it",
               },
               {
                 from=31,
@@ -12013,7 +14338,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Entzug wird stärker, je mehr deiner DoTs auf dem Ziel liegen",
+                fxEN="Drains get stronger the more of your DoTs are on the target",
               },
               {
                 from=34,
@@ -12024,7 +14351,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="DoTs und Entzugszauber können kritisch treffen",
+                fxEN="DoTs and drain spells can crit",
               },
               {
                 from=35,
@@ -12035,7 +14364,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Mehr Schattenschaden",
+                fxEN="More Shadow damage",
               },
               {
                 from=40,
@@ -12046,7 +14377,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gebrechen",
                 ms=true,
+                treeEN="Affliction",
                 fx="Kanalisierter Zauber, während dessen deine DoTs doppelt so schnell ticken",
+                fxEN="Channeled spell during which your DoTs tick twice as fast",
               },
               {
                 from=41,
@@ -12057,7 +14390,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Zerstörungszauber reichen weiter",
+                fxEN="Destruction spells reach further",
               },
               {
                 from=43,
@@ -12068,7 +14403,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
               {
                 from=46,
@@ -12079,7 +14416,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Du nimmst weniger Schaden",
+                fxEN="You take less damage",
               },
               {
                 from=51,
@@ -12090,7 +14429,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Zerstörung",
                 ms=true,
+                treeEN="Destruction",
                 fx="Sofortiger Schattenschlag - perfekt als Finisher",
+                fxEN="Instant shadow strike - perfect as a finisher",
               },
               {
                 from=52,
@@ -12101,7 +14442,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Zerstörungszauber kosten weniger Mana",
+                fxEN="Destruction spells cost less mana",
               },
               {
                 from=55,
@@ -12112,7 +14455,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Feuerbrand trifft beim Aufschlag härter",
+                fxEN="Immolate hits harder on impact",
               },
               {
                 from=56,
@@ -12123,7 +14468,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Treffer unterbrechen deine Zerstörungszauber seltener",
+                fxEN="Hits interrupt your Destruction spells less often",
               },
               {
                 from=59,
@@ -12134,7 +14481,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
             },
             dist="31/0/20",
@@ -12145,7 +14494,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Zerstörungszauber reichen weiter",
+                fxEN="Destruction spells reach further",
               },
               {
                 en="Bane",
@@ -12153,7 +14504,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
               {
                 en="Molten Skin",
@@ -12161,7 +14514,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Du nimmst weniger Schaden",
+                fxEN="You take less damage",
               },
               {
                 en="Shadowburn",
@@ -12169,7 +14524,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Sofortiger Schattenschlag - perfekt als Finisher",
+                fxEN="Instant shadow strike - perfect as a finisher",
               },
               {
                 en="Cataclysm",
@@ -12177,7 +14534,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Zerstörungszauber kosten weniger Mana",
+                fxEN="Destruction spells cost less mana",
               },
               {
                 en="Aftermath",
@@ -12185,7 +14544,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Feuerbrand trifft beim Aufschlag härter",
+                fxEN="Immolate hits harder on impact",
               },
               {
                 en="Intensity",
@@ -12193,7 +14554,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Treffer unterbrechen deine Zerstörungszauber seltener",
+                fxEN="Hits interrupt your Destruction spells less often",
               },
             },
             minus={
@@ -12203,6 +14566,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Fel Vitality",
@@ -12210,6 +14574,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Demonic Energies",
@@ -12217,6 +14582,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Master Summoner",
@@ -12224,6 +14590,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Improved Voidwalker",
@@ -12231,6 +14598,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Fel Domination",
@@ -12238,6 +14606,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Demonic Aegis",
@@ -12245,6 +14614,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Improved Imp",
@@ -12252,6 +14622,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
             },
           },
@@ -12275,7 +14646,9 @@ TalentKompassData = {
               mx=5,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Mehr Ausdauer, also mehr Leben",
+              fxEN="More stamina, so more health",
             },
             {
               from=15,
@@ -12286,7 +14659,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Du und dein Dämon haben mehr Leben und Mana",
+              fxEN="You and your demon have more health and mana",
             },
             {
               from=18,
@@ -12297,7 +14672,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Dämon heilt sich an deinem Schaden und bekommt Mana von deinem Aderlass",
+              fxEN="Your demon heals from your damage and gets mana from your Life Tap",
             },
             {
               from=20,
@@ -12308,7 +14685,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dämonen beschwörst du schneller und billiger",
+              fxEN="You summon demons faster and cheaper",
             },
             {
               from=22,
@@ -12319,7 +14698,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Sukkubus und Inkubus werden stärker",
+              fxEN="Succubus and Incubus get stronger",
             },
             {
               from=25,
@@ -12330,7 +14711,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Deine nächste Dämonenbeschwörung geht fast sofort",
+              fxEN="Your next demon summon is almost instant",
             },
             {
               from=26,
@@ -12341,7 +14724,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Du opferst deinen Dämon für einen langen, starken Buff",
+              fxEN="Sacrifice your demon for a long, strong buff",
             },
             {
               from=27,
@@ -12352,7 +14737,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Angeschlagene Gegner unter 35 % nehmen mehr Schaden",
+              fxEN="Wounded enemies below 35% take more damage",
             },
             {
               from=28,
@@ -12363,7 +14750,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Dämon brandmarkt dein Ziel und greift es an",
+              fxEN="Your demon brands your target and attacks it",
             },
             {
               from=30,
@@ -12374,7 +14763,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Dein Dämon trägt einen Teil deines Schadens, ihr beide trefft etwas härter",
+              fxEN="Your demon takes part of your damage, and both of you hit a bit harder",
             },
             {
               from=31,
@@ -12385,7 +14776,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Solange dein Dämon aktiv ist, machst du mehr Zauberschaden",
+              fxEN="While your demon is active you deal more spell damage",
             },
             {
               from=34,
@@ -12396,7 +14789,9 @@ TalentKompassData = {
               mx=5,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Deine Dämonen machen mehr Schaden",
+              fxEN="Your demons deal more damage",
             },
             {
               from=35,
@@ -12407,7 +14802,9 @@ TalentKompassData = {
               mx=5,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Bonus abhängig davon, welcher Dämon gerade bei dir ist",
+              fxEN="A bonus depending on which demon is with you",
             },
             {
               from=40,
@@ -12418,7 +14815,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Der Bonus der Dämonischen Opferung bleibt, auch wenn du einen neuen Dämon rufst",
+              fxEN="The Demonic Sacrifice bonus stays even when you summon a new demon",
             },
             {
               from=41,
@@ -12429,7 +14828,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Verderbnis wird zum Sofortzauber und etwas stärker",
+              fxEN="Corruption becomes instant and a bit stronger",
             },
             {
               from=46,
@@ -12440,7 +14841,9 @@ TalentKompassData = {
               mx=3,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Deine Entzugszauber werden stärker",
+              fxEN="Your drain spells get stronger",
             },
             {
               from=49,
@@ -12451,7 +14854,9 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Deine Zauber verfehlen seltener",
+              fxEN="Your spells miss less often",
             },
             {
               from=51,
@@ -12462,7 +14867,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Dein nächster Fluch oder dein nächstes Omen wird deutlich stärker",
+              fxEN="Your next curse or bane becomes much stronger",
             },
             {
               from=52,
@@ -12473,7 +14880,9 @@ TalentKompassData = {
               mx=2,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Omen der Pein macht mehr Schaden",
+              fxEN="Bane of Agony deals more damage",
             },
             {
               from=54,
@@ -12484,7 +14893,9 @@ TalentKompassData = {
               mx=3,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Treffer unterbrechen deine Entzugszauber seltener",
+              fxEN="Hits interrupt your drain spells less often",
             },
             {
               from=56,
@@ -12495,7 +14906,9 @@ TalentKompassData = {
               mx=1,
               tree="Gebrechen",
               ms=true,
+              treeEN="Affliction",
               fx="Fluch, der das Ziel stark verlangsamt",
+              fxEN="A curse that heavily slows the target",
             },
             {
               from=57,
@@ -12506,12 +14919,22 @@ TalentKompassData = {
               mx=5,
               tree="Gebrechen",
               ms=false,
+              treeEN="Affliction",
               fx="Schattenzauber treffen öfter kritisch",
+              fxEN="Shadow spells crit more often",
             },
           },
+          nameEN="Demonology",
+          roleEN="Ranged · Pet",
+          capEN="Demonic Pact (new)",
+          m16EN="Fel Domination",
+          funEN="Demonic Pact as the capstone - Demonology becomes a group buff spec.",
+          trapEN={"Spellstone/Firestone as items","They're weapon imbues now."},
           alt={
             title="Dämonologe mit Verderben",
             desc="Zweitbaum Zerstörung bis Feuersbrunst statt Gebrechen: Dämonen plus große Feuer-Crits.",
+            titleEN="Demonologist with Ruin",
+            descEN="Destruction up to Conflagrate as secondary tree instead of Affliction: demons plus big fire crits.",
             path={
               {
                 from=10,
@@ -12522,7 +14945,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Mehr Ausdauer, also mehr Leben",
+                fxEN="More stamina, so more health",
               },
               {
                 from=15,
@@ -12533,7 +14958,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Du und dein Dämon haben mehr Leben und Mana",
+                fxEN="You and your demon have more health and mana",
               },
               {
                 from=18,
@@ -12544,7 +14971,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Dein Dämon heilt sich an deinem Schaden und bekommt Mana von deinem Aderlass",
+                fxEN="Your demon heals from your damage and gets mana from your Life Tap",
               },
               {
                 from=20,
@@ -12555,7 +14984,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Dämonen beschwörst du schneller und billiger",
+                fxEN="You summon demons faster and cheaper",
               },
               {
                 from=22,
@@ -12566,7 +14997,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Sukkubus und Inkubus werden stärker",
+                fxEN="Succubus and Incubus get stronger",
               },
               {
                 from=25,
@@ -12577,7 +15010,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Dämonologie",
                 ms=true,
+                treeEN="Demonology",
                 fx="Deine nächste Dämonenbeschwörung geht fast sofort",
+                fxEN="Your next demon summon is almost instant",
               },
               {
                 from=26,
@@ -12588,7 +15023,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Dämonologie",
                 ms=true,
+                treeEN="Demonology",
                 fx="Du opferst deinen Dämon für einen langen, starken Buff",
+                fxEN="Sacrifice your demon for a long, strong buff",
               },
               {
                 from=27,
@@ -12599,7 +15036,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Angeschlagene Gegner unter 35 % nehmen mehr Schaden",
+                fxEN="Wounded enemies below 35% take more damage",
               },
               {
                 from=28,
@@ -12610,7 +15049,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Dein Dämon brandmarkt dein Ziel und greift es an",
+                fxEN="Your demon brands your target and attacks it",
               },
               {
                 from=30,
@@ -12621,7 +15062,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Dämonologie",
                 ms=true,
+                treeEN="Demonology",
                 fx="Dein Dämon trägt einen Teil deines Schadens, ihr beide trefft etwas härter",
+                fxEN="Your demon takes part of your damage, and both of you hit a bit harder",
               },
               {
                 from=31,
@@ -12632,7 +15075,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Solange dein Dämon aktiv ist, machst du mehr Zauberschaden",
+                fxEN="While your demon is active you deal more spell damage",
               },
               {
                 from=34,
@@ -12643,7 +15088,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Deine Dämonen machen mehr Schaden",
+                fxEN="Your demons deal more damage",
               },
               {
                 from=35,
@@ -12654,7 +15101,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Dämonologie",
                 ms=false,
+                treeEN="Demonology",
                 fx="Bonus abhängig davon, welcher Dämon gerade bei dir ist",
+                fxEN="A bonus depending on which demon is with you",
               },
               {
                 from=40,
@@ -12665,7 +15114,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Dämonologie",
                 ms=true,
+                treeEN="Demonology",
                 fx="Der Bonus der Dämonischen Opferung bleibt, auch wenn du einen neuen Dämon rufst",
+                fxEN="The Demonic Sacrifice bonus stays even when you summon a new demon",
               },
               {
                 from=41,
@@ -12676,7 +15127,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz-Crits machen das Ziel anfälliger für Schatten",
+                fxEN="Shadow Bolt crits make the target more vulnerable to shadow",
               },
               {
                 from=46,
@@ -12687,7 +15140,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
               {
                 from=51,
@@ -12698,7 +15153,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Kritische Zerstörungszauber richten viel mehr Schaden an",
+                fxEN="Critical Destruction spells deal much more damage",
               },
               {
                 from=56,
@@ -12709,7 +15166,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Zerstörung",
                 ms=true,
+                treeEN="Destruction",
                 fx="Zündet deinen Feuerbrand: sofortiger, heftiger Feuerschaden",
+                fxEN="Ignites your Immolate: instant, heavy fire damage",
               },
               {
                 from=57,
@@ -12720,7 +15179,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Feuerbrand trifft beim Aufschlag härter",
+                fxEN="Immolate hits harder on impact",
               },
               {
                 from=60,
@@ -12731,7 +15192,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Zerstörungszauber kosten weniger Mana",
+                fxEN="Destruction spells cost less mana",
               },
             },
             dist="0/31/20",
@@ -12742,7 +15205,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Schattenblitz-Crits machen das Ziel anfälliger für Schatten",
+                fxEN="Shadow Bolt crits make the target more vulnerable to shadow",
               },
               {
                 en="Bane",
@@ -12750,7 +15215,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
               {
                 en="Ruin",
@@ -12758,7 +15225,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Kritische Zerstörungszauber richten viel mehr Schaden an",
+                fxEN="Critical Destruction spells deal much more damage",
               },
               {
                 en="Conflagrate",
@@ -12766,7 +15235,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Zündet deinen Feuerbrand: sofortiger, heftiger Feuerschaden",
+                fxEN="Ignites your Immolate: instant, heavy fire damage",
               },
               {
                 en="Aftermath",
@@ -12774,7 +15245,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Feuerbrand trifft beim Aufschlag härter",
+                fxEN="Immolate hits harder on impact",
               },
               {
                 en="Cataclysm",
@@ -12782,7 +15255,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Zerstörung",
+                treeEN="Destruction",
                 fx="Zerstörungszauber kosten weniger Mana",
+                fxEN="Destruction spells cost less mana",
               },
             },
             minus={
@@ -12792,6 +15267,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Improved Drains",
@@ -12799,6 +15275,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Suppression",
@@ -12806,6 +15283,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Amplify Curse",
@@ -12813,6 +15291,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Improved Bane of Agony",
@@ -12820,6 +15299,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Fel Concentration",
@@ -12827,6 +15307,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Curse of Exhaustion",
@@ -12834,6 +15315,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
               {
                 en="Malevolence",
@@ -12841,6 +15323,7 @@ TalentKompassData = {
                 d=4,
                 t=0,
                 tree="Gebrechen",
+                treeEN="Affliction",
               },
             },
           },
@@ -12864,7 +15347,9 @@ TalentKompassData = {
               mx=5,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Schattenblitz-Crits machen das Ziel anfälliger für Schatten",
+              fxEN="Shadow Bolt crits make the target more vulnerable to shadow",
             },
             {
               from=15,
@@ -12875,7 +15360,9 @@ TalentKompassData = {
               mx=5,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+              fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
             },
             {
               from=20,
@@ -12886,7 +15373,9 @@ TalentKompassData = {
               mx=5,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Kritische Zerstörungszauber richten viel mehr Schaden an",
+              fxEN="Critical Destruction spells deal much more damage",
             },
             {
               from=25,
@@ -12897,7 +15386,9 @@ TalentKompassData = {
               mx=1,
               tree="Zerstörung",
               ms=true,
+              treeEN="Destruction",
               fx="Zündet deinen Feuerbrand: sofortiger, heftiger Feuerschaden",
+              fxEN="Ignites your Immolate: instant, heavy fire damage",
             },
             {
               from=26,
@@ -12908,7 +15399,9 @@ TalentKompassData = {
               mx=5,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Feuerbrand trifft beim Aufschlag härter",
+              fxEN="Immolate hits harder on impact",
             },
             {
               from=29,
@@ -12919,7 +15412,9 @@ TalentKompassData = {
               mx=3,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Zerstörungszauber kosten weniger Mana",
+              fxEN="Destruction spells cost less mana",
             },
             {
               from=30,
@@ -12930,7 +15425,9 @@ TalentKompassData = {
               mx=1,
               tree="Zerstörung",
               ms=true,
+              treeEN="Destruction",
               fx="Ein Teil deines Schadens an anderen Zielen springt auf das verfluchte Ziel über",
+              fxEN="Part of your damage to other targets jumps over to the cursed target",
             },
             {
               from=31,
@@ -12941,7 +15438,9 @@ TalentKompassData = {
               mx=3,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Feuersbrunst trifft öfter kritisch",
+              fxEN="Conflagrate crits more often",
             },
             {
               from=33,
@@ -12952,7 +15451,9 @@ TalentKompassData = {
               mx=3,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Zerstörungszauber machen mehr Schaden",
+              fxEN="Destruction spells deal more damage",
             },
             {
               from=35,
@@ -12963,7 +15464,9 @@ TalentKompassData = {
               mx=5,
               tree="Zerstörung",
               ms=false,
+              treeEN="Destruction",
               fx="Feuersbrunst und Schattenbrand geben dir einen Schadens-Buff",
+              fxEN="Conflagrate and Shadowburn give you a damage buff",
             },
             {
               from=40,
@@ -12974,7 +15477,9 @@ TalentKompassData = {
               mx=1,
               tree="Zerstörung",
               ms=true,
+              treeEN="Destruction",
               fx="Feuerzauber, der Ziele mit deinem Feuerbrand besonders hart trifft",
+              fxEN="A fire spell that hits targets with your Immolate especially hard",
             },
             {
               from=41,
@@ -12985,7 +15490,9 @@ TalentKompassData = {
               mx=5,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Mehr Ausdauer, also mehr Leben",
+              fxEN="More stamina, so more health",
             },
             {
               from=46,
@@ -12996,7 +15503,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Du und dein Dämon haben mehr Leben und Mana",
+              fxEN="You and your demon have more health and mana",
             },
             {
               from=49,
@@ -13007,7 +15516,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Dämon heilt sich an deinem Schaden und bekommt Mana von deinem Aderlass",
+              fxEN="Your demon heals from your damage and gets mana from your Life Tap",
             },
             {
               from=51,
@@ -13018,7 +15529,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Du opferst deinen Dämon für einen langen, starken Buff",
+              fxEN="Sacrifice your demon for a long, strong buff",
             },
             {
               from=52,
@@ -13029,7 +15542,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dämonen beschwörst du schneller und billiger",
+              fxEN="You summon demons faster and cheaper",
             },
             {
               from=54,
@@ -13040,7 +15555,9 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Wichtel wird stärker",
+              fxEN="Your imp gets stronger",
             },
             {
               from=56,
@@ -13051,7 +15568,9 @@ TalentKompassData = {
               mx=1,
               tree="Dämonologie",
               ms=true,
+              treeEN="Demonology",
               fx="Deine nächste Dämonenbeschwörung geht fast sofort",
+              fxEN="Your next demon summon is almost instant",
             },
             {
               from=57,
@@ -13062,7 +15581,9 @@ TalentKompassData = {
               mx=2,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Angeschlagene Gegner unter 35 % nehmen mehr Schaden",
+              fxEN="Wounded enemies below 35% take more damage",
             },
             {
               from=59,
@@ -13073,12 +15594,22 @@ TalentKompassData = {
               mx=3,
               tree="Dämonologie",
               ms=false,
+              treeEN="Demonology",
               fx="Dein Dämon brandmarkt dein Ziel und greift es an",
+              fxEN="Your demon brands your target and attacks it",
             },
           },
+          nameEN="Destruction",
+          roleEN="Ranged",
+          capEN="Incinerate (new)",
+          m16EN="Conflagrate (moved down from 31)",
+          funEN="Conflagrate at 16 points, Bane of Havoc at 21, Incinerate as the capstone.",
+          trapEN={"Curse of Shadow for raids","Removed."},
           alt={
             title="Zerstörer mit Gebrechen-Würze",
             desc="Zweitbaum Gebrechen statt Dämonologie: sofortige Verderbnis, Pandemie und Böswilligkeit - DoTs nebenbei, Omen der Verwüstung für zwei Ziele.",
+            titleEN="Destroyer with a dash of Affliction",
+            descEN="Affliction as secondary tree instead of Demonology: instant Corruption, Pandemic and Malevolence - DoTs on the side, Bane of Havoc for two targets.",
             path={
               {
                 from=10,
@@ -13089,7 +15620,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz-Crits machen das Ziel anfälliger für Schatten",
+                fxEN="Shadow Bolt crits make the target more vulnerable to shadow",
               },
               {
                 from=15,
@@ -13100,7 +15633,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Schattenblitz, Feuerbrand und Verbrennen zaubern sich schneller",
+                fxEN="Shadow Bolt, Immolate and Incinerate cast faster",
               },
               {
                 from=20,
@@ -13111,7 +15646,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Kritische Zerstörungszauber richten viel mehr Schaden an",
+                fxEN="Critical Destruction spells deal much more damage",
               },
               {
                 from=25,
@@ -13122,7 +15659,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Zerstörung",
                 ms=true,
+                treeEN="Destruction",
                 fx="Zündet deinen Feuerbrand: sofortiger, heftiger Feuerschaden",
+                fxEN="Ignites your Immolate: instant, heavy fire damage",
               },
               {
                 from=26,
@@ -13133,7 +15672,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Feuerbrand trifft beim Aufschlag härter",
+                fxEN="Immolate hits harder on impact",
               },
               {
                 from=29,
@@ -13144,7 +15685,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Zerstörungszauber kosten weniger Mana",
+                fxEN="Destruction spells cost less mana",
               },
               {
                 from=30,
@@ -13155,7 +15698,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Zerstörung",
                 ms=true,
+                treeEN="Destruction",
                 fx="Ein Teil deines Schadens an anderen Zielen springt auf das verfluchte Ziel über",
+                fxEN="Part of your damage to other targets jumps over to the cursed target",
               },
               {
                 from=31,
@@ -13166,7 +15711,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Feuersbrunst trifft öfter kritisch",
+                fxEN="Conflagrate crits more often",
               },
               {
                 from=33,
@@ -13177,7 +15724,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Zerstörungszauber machen mehr Schaden",
+                fxEN="Destruction spells deal more damage",
               },
               {
                 from=35,
@@ -13188,7 +15737,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Zerstörung",
                 ms=false,
+                treeEN="Destruction",
                 fx="Feuersbrunst und Schattenbrand geben dir einen Schadens-Buff",
+                fxEN="Conflagrate and Shadowburn give you a damage buff",
               },
               {
                 from=40,
@@ -13199,7 +15750,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Zerstörung",
                 ms=true,
+                treeEN="Destruction",
                 fx="Feuerzauber, der Ziele mit deinem Feuerbrand besonders hart trifft",
+                fxEN="A fire spell that hits targets with your Immolate especially hard",
               },
               {
                 from=41,
@@ -13210,7 +15763,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Verderbnis wird zum Sofortzauber und etwas stärker",
+                fxEN="Corruption becomes instant and a bit stronger",
               },
               {
                 from=46,
@@ -13221,7 +15776,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Deine Zauber verfehlen seltener",
+                fxEN="Your spells miss less often",
               },
               {
                 from=49,
@@ -13232,7 +15789,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Gebrechenszauber reichen weiter",
+                fxEN="Affliction spells reach further",
               },
               {
                 from=51,
@@ -13243,7 +15802,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gebrechen",
                 ms=true,
+                treeEN="Affliction",
                 fx="Dein nächster Fluch oder dein nächstes Omen wird deutlich stärker",
+                fxEN="Your next curse or bane becomes much stronger",
               },
               {
                 from=52,
@@ -13254,7 +15815,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="DoTs und Entzugszauber können kritisch treffen",
+                fxEN="DoTs and drain spells can crit",
               },
               {
                 from=55,
@@ -13265,7 +15828,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Treffer unterbrechen deine Entzugszauber seltener",
+                fxEN="Hits interrupt your drain spells less often",
               },
               {
                 from=56,
@@ -13276,7 +15841,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gebrechen",
                 ms=false,
+                treeEN="Affliction",
                 fx="Schattenzauber treffen öfter kritisch",
+                fxEN="Shadow spells crit more often",
               },
             },
             dist="20/0/31",
@@ -13287,7 +15854,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Verderbnis wird zum Sofortzauber und etwas stärker",
+                fxEN="Corruption becomes instant and a bit stronger",
               },
               {
                 en="Suppression",
@@ -13295,7 +15864,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Deine Zauber verfehlen seltener",
+                fxEN="Your spells miss less often",
               },
               {
                 en="Grim Reach",
@@ -13303,7 +15874,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Gebrechenszauber reichen weiter",
+                fxEN="Affliction spells reach further",
               },
               {
                 en="Amplify Curse",
@@ -13311,7 +15884,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Dein nächster Fluch oder dein nächstes Omen wird deutlich stärker",
+                fxEN="Your next curse or bane becomes much stronger",
               },
               {
                 en="Pandemic",
@@ -13319,7 +15894,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="DoTs und Entzugszauber können kritisch treffen",
+                fxEN="DoTs and drain spells can crit",
               },
               {
                 en="Fel Concentration",
@@ -13327,7 +15904,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Treffer unterbrechen deine Entzugszauber seltener",
+                fxEN="Hits interrupt your drain spells less often",
               },
               {
                 en="Malevolence",
@@ -13335,7 +15914,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Gebrechen",
+                treeEN="Affliction",
                 fx="Schattenzauber treffen öfter kritisch",
+                fxEN="Shadow spells crit more often",
               },
             },
             minus={
@@ -13345,6 +15926,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Fel Vitality",
@@ -13352,6 +15934,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Demonic Energies",
@@ -13359,6 +15942,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Demonic Sacrifice",
@@ -13366,6 +15950,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Master Summoner",
@@ -13373,6 +15958,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Improved Imp",
@@ -13380,6 +15966,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Fel Domination",
@@ -13387,6 +15974,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Decimation",
@@ -13394,6 +15982,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
               {
                 en="Demonic Brand",
@@ -13401,6 +15990,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Dämonologie",
+                treeEN="Demonology",
               },
             },
           },
@@ -13412,6 +16002,10 @@ TalentKompassData = {
       changes={"Tränke und die meisten Verbrauchsgüter funktionieren in Formen","Tigerfuror ersetzt durch Machtverschiebung; Berserker entfernt","Dickes Fell: Bären profitieren von Verteidigungs-Ausrüstung; Urtümlicher Biss für Bären","Verbessertes Mal der Wildnis grundlegend; Gleichgewicht am 25. Nov. überarbeitet"},
       learn={"Verjüngung, Nachwachsen, Heilende Berührung (mehrere Ränge), Mal der Wildnis, Dornen","Bärengestalt (Quest 10), Wassergestalt (Quest 16), Katzengestalt (20), Reisegestalt (30)","Katzen-/Bären-Fähigkeiten: Klaue, Zerfetzen, Wilder Biss, Zermalmen, Prankenhieb, Feenfeuer"},
       skip={"Zorn- und Mondfeuer-Ränge als Feral nach Stufe ~30","Sternenfeuer-Ränge als Feral/Resto","Hurrikan beim Leveln (teuer)","Tier besänftigen, Winterschlaf höhere Ränge"},
+      nameEN="Druid",
+      changesEN={"Potions and most consumables work in forms","Tiger's Fury replaced by Shifting Power; Berserk removed","Thick Hide: bears benefit from defense gear; Primal Bite for bears","Improved Mark of the Wild baseline; Balance reworked on Nov 25"},
+      learnEN={"Rejuvenation, Regrowth, Healing Touch (several ranks), Mark of the Wild, Thorns","Bear Form (quest 10), Aquatic Form (quest 16), Cat Form (20), Travel Form (30)","Cat/bear abilities: Claw, Rip, Ferocious Bite, Maul, Swipe, Faerie Fire"},
+      skipEN={"Wrath and Moonfire ranks as Feral after level ~30","Starfire ranks as Feral/Restoration","Hurricane while leveling (expensive)","Soothe Animal, Hibernate higher ranks"},
       specs={
         {
           key="balance",
@@ -13432,7 +16026,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Zorn und Sternenfeuer gehen schneller, Zorn wird billiger",
+              fxEN="Wrath and Starfire are faster, Wrath gets cheaper",
             },
             {
               from=15,
@@ -13443,7 +16039,9 @@ TalentKompassData = {
               mx=3,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Deine Schadenszauber kosten weniger Mana",
+              fxEN="Your damage spells cost less mana",
             },
             {
               from=18,
@@ -13454,7 +16052,9 @@ TalentKompassData = {
               mx=2,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Zauber und Nahkampf treffen öfter kritisch",
+              fxEN="Spells and melee crit more often",
             },
             {
               from=20,
@@ -13465,7 +16065,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Mondfeuer, Verjüngung, Nachwachsen und Insektenschwarm wirken länger",
+              fxEN="Moonfire, Rejuvenation, Regrowth and Insect Swarm last longer",
             },
             {
               from=21,
@@ -13476,7 +16078,9 @@ TalentKompassData = {
               mx=2,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Mondfeuer wird stärker, Sternenfeuer seltener unterbrochen",
+              fxEN="Moonfire gets stronger, Starfire is interrupted less often",
             },
             {
               from=23,
@@ -13487,7 +16091,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Schaden und Heilung über Zeit werden stärker",
+              fxEN="Damage and healing over time get stronger",
             },
             {
               from=25,
@@ -13498,7 +16104,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Insektenschwarm: Naturschaden über Zeit, das Ziel trifft schlechter",
+              fxEN="Insect Swarm: Nature damage over time, the target hits worse",
             },
             {
               from=26,
@@ -13509,7 +16117,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Kritische Arkan- und Naturtreffer richten viel mehr Schaden an",
+              fxEN="Critical Arcane and Nature hits deal much more damage",
             },
             {
               from=30,
@@ -13520,7 +16130,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Nach einem Zauber-Crit geht der nächste Zauber schneller",
+              fxEN="After a spell crit your next spell is faster",
             },
             {
               from=31,
@@ -13531,7 +16143,9 @@ TalentKompassData = {
               mx=3,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Zorn-Crits beschleunigen deine nächsten Sternenfeuer",
+              fxEN="Wrath crits speed up your next Starfires",
             },
             {
               from=34,
@@ -13542,7 +16156,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Kritische Arkan- und Naturtreffer richten viel mehr Schaden an",
+              fxEN="Critical Arcane and Nature hits deal much more damage",
             },
             {
               from=35,
@@ -13553,7 +16169,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Schaden und Heilung über Zeit werden stärker",
+              fxEN="Damage and healing over time get stronger",
             },
             {
               from=38,
@@ -13564,7 +16182,9 @@ TalentKompassData = {
               mx=2,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Mehr Reichweite und weniger Fehlschläge",
+              fxEN="More range and fewer misses",
             },
             {
               from=40,
@@ -13575,7 +16195,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Mondkin: mehr Arkan- und Naturschaden, dicke Rüstung, Crit-Bonus für die Gruppe",
+              fxEN="Moonkin: more Arcane and Nature damage, thick armor, crit bonus for your group",
             },
             {
               from=41,
@@ -13586,7 +16208,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+              fxEN="More intellect; more stamina as a bear, more strength as a cat",
             },
             {
               from=46,
@@ -13597,7 +16221,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+              fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
             },
             {
               from=51,
@@ -13608,7 +16234,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=54,
@@ -13619,7 +16247,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=56,
@@ -13630,7 +16260,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+              fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
             },
             {
               from=57,
@@ -13641,12 +16273,22 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Natur- und Arkanzauber werden seltener unterbrochen",
+              fxEN="Nature and Arcane spells are interrupted less often",
             },
           },
+          nameEN="Balance",
+          roleEN="Ranged",
+          capEN="Moonkin Form",
+          m16EN="Insect Swarm (moved from Restoration)",
+          funEN="Eclipse earlier in the tree, Insect Swarm at 16: Balance was reworked again on Nov 25.",
+          trapEN={"Old guides from October","Balance was reworked on Nov 25 - only use current calculators."},
           alt={
             title="Wurzel-Mondkin",
             desc="Verbesserte Wucherwurzeln und Wildes Wachstum: Wurzeln auf mehrere Ziele, dazu Insektenschwarm - ein Kontroll-Druide mit Mondkin-Finale.",
+            titleEN="Root Moonkin",
+            descEN="Improved Entangling Roots and Overgrowth: roots on several targets plus Insect Swarm - a control druid with a Moonkin finale.",
             path={
               {
                 from=10,
@@ -13657,7 +16299,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Zorn und Sternenfeuer gehen schneller, Zorn wird billiger",
+                fxEN="Wrath and Starfire are faster, Wrath gets cheaper",
               },
               {
                 from=15,
@@ -13668,7 +16312,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Deine Schadenszauber kosten weniger Mana",
+                fxEN="Your damage spells cost less mana",
               },
               {
                 from=18,
@@ -13679,7 +16325,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Zauber und Nahkampf treffen öfter kritisch",
+                fxEN="Spells and melee crit more often",
               },
               {
                 from=20,
@@ -13690,7 +16338,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Wucherwurzeln werden zuverlässiger",
+                fxEN="Entangling Roots becomes more reliable",
               },
               {
                 from=23,
@@ -13701,7 +16351,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Mehr Reichweite und weniger Fehlschläge",
+                fxEN="More range and fewer misses",
               },
               {
                 from=25,
@@ -13712,7 +16364,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gleichgewicht",
                 ms=true,
+                treeEN="Balance",
                 fx="Insektenschwarm: Naturschaden über Zeit, das Ziel trifft schlechter",
+                fxEN="Insect Swarm: Nature damage over time, the target hits worse",
               },
               {
                 from=26,
@@ -13723,7 +16377,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Kritische Arkan- und Naturtreffer richten viel mehr Schaden an",
+                fxEN="Critical Arcane and Nature hits deal much more damage",
               },
               {
                 from=30,
@@ -13734,7 +16390,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Wucherwurzeln erwischen mehrere Gegner",
+                fxEN="Entangling Roots catches several enemies",
               },
               {
                 from=32,
@@ -13745,7 +16403,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gleichgewicht",
                 ms=true,
+                treeEN="Balance",
                 fx="Nach einem Zauber-Crit geht der nächste Zauber schneller",
+                fxEN="After a spell crit your next spell is faster",
               },
               {
                 from=33,
@@ -13756,7 +16416,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Zorn-Crits beschleunigen deine nächsten Sternenfeuer",
+                fxEN="Wrath crits speed up your next Starfires",
               },
               {
                 from=35,
@@ -13767,7 +16429,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Gleichgewicht",
                 ms=false,
+                treeEN="Balance",
                 fx="Schaden und Heilung über Zeit werden stärker",
+                fxEN="Damage and healing over time get stronger",
               },
               {
                 from=40,
@@ -13778,7 +16442,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Gleichgewicht",
                 ms=true,
+                treeEN="Balance",
                 fx="Mondkin: mehr Arkan- und Naturschaden, dicke Rüstung, Crit-Bonus für die Gruppe",
+                fxEN="Moonkin: more Arcane and Nature damage, thick armor, crit bonus for your group",
               },
               {
                 from=41,
@@ -13789,7 +16455,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+                fxEN="More intellect; more stamina as a bear, more strength as a cat",
               },
               {
                 from=46,
@@ -13800,7 +16468,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+                fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
               },
               {
                 from=51,
@@ -13811,7 +16481,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=54,
@@ -13822,7 +16494,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=56,
@@ -13833,7 +16507,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+                fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
               },
               {
                 from=57,
@@ -13844,7 +16520,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Natur- und Arkanzauber werden seltener unterbrochen",
+                fxEN="Nature and Arcane spells are interrupted less often",
               },
             },
             dist="31/0/20",
@@ -13855,7 +16533,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Gleichgewicht",
+                treeEN="Balance",
                 fx="Wucherwurzeln werden zuverlässiger",
+                fxEN="Entangling Roots becomes more reliable",
               },
               {
                 en="Overgrowth",
@@ -13863,7 +16543,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Gleichgewicht",
+                treeEN="Balance",
                 fx="Wucherwurzeln erwischen mehrere Gegner",
+                fxEN="Entangling Roots catches several enemies",
               },
             },
             minus={
@@ -13873,6 +16555,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Moon and Stars",
@@ -13880,6 +16563,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Vengeance",
@@ -13887,6 +16571,7 @@ TalentKompassData = {
                 d=1,
                 t=4,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Eclipse",
@@ -13894,6 +16579,7 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
             },
           },
@@ -13917,7 +16603,9 @@ TalentKompassData = {
               mx=5,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Deine Katzen- und Bärenangriffe kosten weniger",
+              fxEN="Your cat and bear attacks cost less",
             },
             {
               from=15,
@@ -13928,7 +16616,9 @@ TalentKompassData = {
               mx=3,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="In Tiergestalt mehr Rüstung - Verteidigungswerte zählen mit",
+              fxEN="More armor in animal form - defense stats count too",
             },
             {
               from=18,
@@ -13939,7 +16629,9 @@ TalentKompassData = {
               mx=2,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Katzengestalt läuft schneller und weicht häufiger aus",
+              fxEN="Cat Form runs faster and dodges more often",
             },
             {
               from=20,
@@ -13950,7 +16642,9 @@ TalentKompassData = {
               mx=1,
               tree="Wilder Kampf",
               ms=true,
+              treeEN="Feral Combat",
               fx="Als Bär auf den Gegner stürmen, ihn festhalten und unterbrechen",
+              fxEN="Charge the enemy as a bear, rooting and interrupting it",
             },
             {
               from=21,
@@ -13961,7 +16655,9 @@ TalentKompassData = {
               mx=2,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="In Tiergestalt öfter kritisch",
+              fxEN="More crits in animal form",
             },
             {
               from=23,
@@ -13972,7 +16668,9 @@ TalentKompassData = {
               mx=3,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Schreddern und Aufschlitzen werden billiger",
+              fxEN="Shred and Lacerate get cheaper",
             },
             {
               from=25,
@@ -13983,7 +16681,9 @@ TalentKompassData = {
               mx=1,
               tree="Wilder Kampf",
               ms=true,
+              treeEN="Feral Combat",
               fx="Stapelbare Blutung für Bären - guter Aggro-Aufbau",
+              fxEN="Stacking bleed for bears - good for building threat",
             },
             {
               from=26,
@@ -13994,7 +16694,9 @@ TalentKompassData = {
               mx=3,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="In Tiergestalt mehr Angriffskraft",
+              fxEN="More attack power in animal form",
             },
             {
               from=29,
@@ -14005,7 +16707,9 @@ TalentKompassData = {
               mx=2,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Katzen- und Bärenangriffe machen mehr Schaden",
+              fxEN="Cat and bear attacks deal more damage",
             },
             {
               from=30,
@@ -14016,7 +16720,9 @@ TalentKompassData = {
               mx=1,
               tree="Wilder Kampf",
               ms=true,
+              treeEN="Feral Combat",
               fx="Deine Gruppe trifft öfter kritisch",
+              fxEN="Your group crits more often",
             },
             {
               from=31,
@@ -14027,7 +16733,9 @@ TalentKompassData = {
               mx=2,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Nahkampf-Crits tun mehr weh, deine Heilung profitiert von Intelligenz",
+              fxEN="Melee crits hurt more, your healing benefits from intellect",
             },
             {
               from=33,
@@ -14038,7 +16746,9 @@ TalentKompassData = {
               mx=2,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Als Bär gibt es Wut bei Crits, als Katze Extra-Combo-Punkte",
+              fxEN="As a bear you gain rage on crits, as a cat extra combo points",
             },
             {
               from=35,
@@ -14049,7 +16759,9 @@ TalentKompassData = {
               mx=5,
               tree="Wilder Kampf",
               ms=false,
+              treeEN="Feral Combat",
               fx="Mehr Schaden gegen blutende Gegner",
+              fxEN="More damage against bleeding enemies",
             },
             {
               from=40,
@@ -14060,7 +16772,9 @@ TalentKompassData = {
               mx=1,
               tree="Wilder Kampf",
               ms=true,
+              treeEN="Feral Combat",
               fx="Als Katze Mana in eine große Portion Energie umwandeln - oder Primal Bite, wenn du vor allem tankst",
+              fxEN="As a cat, convert mana into a big chunk of energy - or Primal Bite if you mainly tank",
             },
             {
               from=41,
@@ -14071,7 +16785,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+              fxEN="More intellect; more stamina as a bear, more strength as a cat",
             },
             {
               from=46,
@@ -14082,7 +16798,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+              fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
             },
             {
               from=51,
@@ -14093,7 +16811,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Gestaltwechsel kostet weniger Mana",
+              fxEN="Shapeshifting costs less mana",
             },
             {
               from=54,
@@ -14104,7 +16824,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=56,
@@ -14115,7 +16837,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+              fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
             },
             {
               from=57,
@@ -14126,7 +16850,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=60,
@@ -14137,12 +16863,22 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Natur- und Arkanzauber werden seltener unterbrochen",
+              fxEN="Nature and Arcane spells are interrupted less often",
             },
           },
+          nameEN="Feral Combat",
+          roleEN="Tank / Melee",
+          capEN="Shifting Power (cat) or Primal Bite (bear)",
+          m16EN="Lacerate or Predatory Discipline",
+          funEN="Lacerate is Feral now - bears finally have a rhythm of their own.",
+          trapEN={"Planning Tiger's Fury/Berserk","Replaced or removed - Shifting Power is new."},
           alt={
             title="Verteidigungs-Bär",
             desc="Dickes Fell lässt Bären von Verteidigungs-Ausrüstung profitieren - ein klassischer Krieger-Bär.",
+            titleEN="Defense bear",
+            descEN="Thick Hide lets bears benefit from defense gear - a classic warrior-style bear.",
             path={
               {
                 from=10,
@@ -14153,7 +16889,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Deine Katzen- und Bärenangriffe kosten weniger",
+                fxEN="Your cat and bear attacks cost less",
               },
               {
                 from=15,
@@ -14164,7 +16902,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Rüstung - Verteidigungswerte zählen mit",
+                fxEN="More armor in animal form - defense stats count too",
               },
               {
                 from=18,
@@ -14175,7 +16915,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Hieb und Anspringen betäuben länger",
+                fxEN="Bash and Pounce stun longer",
               },
               {
                 from=20,
@@ -14186,7 +16928,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wilder Kampf",
                 ms=true,
+                treeEN="Feral Combat",
                 fx="Als Bär auf den Gegner stürmen, ihn festhalten und unterbrechen",
+                fxEN="Charge the enemy as a bear, rooting and interrupting it",
               },
               {
                 from=21,
@@ -14197,7 +16941,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="In Tiergestalt öfter kritisch",
+                fxEN="More crits in animal form",
               },
               {
                 from=23,
@@ -14208,7 +16954,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Schreddern und Aufschlitzen werden billiger",
+                fxEN="Shred and Lacerate get cheaper",
               },
               {
                 from=25,
@@ -14219,7 +16967,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wilder Kampf",
                 ms=true,
+                treeEN="Feral Combat",
                 fx="Stapelbare Blutung für Bären - guter Aggro-Aufbau",
+                fxEN="Stacking bleed for bears - good for building threat",
               },
               {
                 from=26,
@@ -14230,7 +16980,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Angriffskraft",
+                fxEN="More attack power in animal form",
               },
               {
                 from=29,
@@ -14241,7 +16993,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Als Bär gibt es Wut bei Crits, als Katze Extra-Combo-Punkte",
+                fxEN="As a bear you gain rage on crits, as a cat extra combo points",
               },
               {
                 from=30,
@@ -14252,7 +17006,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wilder Kampf",
                 ms=true,
+                treeEN="Feral Combat",
                 fx="Deine Gruppe trifft öfter kritisch",
+                fxEN="Your group crits more often",
               },
               {
                 from=31,
@@ -14263,7 +17019,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Als Bär gibt es Wut bei Crits, als Katze Extra-Combo-Punkte",
+                fxEN="As a bear you gain rage on crits, as a cat extra combo points",
               },
               {
                 from=32,
@@ -14274,7 +17032,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Katzen- und Bärenangriffe machen mehr Schaden",
+                fxEN="Cat and bear attacks deal more damage",
               },
               {
                 from=34,
@@ -14285,7 +17045,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Nahkampf-Crits tun mehr weh, deine Heilung profitiert von Intelligenz",
+                fxEN="Melee crits hurt more, your healing benefits from intellect",
               },
               {
                 from=35,
@@ -14296,7 +17058,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Du weichst öfter aus und bekommst dabei Wut",
+                fxEN="You dodge more often and gain rage when you do",
               },
               {
                 from=40,
@@ -14307,7 +17071,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wilder Kampf",
                 ms=true,
+                treeEN="Feral Combat",
                 fx="Bärenbiss, der sehr viel Aggro erzeugt",
+                fxEN="A bear bite that generates a lot of threat",
               },
               {
                 from=41,
@@ -14318,7 +17084,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+                fxEN="More intellect; more stamina as a bear, more strength as a cat",
               },
               {
                 from=46,
@@ -14329,7 +17097,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+                fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
               },
               {
                 from=51,
@@ -14340,7 +17110,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Gestaltwechsel kostet weniger Mana",
+                fxEN="Shapeshifting costs less mana",
               },
               {
                 from=54,
@@ -14351,7 +17123,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=56,
@@ -14362,7 +17136,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+                fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
               },
               {
                 from=57,
@@ -14373,7 +17149,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=60,
@@ -14384,7 +17162,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Natur- und Arkanzauber werden seltener unterbrochen",
+                fxEN="Nature and Arcane spells are interrupted less often",
               },
             },
             dist="0/31/20",
@@ -14395,7 +17175,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Hieb und Anspringen betäuben länger",
+                fxEN="Bash and Pounce stun longer",
               },
               {
                 en="Savage Fury",
@@ -14403,7 +17185,9 @@ TalentKompassData = {
                 d=1,
                 t=2,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Katzen- und Bärenangriffe machen mehr Schaden",
+                fxEN="Cat and bear attacks deal more damage",
               },
               {
                 en="Natural Reaction",
@@ -14411,7 +17195,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Du weichst öfter aus und bekommst dabei Wut",
+                fxEN="You dodge more often and gain rage when you do",
               },
               {
                 en="Primal Bite",
@@ -14419,7 +17205,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Bärenbiss, der sehr viel Aggro erzeugt",
+                fxEN="A bear bite that generates a lot of threat",
               },
             },
             minus={
@@ -14429,6 +17217,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
               },
               {
                 en="Natural Instinct",
@@ -14436,6 +17225,7 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
               },
               {
                 en="Rend and Tear",
@@ -14443,6 +17233,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
               },
               {
                 en="Shifting Power",
@@ -14450,6 +17241,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
               },
             },
           },
@@ -14473,7 +17265,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+              fxEN="More intellect; more stamina as a bear, more strength as a cat",
             },
             {
               from=15,
@@ -14484,7 +17278,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+              fxEN="Part of your mana regeneration continues while casting",
             },
             {
               from=18,
@@ -14495,7 +17291,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+              fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
             },
             {
               from=20,
@@ -14506,7 +17304,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Wenn Verjüngung oder Nachwachsen auslaufen, heilen sie noch einmal",
+              fxEN="When Rejuvenation or Regrowth expire, they heal once more",
             },
             {
               from=21,
@@ -14517,7 +17317,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=25,
@@ -14528,7 +17330,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+              fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
             },
             {
               from=26,
@@ -14539,7 +17343,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Verjüngung heilt mehr",
+              fxEN="Rejuvenation heals for more",
             },
             {
               from=29,
@@ -14550,7 +17356,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Alle Heilungen fallen größer aus",
+              fxEN="All heals are bigger",
             },
             {
               from=30,
@@ -14561,7 +17369,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Dein nächster Naturzauber geht sofort",
+              fxEN="Your next Nature spell is instant",
             },
             {
               from=31,
@@ -14572,7 +17382,9 @@ TalentKompassData = {
               mx=3,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Mehr Willenskraft",
+              fxEN="More spirit",
             },
             {
               from=34,
@@ -14583,7 +17395,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Heilende Berührung und Gelassenheit kosten weniger Mana",
+              fxEN="Healing Touch and Tranquility cost less mana",
             },
             {
               from=35,
@@ -14594,7 +17408,9 @@ TalentKompassData = {
               mx=5,
               tree="Wiederherstellung",
               ms=false,
+              treeEN="Restoration",
               fx="Nachwachsen heilt viel öfter kritisch",
+              fxEN="Regrowth crits much more often",
             },
             {
               from=40,
@@ -14605,7 +17421,9 @@ TalentKompassData = {
               mx=1,
               tree="Wiederherstellung",
               ms=true,
+              treeEN="Restoration",
               fx="Heilt dein Ziel und die Gruppe um es herum über Zeit",
+              fxEN="Heals your target and the group around it over time",
             },
             {
               from=41,
@@ -14616,7 +17434,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Schaden und Heilung über Zeit werden stärker",
+              fxEN="Damage and healing over time get stronger",
             },
             {
               from=46,
@@ -14627,7 +17447,9 @@ TalentKompassData = {
               mx=3,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Deine Schadenszauber kosten weniger Mana",
+              fxEN="Your damage spells cost less mana",
             },
             {
               from=49,
@@ -14638,7 +17460,9 @@ TalentKompassData = {
               mx=2,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Zauber und Nahkampf treffen öfter kritisch",
+              fxEN="Spells and melee crit more often",
             },
             {
               from=51,
@@ -14649,7 +17473,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Mondfeuer, Verjüngung, Nachwachsen und Insektenschwarm wirken länger",
+              fxEN="Moonfire, Rejuvenation, Regrowth and Insect Swarm last longer",
             },
             {
               from=52,
@@ -14660,7 +17486,9 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Zorn und Sternenfeuer gehen schneller, Zorn wird billiger",
+              fxEN="Wrath and Starfire are faster, Wrath gets cheaper",
             },
             {
               from=57,
@@ -14671,7 +17499,9 @@ TalentKompassData = {
               mx=1,
               tree="Gleichgewicht",
               ms=true,
+              treeEN="Balance",
               fx="Insektenschwarm: Naturschaden über Zeit, das Ziel trifft schlechter",
+              fxEN="Insect Swarm: Nature damage over time, the target hits worse",
             },
             {
               from=58,
@@ -14682,12 +17512,22 @@ TalentKompassData = {
               mx=5,
               tree="Gleichgewicht",
               ms=false,
+              treeEN="Balance",
               fx="Kritische Arkan- und Naturtreffer richten viel mehr Schaden an",
+              fxEN="Critical Arcane and Nature hits deal much more damage",
             },
           },
+          nameEN="Restoration",
+          roleEN="Healer",
+          capEN="Wild Growth (new)",
+          m16EN="Swiftmend (moved)",
+          funEN="Swiftmend at 16, Wild Growth (3 s cast, instant with Nature's Swiftness) as the capstone.",
+          trapEN={"Swiftmend as the capstone","It's now at 16 - Wild Growth is the 31-point talent."},
           alt={
             title="Katzen-Heiler",
             desc="Zweitbaum Wilder Kampf statt Gleichgewicht: Ingrimm, Wildheit und Raubtierschläge - zwischen den Heilungen als Katze kämpfen.",
+            titleEN="Cat healer",
+            descEN="Feral as secondary tree instead of Balance: Furor, Ferocity and Predatory Strikes - fight as a cat between heals.",
             path={
               {
                 from=10,
@@ -14698,7 +17538,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Mehr Intelligenz; als Bär mehr Ausdauer, als Katze mehr Stärke",
+                fxEN="More intellect; more stamina as a bear, more strength as a cat",
               },
               {
                 from=15,
@@ -14709,7 +17551,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Ein Teil deiner Manaregeneration läuft auch beim Zaubern weiter",
+                fxEN="Part of your mana regeneration continues while casting",
               },
               {
                 from=18,
@@ -14720,7 +17564,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilende Berührung und Wildwuchs gehen schneller, dazu etwas mehr Schaden",
+                fxEN="Healing Touch and Wild Growth are faster, plus a bit more damage",
               },
               {
                 from=20,
@@ -14731,7 +17577,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Wenn Verjüngung oder Nachwachsen auslaufen, heilen sie noch einmal",
+                fxEN="When Rejuvenation or Regrowth expire, they heal once more",
               },
               {
                 from=21,
@@ -14742,7 +17590,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=25,
@@ -14753,7 +17603,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Verbraucht deine Verjüngung oder dein Nachwachsen für eine sofortige große Heilung",
+                fxEN="Consumes your Rejuvenation or Regrowth for an instant big heal",
               },
               {
                 from=26,
@@ -14764,7 +17616,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Verjüngung heilt mehr",
+                fxEN="Rejuvenation heals for more",
               },
               {
                 from=29,
@@ -14775,7 +17629,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Alle Heilungen fallen größer aus",
+                fxEN="All heals are bigger",
               },
               {
                 from=30,
@@ -14786,7 +17642,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Dein nächster Naturzauber geht sofort",
+                fxEN="Your next Nature spell is instant",
               },
               {
                 from=31,
@@ -14797,7 +17655,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Mehr Willenskraft",
+                fxEN="More spirit",
               },
               {
                 from=34,
@@ -14808,7 +17668,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Heilende Berührung und Gelassenheit kosten weniger Mana",
+                fxEN="Healing Touch and Tranquility cost less mana",
               },
               {
                 from=35,
@@ -14819,7 +17681,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wiederherstellung",
                 ms=false,
+                treeEN="Restoration",
                 fx="Nachwachsen heilt viel öfter kritisch",
+                fxEN="Regrowth crits much more often",
               },
               {
                 from=40,
@@ -14830,7 +17694,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wiederherstellung",
                 ms=true,
+                treeEN="Restoration",
                 fx="Heilt dein Ziel und die Gruppe um es herum über Zeit",
+                fxEN="Heals your target and the group around it over time",
               },
               {
                 from=41,
@@ -14841,7 +17707,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Beim Gestaltwechsel startest du mit Wut bzw. Energie",
+                fxEN="You start with rage or energy when you shapeshift",
               },
               {
                 from=46,
@@ -14852,7 +17720,9 @@ TalentKompassData = {
                 mx=5,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Deine Katzen- und Bärenangriffe kosten weniger",
+                fxEN="Your cat and bear attacks cost less",
               },
               {
                 from=51,
@@ -14863,7 +17733,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Katzengestalt läuft schneller und weicht häufiger aus",
+                fxEN="Cat Form runs faster and dodges more often",
               },
               {
                 from=53,
@@ -14874,7 +17746,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Rüstung - Verteidigungswerte zählen mit",
+                fxEN="More armor in animal form - defense stats count too",
               },
               {
                 from=56,
@@ -14885,7 +17759,9 @@ TalentKompassData = {
                 mx=3,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Angriffskraft",
+                fxEN="More attack power in animal form",
               },
               {
                 from=59,
@@ -14896,7 +17772,9 @@ TalentKompassData = {
                 mx=1,
                 tree="Wilder Kampf",
                 ms=true,
+                treeEN="Feral Combat",
                 fx="Stapelbare Blutung für Bären - guter Aggro-Aufbau",
+                fxEN="Stacking bleed for bears - good for building threat",
               },
               {
                 from=60,
@@ -14907,7 +17785,9 @@ TalentKompassData = {
                 mx=2,
                 tree="Wilder Kampf",
                 ms=false,
+                treeEN="Feral Combat",
                 fx="Als Bär gibt es Wut bei Crits, als Katze Extra-Combo-Punkte",
+                fxEN="As a bear you gain rage on crits, as a cat extra combo points",
               },
             },
             dist="0/20/31",
@@ -14918,7 +17798,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Beim Gestaltwechsel startest du mit Wut bzw. Energie",
+                fxEN="You start with rage or energy when you shapeshift",
               },
               {
                 en="Ferocity",
@@ -14926,7 +17808,9 @@ TalentKompassData = {
                 d=5,
                 t=5,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Deine Katzen- und Bärenangriffe kosten weniger",
+                fxEN="Your cat and bear attacks cost less",
               },
               {
                 en="Feral Swiftness",
@@ -14934,7 +17818,9 @@ TalentKompassData = {
                 d=2,
                 t=2,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Katzengestalt läuft schneller und weicht häufiger aus",
+                fxEN="Cat Form runs faster and dodges more often",
               },
               {
                 en="Thick Hide",
@@ -14942,7 +17828,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Rüstung - Verteidigungswerte zählen mit",
+                fxEN="More armor in animal form - defense stats count too",
               },
               {
                 en="Predatory Strikes",
@@ -14950,7 +17838,9 @@ TalentKompassData = {
                 d=3,
                 t=3,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="In Tiergestalt mehr Angriffskraft",
+                fxEN="More attack power in animal form",
               },
               {
                 en="Lacerate",
@@ -14958,7 +17848,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Stapelbare Blutung für Bären - guter Aggro-Aufbau",
+                fxEN="Stacking bleed for bears - good for building threat",
               },
               {
                 en="Blood Frenzy",
@@ -14966,7 +17858,9 @@ TalentKompassData = {
                 d=1,
                 t=1,
                 tree="Wilder Kampf",
+                treeEN="Feral Combat",
                 fx="Als Bär gibt es Wut bei Crits, als Katze Extra-Combo-Punkte",
+                fxEN="As a bear you gain rage on crits, as a cat extra combo points",
               },
             },
             minus={
@@ -14976,6 +17870,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Moonglow",
@@ -14983,6 +17878,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Nature's Majesty",
@@ -14990,6 +17886,7 @@ TalentKompassData = {
                 d=2,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Nature's Splendor",
@@ -14997,6 +17894,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Starlight Wrath",
@@ -15004,6 +17902,7 @@ TalentKompassData = {
                 d=5,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Insect Swarm",
@@ -15011,6 +17910,7 @@ TalentKompassData = {
                 d=1,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
               {
                 en="Vengeance",
@@ -15018,6 +17918,7 @@ TalentKompassData = {
                 d=3,
                 t=0,
                 tree="Gleichgewicht",
+                treeEN="Balance",
               },
             },
           },
@@ -15026,6 +17927,7 @@ TalentKompassData = {
     },
   },
   tips={"Training von 1 bis 60 kostet laut Patchnotes vom 2. Nov. rund 206-207 Gold - plane Gold dafür ein.","Neue Zauber landen nicht mehr automatisch in der Aktionsleiste: nach jedem Besuch beim Lehrer das Zauberbuch öffnen.","Grundsatz aus Classic gilt weiter: Ränge von Zaubern, die du nicht benutzt, kannst du auslassen und später nachholen.","Dual Spec kaufst du beim Klassenlehrer (ab 40). Spieler berichten ~50 Gold; Blizzard hat den Preis nicht angekündigt.","Umskillen: Spieler berichten 1 Gold, dann 5 Gold. Legacy-Vorteil Talented gibt Punkte fünf Stufen früher."},
-  version="0.2.0",
+  tipsEN={"Training from 1 to 60 costs about 206-207 gold according to the Nov 2 patch notes - set gold aside for it.","New spells are no longer placed on your action bars automatically: open your spellbook after every trainer visit.","The old Classic rule still applies: you can skip ranks of spells you don't use and buy them later.","Dual Spec is bought from your class trainer (level 40+). Players report about 50 gold; Blizzard has not announced the price.","Respec: players report 1 gold, then 5 gold. The legacy perk Talented gives you points five levels earlier."},
+  version="0.3.0",
   stand="Client 1.60.1, Hotfixes bis 5.12.2026",
 }

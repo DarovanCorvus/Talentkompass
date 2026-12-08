@@ -9,7 +9,9 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
 - `tools/data/fv_trees.py`: Talentbäume (EN|DE|Maxrang|Punkte nötig|Rohtext des Effekts).
 - `tools/data/fv_builds.py`: Standard-Build je Spezialisierung (31 Haupt- + 20 Zweitbaum).
 - `tools/data/alt_builds.py`: unkonventionelle Builds (Abschnitt `"forever"`).
-- `tools/data/fx_new.py`: die im Addon angezeigten Effekt-Texte – **eigene Worte**, keine Kopien.
+- `tools/data/fx_new.py`: die im Addon angezeigten Effekt-Texte auf Deutsch – **eigene Worte**, keine Kopien.
+- `tools/data/fx_en.py`: dieselben Effekt-Texte auf Englisch. Jede Änderung an `fx_new.py` auch hier nachziehen.
+- `tools/data/texts_en.py`: englische Texte für Klassen und Spezialisierungen (Gegenstück zu `appdata.json`).
 - `tools/data/appdata.json`: Texte der Web-App (Spec-Infos, Fallen, Klassenlehrer, Wörterbuch).
 - `tools/build.py`: prüft alle Builds (Reihen-Voraussetzungen, Maximalränge, 51 Punkte) und schreibt `Data.lua`.
 - `tools/test_addon.py`: testet das Addon in einer nachgebauten WoW-Umgebung (Lua 5.1, `pip install lupa`).
@@ -19,7 +21,8 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
    https://wowforevertalents.com/<klasse>/ (Bäume, Reihen, Ränge, Effekte, Datenstand).
 2. Abweichungen zu `fv_trees.py` feststellen (neue, entfernte, verschobene Talente; geänderte Ränge oder Effekte).
 3. Daten anpassen. Ist ein Talent eines Builds weggefallen oder verschoben, den Build so anpassen,
-   dass er gültig bleibt und seinen Charakter behält. Neue Effekt-Texte in eigenen Worten in `fx_new.py`.
+   dass er gültig bleibt und seinen Charakter behält. Neue Effekt-Texte in eigenen Worten in `fx_new.py`
+   **und** auf Englisch in `fx_en.py`; geänderte Klassen-/Spec-Texte auch in `texts_en.py`.
 4. `python3 tools/build.py` und `python3 tools/test_addon.py` müssen fehlerfrei durchlaufen.
 5. Neuer Client-Patch (neue Interface-Nummer)? Dann `## Interface` in `TalentKompass.toc` anpassen.
 6. `## Version` erhöhen (Patch-Stelle für Datenpflege, z. B. 0.2.0 → 0.2.1), `CHANGELOG.md` ergänzen,
