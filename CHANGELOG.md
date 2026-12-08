@@ -1,5 +1,9 @@
 # Talentkompass
 
+## 0.3.1
+- Erste Veröffentlichung auf CurseForge. / First release on CurseForge.
+- Lizenz: MIT. / License: MIT.
+
 ## 0.3.0
 - Englische Sprache: Oberfläche, Erklärungen, Fallen, Klassenlehrer-Tipps und alle Effekt-Texte.
   Die Sprache folgt dem Spiel-Client; mit `/tk sprache de` bzw. `/tk lang en` lässt sie sich umstellen.
