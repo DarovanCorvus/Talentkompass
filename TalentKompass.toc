@@ -2,8 +2,10 @@
 ## Title: Talentkompass
 ## Notes: Talent builds for WoW Forever: level by level, with explanations, traps, class trainer tips and unconventional builds.
 ## Notes-deDE: Talent-Builds für WoW Forever: Stufe für Stufe, mit Erklärungen, Fallen, Klassenlehrer-Tipps und unkonventionellen Builds.
-## Author: Talentkompass
-## Version: 0.3.0
+## Author: Maniac7505
+## Version: 0.3.1
+## X-Curse-Project-ID: 1862321
+## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## SavedVariables: TalentKompassDB
 ## SavedVariablesPerCharacter: TalentKompassCharDB
