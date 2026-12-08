@@ -36,7 +36,8 @@ UIParent=obj("ui") UISpecialFrames={} tinsert=table.insert
 Minimap=obj("mm") Minimap.GetWidth=function() return 140 end Minimap.GetCenter=function() return 100,100 end
 Minimap.GetEffectiveScale=function() return 1 end GameTooltip=obj("tt")
 function GetCursorPosition() return 150,60 end
-function GetLocale() return "deDE" end
+LOCALE="deDE"
+function GetLocale() return LOCALE end
 CLASS="WARRIOR" LEVEL=1
 function UnitClass() return "x",CLASS end
 function UnitLevel() return LEVEL end
@@ -52,7 +53,10 @@ g = lua.globals()
 events = g.FRAMES[1]; fire = events._scripts.OnEvent
 fire(events, "ADDON_LOADED", "TalentKompass")
 errs = []
-for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]:
+GERMAN_WORDS = ["Stufe", "Rang ", "Schlüsseltalent", "Verteilung", "Zusätzlich", "Unbedingt", "Spezialisierung", " und ", " der ", " die ", " das "]
+for loc in ("deDE", "enUS"):
+  g.LOCALE = loc
+  for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]:
     g.CLASS = cls; g.LEVEL = 25
     fire(events, "PLAYER_LOGIN", None)
     for spec in (1, 2, 3):
@@ -61,12 +65,20 @@ for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE",
             n = len(g.TEXTS)
             g.SlashCmdList.TALENTKOMPASS(tab)
             text = "\n".join(g.TEXTS[k] for k in range(n + 1, len(g.TEXTS) + 1))
-            if len(text) < 150 or "nil" in text: errs.append(f"{cls} {spec} {tab}: zu wenig Text")
+            if len(text) < 150 or "nil" in text: errs.append(f"{loc} {cls} {spec} {tab}: zu wenig Text")
+            if loc == "enUS":
+                for w in GERMAN_WORDS:
+                    if w in text: errs.append(f"enUS {cls} {spec} {tab}: deutsches Wort '{w.strip()}'")
+        n = len(g.LOG)
         for lv in range(2, 61):
             g.LEVEL = lv; fire(events, "PLAYER_LEVEL_UP", lv)
+        if loc == "enUS":
+            chat = "\n".join(g.LOG[k] for k in range(n + 1, len(g.LOG) + 1))
+            for w in GERMAN_WORDS:
+                if w in chat: errs.append(f"enUS {cls} {spec} Chat: deutsches Wort '{w.strip()}'")
         g.LEVEL = 25
 fire(events, "TRAINER_SHOW", None)
-for cmd in ["test", "fenster", "fenster", "minimap", "minimap", "ansage", "ansage", "lehrertipp", "lehrertipp", "hilfe"]:
+for cmd in ["sprache en", "sprache de", "lang xx", "trainer", "traps", "popup", "popup", "test", "fenster", "fenster", "minimap", "minimap", "ansage", "ansage", "lehrertipp", "lehrertipp", "hilfe"]:
     g.SlashCmdList.TALENTKOMPASS(cmd)
 mb = g.TalentKompassMinimapButton
 for k in ("OnEnter",): mb._scripts[k](mb)
@@ -76,4 +88,4 @@ pop = g.TalentKompassPopup
 pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
 if errs:
     print("FEHLER:"); [print("  - " + e) for e in errs]; sys.exit(1)
-print(f"Addon-Test bestanden: 9 Klassen, 27 Spezialisierungen, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")
+print(f"Addon-Test bestanden: Deutsch und Englisch, 9 Klassen, 27 Spezialisierungen, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")

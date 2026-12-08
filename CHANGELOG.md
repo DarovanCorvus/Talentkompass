@@ -1,5 +1,12 @@
 # Talentkompass
 
+## 0.3.0
+- Englische Sprache: Oberfläche, Erklärungen, Fallen, Klassenlehrer-Tipps und alle Effekt-Texte.
+  Die Sprache folgt dem Spiel-Client; mit `/tk sprache de` bzw. `/tk lang en` lässt sie sich umstellen.
+- Alle Befehle funktionieren auf Deutsch und Englisch (z. B. `/tk lehrer` = `/tk trainer`).
+- English language: interface, explanations, traps, class trainer tips and all effect texts.
+  The language follows your game client; switch with `/tk lang en` or `/tk lang de`.
+
 ## 0.2.0
 - Hinweisfenster beim Stufenaufstieg: zeigt das nächste Talent, seinen Rang und was es bewirkt.
 - Knopf an der Minikarte (Linksklick: Fenster, Rechtsklick: Klassenlehrer-Tipps, ziehen zum Verschieben).

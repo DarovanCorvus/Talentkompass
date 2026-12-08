@@ -1,4 +1,4 @@
-TALENTKOMPASS 0.2.0 – Talent-Builds für WoW Forever
+TALENTKOMPASS 0.3.0 – Talent-Builds für WoW Forever
 =====================================================
 
 INSTALLATION
@@ -19,9 +19,10 @@ BEFEHLE
 /tk minimap       Knopf an der Minikarte an/aus
 /tk ansage        Chat-Hinweis beim Stufenaufstieg an/aus
 /tk lehrertipp    Hinweis beim Klassenlehrer an/aus
+/tk sprache de|en Sprache wählen (Standard: wie der Spiel-Client)
 /tk hilfe         alle Befehle
 
 HINWEISE
 - Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an, welcher Punkt dran ist.
 - Datenstand: WoW Forever Client 1.60.1, Hotfixes bis 5. Dezember 2026.
-- Talentnamen erscheinen im deutschen Client auf Deutsch, sonst auf Englisch.
+- Sprache: folgt dem Spiel-Client (Deutsch oder Englisch), umstellbar mit /tk sprache de|en.
