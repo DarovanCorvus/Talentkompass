@@ -1,0 +1,105 @@
+# Talentkompass
+
+**Dein Wegweiser durch die Talentbäume von WoW Forever – Stufe für Stufe.**
+*Your guide through the WoW Forever talent trees – level by level. (English below)*
+
+---
+
+## Deutsch
+
+Mit Forever wurden fast alle Talentbäume neu geschrieben. Alte Classic-Guides passen kaum noch, und die
+Talentbeschreibungen im Spiel sagen selten, worauf es wirklich ankommt. Hier hilft der **Talentkompass**:
+Bei jedem Stufenaufstieg siehst du, welches Talent als Nächstes dran ist und was es dir bringt.
+
+Es geht dabei nicht um den schnellsten Weg auf Stufe 60. Du sollst deine Klasse verstehen und mehr Spaß
+mit ihr haben.
+
+### Was das Addon kann
+- **Build-Pfad für alle 9 Klassen und 27 Spezialisierungen**, von Stufe 10 bis 60. Zu jedem Talent gibt
+  es eine kurze Erklärung, die Schlüsseltalente sind markiert.
+- **Hinweisfenster beim Stufenaufstieg:** Es zeigt, welches Talent jetzt dran ist und welches danach
+  kommt. Auf Wunsch gibt es den Hinweis zusätzlich im Chat.
+- **Fallen & Schlüsseltalente:** Welche Talente einen Build tragen und welche nur gut klingen.
+- **Klassenlehrer-Tipps:** Was du unbedingt lernen solltest und was du getrost übergehen kannst. Wenn du
+  einen Klassenlehrer ansprichst, erinnert dich das Addon daran.
+- **Unkonventionelle Builds:** Für jede Spezialisierung eine ungewöhnliche Alternative mit eigenem Pfad.
+  Mit einem Klick folgst du ihr statt dem Standard-Build.
+- **Knopf an der Minikarte:** Ein Linksklick öffnet das Fenster, ein Rechtsklick die
+  Klassenlehrer-Tipps. Den Knopf kannst du verschieben.
+- **Deutsch und Englisch:** Das Addon folgt der Sprache deines Spiel-Clients, umstellen kannst du sie
+  jederzeit.
+
+Der Talentkompass **zeigt nur an**. Er verteilt keine Punkte und führt keine Aktionen für dich aus.
+
+### Befehle
+| Befehl | Wirkung |
+|---|---|
+| `/tk` | Fenster öffnen oder schließen |
+| `/tk lehrer` | Tipps für den Klassenlehrer |
+| `/tk fallen` | Schlüsseltalente und Fallen |
+| `/tk alt` | Unkonventioneller Build |
+| `/tk spec 1-3` | Spezialisierung wählen |
+| `/tk fenster` | Hinweisfenster beim Stufenaufstieg an/aus |
+| `/tk test` | Hinweisfenster zur Probe zeigen |
+| `/tk ansage` | Chat-Hinweis beim Stufenaufstieg an/aus |
+| `/tk minimap` | Knopf an der Minikarte an/aus |
+| `/tk sprache de` / `/tk sprache en` | Sprache wählen |
+| `/tk hilfe` | Alle Befehle anzeigen |
+
+### Aktuell gehalten
+Die Talentdaten werden jede Woche mit den Forever-Patchnotes abgeglichen und bei Änderungen angepasst.
+
+---
+
+## English
+
+Forever rewrote almost every talent tree. Old Classic guides barely fit anymore, and the in-game tooltips
+rarely tell you what really matters. **Talentkompass** helps here: every time you level up, it shows you
+which talent comes next and what it does for you.
+
+The goal isn't the fastest route to 60. It's understanding your class and having more fun with it.
+
+### Features
+- **Build paths for all 9 classes and 27 specializations**, from level 10 to 60, with a short explanation
+  for every talent and the key talents marked.
+- **Level-up popup** showing your talent for this level and the next one. Optionally also in chat.
+- **Traps & key talents:** which talents carry a build and which ones just sound good.
+- **Class trainer tips:** what you should definitely learn and what's safe to skip, plus a reminder when
+  you talk to your trainer.
+- **Unconventional builds:** an unusual alternative with its own path for every spec. Follow it instead
+  of the standard build with one click.
+- **Minimap button:** left-click opens the window, right-click opens the trainer tips. You can drag the
+  button to move it.
+- **English and German:** follows your game client's language, and you can switch at any time.
+
+Talentkompass **only displays information**. It never spends points or performs actions for you.
+
+### Commands
+| Command | Effect |
+|---|---|
+| `/tk` | Open or close the window |
+| `/tk trainer` | Class trainer tips |
+| `/tk traps` | Key talents and traps |
+| `/tk alt` | Unconventional build |
+| `/tk spec 1-3` | Choose specialization |
+| `/tk popup` | Level-up popup on/off |
+| `/tk test` | Preview the popup |
+| `/tk announce` | Level-up chat message on/off |
+| `/tk minimap` | Minimap button on/off |
+| `/tk lang en` / `/tk lang de` | Choose language |
+| `/tk help` | List all commands |
+
+### Kept up to date
+The talent data is checked every week against the Forever patch notes and updated when something changes.
+
+---
+
+## Mitwirkende / Credits
+- **Autor / Author:** Maniac7505 (im Spiel / in-game: Vaeltis Windbringer)
+- **Tester:** Neongard Aragoth, Vaeltis Windbringer
+
+Fehler gefunden oder einen Vorschlag? Schreib einen Kommentar oder öffne ein Issue auf GitHub.
+*Found a bug or have a suggestion? Leave a comment or open an issue on GitHub.*
+
+*Talentkompass ist ein Fan-Projekt und steht in keiner Verbindung zu Blizzard Entertainment.*
+*Talentkompass is a fan project and is not affiliated with Blizzard Entertainment.*
