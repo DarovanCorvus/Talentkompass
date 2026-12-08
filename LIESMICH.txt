@@ -1,0 +1,27 @@
+TALENTKOMPASS 0.2.0 – Talent-Builds für WoW Forever
+=====================================================
+
+INSTALLATION
+1. Den Ordner "TalentKompass" in den AddOns-Ordner von WoW Forever kopieren:
+   ...\World of Warcraft\<Forever-Ordner>\Interface\AddOns\TalentKompass\
+   Im Ordner müssen direkt TalentKompass.toc, Data.lua und Core.lua liegen.
+2. Spiel starten, im Charakterauswahl-Bildschirm auf "AddOns" klicken
+   und "Talentkompass" aktivieren.
+
+BEFEHLE
+/tk               Fenster öffnen oder schließen
+/tk lehrer        Tipps für den Klassenlehrer
+/tk fallen        Schlüsseltalente und Fallen
+/tk alt           unkonventioneller Build
+/tk spec 1|2|3    Spezialisierung wählen
+/tk fenster       Hinweisfenster beim Stufenaufstieg an/aus
+/tk test          Hinweisfenster zur Probe zeigen
+/tk minimap       Knopf an der Minikarte an/aus
+/tk ansage        Chat-Hinweis beim Stufenaufstieg an/aus
+/tk lehrertipp    Hinweis beim Klassenlehrer an/aus
+/tk hilfe         alle Befehle
+
+HINWEISE
+- Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an, welcher Punkt dran ist.
+- Datenstand: WoW Forever Client 1.60.1, Hotfixes bis 5. Dezember 2026.
+- Talentnamen erscheinen im deutschen Client auf Deutsch, sonst auf Englisch.

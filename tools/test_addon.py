@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Talentkompass: testet Data.lua und Core.lua in einer nachgebauten WoW-Umgebung (Lua 5.1).
+
+Benötigt: pip install lupa
+Prüft: beide Dateien kompilieren unter Lua 5.1; alle Klassen, Spezialisierungen und Reiter
+erzeugen Text; Stufenaufstiege 2-60 laufen ohne Fehler; Hinweisfenster, Minikarten-Knopf und Befehle.
+"""
+import os, sys
+import lupa.lua51 as lupa
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+lua = lupa.LuaRuntime(unpack_returned_tuples=True)
+for f in ("Data.lua", "Core.lua"):
+    err = lua.eval('function(s,n) local f,e=loadstring(s,n); return e end')(open(os.path.join(ROOT, f), encoding="utf-8").read(), f)
+    if err: print("Lua-Fehler:", err); sys.exit(1)
+
+lua.execute(r'''
+LOG={} TEXTS={} FRAMES={}
+local function obj(kind)
+  local o={_scripts={},_shown=true,_kind=kind}
+  return setmetatable(o,{__index=function(t,k)
+    return function(self,...)
+      if k=="SetScript" then local n,f=...; self._scripts[n]=f
+      elseif k=="Show" then self._shown=true; if self._scripts.OnShow then self._scripts.OnShow(self) end
+      elseif k=="Hide" then self._shown=false
+      elseif k=="IsShown" then return self._shown
+      elseif k=="SetText" then self._text=...; if rawget(self,"_isText") then TEXTS[#TEXTS+1]=... end
+      elseif k=="GetStringHeight" then return 14
+      elseif k=="CreateFontString" then local f=obj("fs"); f._isText=true; return f
+      elseif k=="CreateTexture" then return obj("tex")
+      elseif k=="GetPoint" then return "CENTER",nil,"CENTER",0,0
+      end
+    end end})
+end
+function CreateFrame(kind,name) local o=obj(kind); FRAMES[#FRAMES+1]=o; if name then _G[name]=o end; o._shown=false; return o end
+UIParent=obj("ui") UISpecialFrames={} tinsert=table.insert
+Minimap=obj("mm") Minimap.GetWidth=function() return 140 end Minimap.GetCenter=function() return 100,100 end
+Minimap.GetEffectiveScale=function() return 1 end GameTooltip=obj("tt")
+function GetCursorPosition() return 150,60 end
+function GetLocale() return "deDE" end
+CLASS="WARRIOR" LEVEL=1
+function UnitClass() return "x",CLASS end
+function UnitLevel() return LEVEL end
+function UnitExists() return true end
+function print(...) LOG[#LOG+1]=table.concat({...}," ") end
+C_Timer={After=function(t,f) f() end}
+function strtrim(s) return (s:gsub("^%s+",""):gsub("%s+$","")) end
+SlashCmdList={}
+''')
+lua.execute(open(os.path.join(ROOT, "Data.lua"), encoding="utf-8").read())
+lua.eval('function(s) return loadstring(s,"Core.lua") end')(open(os.path.join(ROOT, "Core.lua"), encoding="utf-8").read())("TalentKompass")
+g = lua.globals()
+events = g.FRAMES[1]; fire = events._scripts.OnEvent
+fire(events, "ADDON_LOADED", "TalentKompass")
+errs = []
+for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]:
+    g.CLASS = cls; g.LEVEL = 25
+    fire(events, "PLAYER_LOGIN", None)
+    for spec in (1, 2, 3):
+        g.SlashCmdList.TALENTKOMPASS(f"spec {spec}")
+        for tab in ["pfad", "fallen", "lehrer", "alt"]:
+            n = len(g.TEXTS)
+            g.SlashCmdList.TALENTKOMPASS(tab)
+            text = "\n".join(g.TEXTS[k] for k in range(n + 1, len(g.TEXTS) + 1))
+            if len(text) < 150 or "nil" in text: errs.append(f"{cls} {spec} {tab}: zu wenig Text")
+        for lv in range(2, 61):
+            g.LEVEL = lv; fire(events, "PLAYER_LEVEL_UP", lv)
+        g.LEVEL = 25
+fire(events, "TRAINER_SHOW", None)
+for cmd in ["test", "fenster", "fenster", "minimap", "minimap", "ansage", "ansage", "lehrertipp", "lehrertipp", "hilfe"]:
+    g.SlashCmdList.TALENTKOMPASS(cmd)
+mb = g.TalentKompassMinimapButton
+for k in ("OnEnter",): mb._scripts[k](mb)
+mb._scripts.OnClick(mb, "LeftButton"); mb._scripts.OnClick(mb, "RightButton")
+mb._scripts.OnDragStart(mb); mb._scripts.OnUpdate(); mb._scripts.OnDragStop(mb)
+pop = g.TalentKompassPopup
+pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
+if errs:
+    print("FEHLER:"); [print("  - " + e) for e in errs]; sys.exit(1)
+print(f"Addon-Test bestanden: 9 Klassen, 27 Spezialisierungen, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")

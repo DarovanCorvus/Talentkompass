@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Talentkompass: prüft alle Forever-Builds und erzeugt Data.lua.
+
+Aufruf:
+  python3 tools/build.py          # prüfen und Data.lua neu schreiben
+  python3 tools/build.py --check  # nur prüfen; Fehler, wenn Data.lua veraltet ist
+
+Datenquellen (tools/data/):
+  fv_trees.py    Talentbäume: Name EN|DE|Maxrang|Punkte nötig|Effekt (Rohtext)
+  fv_builds.py   Standard-Build je Spezialisierung (Haupt- und Zweitbaum)
+  alt_builds.py  Unkonventionelle Builds (Teil "forever")
+  fx_new.py      Effekt-Texte, die im Addon angezeigt werden (eigene Worte)
+  appdata.json   Texte aus der Web-App (Spec-Infos, Fallen, Klassenlehrer, Wörterbuch)
+"""
+import json, os, re, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "tools", "data")
+ns = {}
+for f in ("fv_trees.py", "fv_builds.py", "alt_builds.py", "fx_new.py"):
+    exec(open(os.path.join(DATA, f), encoding="utf-8").read(), ns)
+T, B, A, NFX = ns["T"], ns["B"], ns["A"]["forever"], ns["NFX"]
+app = json.load(open(os.path.join(DATA, "appdata.json"), encoding="utf-8"))
+VERSION = re.search(r"## Version: (\S+)", open(os.path.join(ROOT, "TalentKompass.toc"), encoding="utf-8").read()).group(1)
+STAND = app.get("stand", "Client 1.60.1, Hotfixes bis 5.12.2026")
+
+errors = []
+TREES = {c: {r["en"]: dict(r, tree=tn) for tn, rows in v for r in rows} for c, v in T.items()}
+TREENAMES = {c: [tn for tn, _ in v] for c, v in T.items()}
+
+# ---------------------------------------------------------------- Prüfung
+def validate(tag, c, picks):
+    spent, have = {}, {}
+    for tree, en, k in picks:
+        r = TREES[c].get(en)
+        if not r or r["tree"] != tree:
+            errors.append(f"{tag}: '{en}' gibt es nicht im Baum {tree}"); continue
+        if spent.get(tree, 0) < r["thr"]:
+            errors.append(f"{tag}: '{en}' braucht {r['thr']} Punkte in {tree}, vorhanden {spent.get(tree, 0)}")
+        have[en] = have.get(en, 0) + k
+        if have[en] > r["mx"]:
+            errors.append(f"{tag}: '{en}' hat {have[en]} von maximal {r['mx']} Rängen")
+        if en not in NFX.get(c, {}):
+            errors.append(f"{tag}: Effekt-Text für '{en}' fehlt in fx_new.py")
+        spent[tree] = spent.get(tree, 0) + k
+    total = sum(spent.values())
+    if total != 51:
+        errors.append(f"{tag}: {total} statt 51 Punkte")
+    return have
+
+def std_picks(c, sk):
+    (t1, p1), (t2, p2) = B[c][sk]
+    out = [(t1, p[0], p[1]) for p in p1] + [(t2, p[0], p[1]) for p in p2]
+    if sum(p[1] for p in p1) != 31:
+        errors.append(f"{c}/{sk}: Hauptbaum hat nicht 31 Punkte")
+    return out
+
+def alt_picks(c, sk):
+    spec = A[c][sk]
+    if not spec: return None
+    std = std_picks(c, sk); out = []
+    for tree, txt in spec:
+        if txt == "STD":
+            out += [p for p in std if p[0] == tree]
+        else:
+            for x in txt.split(";"):
+                n, k = x.rsplit(":", 1); out.append((tree, n, int(k)))
+    return out
+
+# ---------------------------------------------------------------- Texte
+DE = dict(app["DE"]); DE.update(app["DEF"])
+for c in T.values():
+    for _, rows in c:
+        for r in rows: DE.setdefault(r["en"], r["de"])
+SAME = {r["en"] for c in T.values() for _, rows in c for r in rows if r["en"] == r["de"]} | {"Seal of Fury", "Holy Strike", "Call of the Elements"}
+RX = re.compile(r"(?<![A-Za-z])(" + "|".join(re.escape(k) for k in sorted(set(DE) | SAME, key=len, reverse=True)) + r")(?![A-Za-z])")
+def de(s, c=None):
+    s = RX.sub(lambda m: DE.get(m.group(1), m.group(1)), s)
+    if c == "druid": s = re.sub(r"(?<![A-Za-zä])Furor(?![A-Za-z])", "Ingrimm", s)
+    return s
+def name(c, en): return "Ingrimm" if (c == "druid" and en == "Furor") else DE.get(en, en)
+
+def path_rows(c, picks, notes=None):
+    rows, lvl, have = [], 10, {}
+    for tree, en, k in picks:
+        r = TREES[c][en]; have[en] = have.get(en, 0) + k
+        note = (notes or {}).get(en, "")
+        rows.append({"from": lvl, "to": lvl + k - 1, "en": en, "de": name(c, en), "r": have[en], "mx": r["mx"],
+                     "tree": tree, "ms": r["mx"] == 1 and r["thr"] >= 10,
+                     "fx": NFX[c].get(en, r["fx"]) + (" - " + note if note else "")})
+        lvl += k
+    return rows
+
+def dist(c, picks):
+    d = [0, 0, 0]
+    for tree, _, k in picks: d[TREENAMES[c].index(tree)] += k
+    return "/".join(map(str, d))
+
+# ---------------------------------------------------------------- Lua-Ausgabe
+def asc(s):
+    for a, b in (("–", "-"), ("−", "-"), ("×", "x"), ("…", "..."), ("→", "->"), ("„", '"'), ("“", '"'), ("”", '"'), ("’", "'"), ("‘", "'"), ("\u00a0", " ")):
+        s = s.replace(a, b)
+    return s
+def L(s): return '"' + asc(s).replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
+def lua(v, ind=""):
+    if isinstance(v, str): return L(v)
+    if isinstance(v, bool): return "true" if v else "false"
+    if isinstance(v, (int, float)): return str(v)
+    if v is None: return "nil"
+    if isinstance(v, list):
+        if all(not isinstance(x, (dict, list)) for x in v): return "{" + ",".join(lua(x) for x in v) + "}"
+        return "{\n" + "".join(ind + "  " + lua(x, ind + "  ") + ",\n" for x in v) + ind + "}"
+    return "{\n" + "".join(f"{ind}  {k}={lua(x, ind + '  ')},\n" for k, x in v.items()) + ind + "}"
+
+TOK = {"warrior": "WARRIOR", "paladin": "PALADIN", "hunter": "HUNTER", "rogue": "ROGUE", "priest": "PRIEST",
+       "shaman": "SHAMAN", "mage": "MAGE", "warlock": "WARLOCK", "druid": "DRUID"}
+CNAME = {"warrior": "Krieger", "paladin": "Paladin", "hunter": "Jäger", "rogue": "Schurke", "priest": "Priester",
+         "shaman": "Schamane", "mage": "Magier", "warlock": "Hexenmeister", "druid": "Druide"}
+
+data = {"classes": {}, "tips": [de(t) for t in app["FVTRAIN"]], "version": VERSION, "stand": STAND}
+for c, fvc in app["FV"].items():
+    cl = {"name": CNAME[c], "changes": [de(x, c) for x in fvc["ch"]],
+          "learn": [de(x, c) for x in app["CLASSIC"][c]["learn"]], "skip": [de(x, c) for x in app["CLASSIC"][c]["skip"]], "specs": []}
+    for sk, sp in fvc["specs"].items():
+        sp_picks = std_picks(c, sk)
+        std_have = validate(f"Standard {c}/{sk}", c, sp_picks)
+        notes = {p[0]: p[2] for t in B[c][sk] for p in t[1] if len(p) > 2}
+        x = app["FVEXTRA"][f"{c}.{sk}"]
+        s = {"key": sk, "name": sp["n"], "role": sp["role"], "cap": de(sp["cap"], c), "m16": de(sp["m16"], c),
+             "fun": de(sp["fun"], c), "dist": dist(c, sp_picks), "trap": [de(x["t"][0], c), de(x["t"][1], c)],
+             "path": path_rows(c, sp_picks, notes)}
+        alt = {"title": de(x["a"][0], c), "desc": de(x["a"][1], c)}
+        ap = alt_picks(c, sk)
+        if ap:
+            have = validate(f"Unkonventionell {c}/{sk}", c, ap)
+            alt["path"] = path_rows(c, ap)
+            alt["dist"] = dist(c, ap)
+            alt["plus"] = [{"en": n, "de": name(c, n), "d": v - std_have.get(n, 0), "t": v, "tree": TREES[c][n]["tree"], "fx": NFX[c].get(n, "")}
+                           for n, v in have.items() if v > std_have.get(n, 0)]
+            alt["minus"] = [{"en": n, "de": name(c, n), "d": v - have.get(n, 0), "t": have.get(n, 0), "tree": TREES[c][n]["tree"]}
+                            for n, v in std_have.items() if v > have.get(n, 0)]
+        s["alt"] = alt
+        cl["specs"].append(s)
+    data["classes"][TOK[c]] = cl
+
+if errors:
+    print("FEHLER:"); [print("  - " + e) for e in errors]; sys.exit(1)
+
+out = "-- Talentkompass: Daten (automatisch erzeugt mit tools/build.py - nicht von Hand bearbeiten)\n-- Stand: " + STAND + "\nTalentKompassData = " + lua(data) + "\n"
+target = os.path.join(ROOT, "Data.lua")
+if "--check" in sys.argv:
+    cur = open(target, encoding="utf-8").read() if os.path.exists(target) else ""
+    if cur != out:
+        print("Data.lua ist nicht aktuell: bitte 'python3 tools/build.py' ausführen."); sys.exit(1)
+    print("Alle Builds gültig, Data.lua ist aktuell.")
+else:
+    open(target, "w", encoding="utf-8").write(out)
+    print("Alle 27 Standard-Builds und alle unkonventionellen Builds gültig. Data.lua geschrieben.")

@@ -1,0 +1,37 @@
+# Anweisungen für die Pflege des Talentkompass
+
+Dieses Repository enthält das WoW-Forever-Addon „Talentkompass“ (Lua) und die Werkzeuge,
+die seine Daten erzeugen und prüfen. Besitzer: DarovanCorvus. Sprache für alles, was der
+Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
+
+## Aufbau
+- `TalentKompass.toc`, `Core.lua`: das Addon. `Data.lua` wird **erzeugt**, nie von Hand ändern.
+- `tools/data/fv_trees.py`: Talentbäume (EN|DE|Maxrang|Punkte nötig|Rohtext des Effekts).
+- `tools/data/fv_builds.py`: Standard-Build je Spezialisierung (31 Haupt- + 20 Zweitbaum).
+- `tools/data/alt_builds.py`: unkonventionelle Builds (Abschnitt `"forever"`).
+- `tools/data/fx_new.py`: die im Addon angezeigten Effekt-Texte – **eigene Worte**, keine Kopien.
+- `tools/data/appdata.json`: Texte der Web-App (Spec-Infos, Fallen, Klassenlehrer, Wörterbuch).
+- `tools/build.py`: prüft alle Builds (Reihen-Voraussetzungen, Maximalränge, 51 Punkte) und schreibt `Data.lua`.
+- `tools/test_addon.py`: testet das Addon in einer nachgebauten WoW-Umgebung (Lua 5.1, `pip install lupa`).
+
+## Ablauf einer Datenpflege
+1. Quellen prüfen: Blizzards Forever-Patchnotes und Hotfixes, dann
+   https://wowforevertalents.com/<klasse>/ (Bäume, Reihen, Ränge, Effekte, Datenstand).
+2. Abweichungen zu `fv_trees.py` feststellen (neue, entfernte, verschobene Talente; geänderte Ränge oder Effekte).
+3. Daten anpassen. Ist ein Talent eines Builds weggefallen oder verschoben, den Build so anpassen,
+   dass er gültig bleibt und seinen Charakter behält. Neue Effekt-Texte in eigenen Worten in `fx_new.py`.
+4. `python3 tools/build.py` und `python3 tools/test_addon.py` müssen fehlerfrei durchlaufen.
+5. Neuer Client-Patch (neue Interface-Nummer)? Dann `## Interface` in `TalentKompass.toc` anpassen.
+6. `## Version` erhöhen (Patch-Stelle für Datenpflege, z. B. 0.2.0 → 0.2.1), `CHANGELOG.md` ergänzen,
+   Datenstand in `appdata.json` (`"stand"`) aktualisieren.
+7. Änderungen auf einem **neuen Zweig** `pflege/JJJJ-MM-TT` committen und einen **Pull Request** öffnen.
+   Beschreibung auf Deutsch: was sich im Spiel geändert hat, welche Builds betroffen sind, Quellen mit Links.
+
+## Regeln
+- **Nie direkt auf `main` pushen.** Das Zusammenführen entscheidet der Besitzer; danach veröffentlicht
+  GitHub automatisch auf CurseForge.
+- Keine Daten erfinden. Ist eine Quelle nicht erreichbar oder unklar, nichts ändern und das im
+  Bericht sagen.
+- Gibt es keine Änderungen, keinen Pull Request öffnen.
+- Keine Geheimnisse (API-Schlüssel) in Dateien schreiben.
+- Das Addon darf keine Aktionen für den Spieler ausführen (Blizzard-Addon-Richtlinie): nur anzeigen.

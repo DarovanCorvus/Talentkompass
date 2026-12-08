@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Talentkompass
+## Notes: Talent-Builds für WoW Forever: Stufe für Stufe, mit Erklärungen, Fallen, Klassenlehrer-Tipps und unkonventionellen Builds.
+## Notes-deDE: Talent-Builds für WoW Forever: Stufe für Stufe, mit Erklärungen, Fallen, Klassenlehrer-Tipps und unkonventionellen Builds.
+## Author: Talentkompass
+## Version: 0.2.0
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: TalentKompassDB
+## SavedVariablesPerCharacter: TalentKompassCharDB
+## AddonCompartmentFunc: TalentKompass_OnAddonCompartmentClick
+
+Data.lua
+Core.lua
