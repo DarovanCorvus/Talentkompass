@@ -39,6 +39,7 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git tag "v${{ steps.ver.outputs.version }}"
           git push origin "v${{ steps.ver.outputs.version }}"
+      # Der Packager baut nur das Zip (-d); hochgeladen wird mit tools/upload_curseforge.sh.
       # Packager direkt aufrufen statt als Action: Die Action überspringt Pushes auf einen Zweig,
       # sobald der Commit ein Tag trägt ("Found future tag"), und wartet auf einen eigenen Tag-Lauf.
       # Ein mit GITHUB_TOKEN gesetzter Tag löst aber keinen neuen Lauf aus. Daher hier als
@@ -50,7 +51,9 @@ jobs:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          cp tools/upload_curseforge.sh /tmp/upload_curseforge.sh
           git fetch --tags --force
           git checkout -q "v${{ steps.ver.outputs.version }}"
           curl -sSfL https://raw.githubusercontent.com/BigWigsMods/packager/01e8631a69c69d7654c788d152630d5fed9e3812/release.sh -o /tmp/release.sh
-          GITHUB_EVENT_NAME=workflow_dispatch bash /tmp/release.sh
+          GITHUB_EVENT_NAME=workflow_dispatch bash /tmp/release.sh -d
+          bash /tmp/upload_curseforge.sh
