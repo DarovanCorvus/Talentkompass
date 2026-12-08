@@ -1,4 +1,4 @@
-TALENTKOMPASS 0.3.1 – Talent-Builds für WoW Forever
+TALENTKOMPASS 0.3.2 – Talent-Builds für WoW Forever
 =====================================================
 
 INSTALLATION

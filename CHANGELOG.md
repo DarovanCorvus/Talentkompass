@@ -1,8 +1,11 @@
 # Talentkompass
 
-## 0.3.1
+## 0.3.2
 - Erste Veröffentlichung auf CurseForge. / First release on CurseForge.
 - Lizenz: MIT. / License: MIT.
+
+## 0.3.1
+- Vorbereitung für CurseForge (wurde nicht hochgeladen). / CurseForge preparation (not uploaded).
 
 ## 0.3.0
 - Englische Sprache: Oberfläche, Erklärungen, Fallen, Klassenlehrer-Tipps und alle Effekt-Texte.
