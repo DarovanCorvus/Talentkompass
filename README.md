@@ -1,5 +1,7 @@
 # Talentkompass
 
+**Download:** [CurseForge – Talentkompass](https://www.curseforge.com/wow/addons/talentkompass-talent-compass)
+
 *English below.*
 
 Ein Addon für **WoW Forever**, das dir Stufe für Stufe zeigt, welches Talent dran ist –

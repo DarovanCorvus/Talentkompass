@@ -26,3 +26,5 @@ HINWEISE
 - Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an, welcher Punkt dran ist.
 - Datenstand: WoW Forever Client 1.60.1, Hotfixes bis 5. Dezember 2026.
 - Sprache: folgt dem Spiel-Client (Deutsch oder Englisch), umstellbar mit /tk sprache de|en.
+
+CurseForge: https://www.curseforge.com/wow/addons/talentkompass-talent-compass
