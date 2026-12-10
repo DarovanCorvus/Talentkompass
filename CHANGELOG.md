@@ -1,5 +1,12 @@
 # Talentkompass
 
+## 0.3.6
+**English**
+- Updated the description of Call of Thunder (Shaman, Elemental): since the hotfix of 7 December 2026 it also halves the mana cost of Lightning Bolt and Chain Lightning.
+
+**Deutsch**
+- Beschreibung von Ruf des Donners (Schamane, Elementar) aktualisiert: Seit dem Hotfix vom 7. Dezember 2026 halbiert das Talent zusätzlich die Manakosten von Blitzschlag und Kettenblitz.
+
 ## 0.3.5
 **English**
 - Fixed talent order: some talents require another talent at full rank (arrow in the talent tree). These prerequisites are now checked for every build.

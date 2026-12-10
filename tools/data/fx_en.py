@@ -234,7 +234,7 @@ NFX_EN = {
 "Ancestral Knowledge":"More intellect, so more mana",
 "Anticipation":"You dodge more often",
 "Call of Flame":"Fire totems and Flame Shock burn hotter",
-"Call of Thunder":"Lightning Bolt and Chain Lightning crit more often",
+"Call of Thunder":"Lightning Bolt and Chain Lightning crit more often and cost half the mana",
 "Concussion":"Lightning Bolt, Chain Lightning and Earth Shock deal more damage",
 "Convection":"Shocks and lightning spells cost less mana",
 "Earth's Grasp":"Stoneclaw and Earthbind Totem get stronger",

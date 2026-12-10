@@ -234,7 +234,7 @@ NFX = {
 "Ancestral Knowledge":"Mehr Intelligenz, also mehr Mana",
 "Anticipation":"Du weichst häufiger aus",
 "Call of Flame":"Feuertotems und Flammenschock brennen heißer",
-"Call of Thunder":"Blitzschlag und Kettenblitz treffen öfter kritisch",
+"Call of Thunder":"Blitzschlag und Kettenblitz treffen öfter kritisch und kosten nur halb so viel Mana",
 "Concussion":"Blitzschlag, Kettenblitz und Erdschock machen mehr Schaden",
 "Convection":"Schocks und Blitze kosten weniger Mana",
 "Earth's Grasp":"Steinklauen- und Erdbindungstotem werden kräftiger",
