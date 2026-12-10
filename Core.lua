@@ -34,7 +34,7 @@ local S = {
     trapOldGuidesTxt = "Fast alle Bäume wurden für Forever umgeschrieben. Ein Classic-Build passt fast nie.",
     trapBuffs = "Raid-Buff-Talente suchen",
     trapBuffsTxt = "Göttlicher Willen, Segen der Könige, Verbessertes Mal der Wildnis und Verbesserter Schlachtruf sind jetzt grundlegend.",
-    changedFor = "Was sich bei %s geändert hat",
+    changedFor = "Was sich geändert hat: %s",
     learnHead = "Unbedingt lernen", skipHead = "Getrost übergehen", tipsHead = "Gut zu wissen",
     trainerNote = "Die Listen stammen aus Classic und wurden für Forever ergänzt. Einzelne Zauber können in Forever anders heißen oder grundlegend sein.",
     sameTalents = "Gleiche Talente wie der Standard-Build - der Unterschied liegt in Ausrüstung oder Spielweise.",
@@ -179,6 +179,12 @@ local function RankSuffix(row, level)
   return " (" .. T("rank") .. " " .. RankAtLevel(row, level) .. "/" .. row.mx .. ")"
 end
 
+-- Rang hinter dem nächsten Talent, z. B. " 2/5" / rank after the next talent
+local function NextRank(row, level)
+  if row.mx <= 1 then return "" end
+  return " " .. RankAtLevel(row, level) .. "/" .. row.mx
+end
+
 -- ---------------------------------------------------------------- Inhalte der Reiter
 
 local function HeaderLines(spec, path, isAlt)
@@ -195,7 +201,7 @@ local function HeaderLines(spec, path, isAlt)
     end
     local nextRow = RowForLevel(path, level + 1)
     if nextRow and level < 60 then
-      t[#t+1] = string.format(T("nextUp"), level + 1) .. WHITE .. NameOf(nextRow) .. R
+      t[#t+1] = string.format(T("nextUp"), level + 1) .. WHITE .. NameOf(nextRow) .. NextRank(nextRow, level + 1) .. R
     end
   end
   t[#t+1] = GREY .. string.format(T("dist"), isAlt and spec.alt.dist or spec.dist) .. R
@@ -304,20 +310,36 @@ local TABS = { { key = "path", label = "tabPath" }, { key = "traps", label = "ta
                { key = "trainer", label = "tabTrainer" }, { key = "alt", label = "tabAlt" } }
 
 -- Jede Zeile bekommt einen eigenen FontString
+local spaceWidth
+local function SpaceWidth()
+  if not spaceWidth then
+    spaceWidth = 4
+    local probe = ui.child:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+    local ok, w1 = pcall(function() probe:SetText("a          a"); return probe:GetStringWidth() end)
+    local ok2, w2 = pcall(function() probe:SetText("aa"); return probe:GetStringWidth() end)
+    if ok and ok2 and type(w1) == "number" and type(w2) == "number" and w1 > w2 then spaceWidth = (w1 - w2) / 10 end
+    probe:Hide()
+  end
+  return spaceWidth
+end
+
 local function SetContent(text)
   local y, i = -4, 0
   for line in (text .. "\n"):gmatch("(.-)\n") do
+    local lead = #line:match("^( *)")
+    local indent = lead * SpaceWidth()
+    line = line:sub(lead + 1)
     i = i + 1
     local fs = ui.lines[i]
     if not fs then
       fs = ui.child:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
-      fs:SetWidth(572)
       fs:SetJustifyH("LEFT")
       fs:SetJustifyV("TOP")
       ui.lines[i] = fs
     end
     fs:ClearAllPoints()
-    fs:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 4, y)
+    fs:SetWidth(572 - indent)
+    fs:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 4 + indent, y)
     fs:SetText(line == "" and " " or line)
     fs:Show()
     local h = fs:GetStringHeight()
@@ -441,7 +463,7 @@ local popup
 
 local function CreatePopup()
   local p = CreateFrame("Frame", "TalentKompassPopup", UIParent, "BasicFrameTemplateWithInset")
-  p:SetSize(400, 190)
+  p:SetSize(460, 190)
   p:SetFrameStrata("DIALOG")
   p:SetClampedToScreen(true)
   p:SetMovable(true)
@@ -513,7 +535,7 @@ local function ShowPopup(level, row)
     popup.key:SetText(GOLD .. T("popupKey") .. R)
   else
     local nextRow = RowForLevel(path, level + 1)
-    popup.key:SetText((nextRow and level < 60) and (GREY .. string.format(T("popupNext"), level + 1) .. NameOf(nextRow) .. R) or "")
+    popup.key:SetText((nextRow and level < 60) and (GREY .. string.format(T("popupNext"), level + 1) .. NameOf(nextRow) .. NextRank(nextRow, level + 1) .. R) or "")
   end
   local h = 34 + (popup.level:GetStringHeight() or 14) + (popup.name:GetStringHeight() or 18)
           + (popup.fx:GetStringHeight() or 14) + (popup.key:GetStringHeight() or 12) + 70
