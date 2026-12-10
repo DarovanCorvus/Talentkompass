@@ -1,5 +1,14 @@
 # Talentkompass
 
+## 0.3.4
+**English**
+- Data update for the WoW Forever hotfixes up to 10 December 2026 (client 1.60.1).
+- Hunter: removed Improved Serpent Sting (Marksmanship). Blizzard took it out of the game on 7 December; no build used it.
+
+**Deutsch**
+- Datenpflege für die WoW-Forever-Hotfixes bis 10. Dezember 2026 (Client 1.60.1).
+- Jäger: Verbesserter Schlangenbiss (Treffsicherheit) entfernt. Blizzard hat das Talent am 7. Dezember aus dem Spiel genommen; kein Build hat es genutzt.
+
 ## 0.3.3
 **English**
 - Improved readability: wrapped lines now keep their indentation.

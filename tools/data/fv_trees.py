@@ -1,5 +1,5 @@
 # WoW Forever Talentbäume: EN | DE | Max | Punkte nötig | Effekt (deutsch, kurz)
-# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71309, Hotfixes bis 5.12.2026)
+# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71346, Hotfixes bis 10.12.2026)
 # Deutsche Namen: wow.gg/de Forever-Rechner (Reihenfolge der Seite, per Sinn zugeordnet)
 T = {}
 def tree(cls, name, txt):
@@ -157,7 +157,6 @@ Improved Arcane Shot|Verbesserter arkaner Schuss|5|10|Arkaner Schuss bis 1,5 Sek
 Lone Wolf|Einsamer Wolf|1|10|+15 % Schaden, solange kein Tier aktiv ist
 Trueshot Aura|Aura des Volltreffers|1|15|Gruppe +15 Fernkampf-Angriffskraft
 Mortal Shots|Todbringende Schüsse|5|15|Fernkampf-Crits +6 % bis +30 % Schaden
-Improved Serpent Sting|Verbesserter Schlangenbiss|5|15|Schlangenbiss +2 % bis +10 % Schaden
 Rapid Recuperation|Rasche Erholung|2|20|Nach Schlangenbiss Mana-Regeneration beim Zaubern
 Barrage|Sperrfeuer|3|20|Mehrfachschuss, Gezielter Schuss, Salve +5 % bis +15 %
 Scatter Shot|Streuschuss|1|20|Desorientiert ein Ziel 4 Sek.
