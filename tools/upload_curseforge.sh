@@ -15,6 +15,12 @@ ZIP=$(ls .release/*.zip | head -n1)
 FOREVER_TYPE=88568   # CurseForge-Spielversionstyp für WoW Forever (wie im Packager)
 
 [ -n "${CF_API_KEY:-}" ] || { echo "CF_API_KEY fehlt (GitHub-Secret)."; exit 1; }
+# Leerzeichen und Zeilenumbrüche aus dem Schlüssel entfernen. Ein beim Einfügen mitkopierter
+# Zeilenumbruch beendet sonst die HTTP-Kopfzeilen zu früh: Abfragen klappen noch, der Upload
+# kommt aber ohne Formularfelder an ("Missing field metadata").
+RAW_LEN=${#CF_API_KEY}
+CF_API_KEY=$(printf '%s' "$CF_API_KEY" | tr -d '[:space:]')
+[ "$RAW_LEN" = "${#CF_API_KEY}" ] || echo "Hinweis: Im Secret CF_API_KEY standen Leerzeichen oder Zeilenumbrüche; sie wurden entfernt."
 echo "Projekt $PID, Version $VER, Spielversion $GV, Datei $ZIP"
 
 VERSIONS=$(curl -sSf -H "x-api-token: $CF_API_KEY" https://wow.curseforge.com/api/game/wow/versions)
