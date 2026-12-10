@@ -317,7 +317,7 @@ Trial by Fire|Feuerprobe|2|15|Feuernova stärker und öfter
 Eye of the Storm|Auge des Sturms|3|15|Blitze werden bei Treffern seltener verzögert
 Earthbound|Erdgebunden|1|15|Totem der Erdbindung hält Gegner 5 Sek. fest
 Elemental Reach|Elementare Reichweite|2|20|Blitze und Feuernova mehr Reichweite
-Call of Thunder|Ruf des Donners|1|20|Blitzschlag und Kettenblitz +5 % Crit
+Call of Thunder|Ruf des Donners|1|20|Blitzschlag und Kettenblitz +5 % Crit, 50 % weniger Manakosten
 Lightning Overload|Blitzschlag-Überladung|3|20|Chance auf eine kostenlose zweite Blitz-Kopie
 Elemental Fury|Elementarfuror|5|25|Kritischer Zauberschaden +20 % bis +100 %
 Lightning Mastery|Blitzbeherrschung|1|30|15 Sek. schnellere Blitzschläge, Kettenblitz ohne Abklingzeit
