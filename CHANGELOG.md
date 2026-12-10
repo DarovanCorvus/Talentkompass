@@ -1,32 +1,61 @@
 # Talentkompass
 
 ## 0.3.3
-- Eingerückte Zeilen bleiben beim Umbruch eingerückt. / Wrapped lines keep their indentation.
-- „Als Nächstes“ zeigt auch den Rang (z. B. 2/5). / "Next" also shows the rank (e.g. 2/5).
-- Hinweisfenster breiter, damit lange deutsche Talentnamen in eine Zeile passen. / Wider popup.
-- Textkorrekturen: „Was sich geändert hat: Jäger“, „beim Tierausbilder (Beißen/Klaue …)“,
-  „16-Punkte-Talent“ statt „(16)“ bei Falken-Jäger, Kriegern und Schamanen. / Text fixes.
+**English**
+- Improved readability: wrapped lines now keep their indentation.
+- The "Next" hint now also shows the rank of the upcoming talent (e.g. 2/5).
+- Widened the level-up popup so that long talent names fit on a single line.
+- Corrected several phrases in the German translation and clarified the wording of 16-point milestone talents.
+
+**Deutsch**
+- Bessere Lesbarkeit: Umbrochene Zeilen behalten ihre Einrückung.
+- Der Hinweis „Als Nächstes“ zeigt jetzt auch den Rang des kommenden Talents an (z. B. 2/5).
+- Das Hinweisfenster beim Stufenaufstieg ist breiter, damit lange Talentnamen in eine Zeile passen.
+- Mehrere Formulierungen in der deutschen Übersetzung korrigiert und die Bezeichnung der 16-Punkte-Talente präzisiert.
 
 ## 0.3.2
-- Erste Veröffentlichung auf CurseForge. / First release on CurseForge.
-- Lizenz: MIT. / License: MIT.
+**English**
+- First release on CurseForge.
+- Licensed under the MIT License.
+
+**Deutsch**
+- Erste Veröffentlichung auf CurseForge.
+- Veröffentlicht unter der MIT-Lizenz.
 
 ## 0.3.1
-- Vorbereitung für CurseForge (wurde nicht hochgeladen). / CurseForge preparation (not uploaded).
+**English**
+- Preparations for the CurseForge release (not published).
+
+**Deutsch**
+- Vorbereitungen für die Veröffentlichung auf CurseForge (nicht veröffentlicht).
 
 ## 0.3.0
-- Englische Sprache: Oberfläche, Erklärungen, Fallen, Klassenlehrer-Tipps und alle Effekt-Texte.
-  Die Sprache folgt dem Spiel-Client; mit `/tk sprache de` bzw. `/tk lang en` lässt sie sich umstellen.
-- Alle Befehle funktionieren auf Deutsch und Englisch (z. B. `/tk lehrer` = `/tk trainer`).
-- English language: interface, explanations, traps, class trainer tips and all effect texts.
-  The language follows your game client; switch with `/tk lang en` or `/tk lang de`.
+**English**
+- Full English localization: interface, explanations, talent traps, class trainer tips and all talent descriptions.
+- The language follows the game client and can be changed at any time with `/tk lang en` or `/tk lang de`.
+- All commands are available in English and German (e.g. `/tk trainer` and `/tk lehrer`).
+
+**Deutsch**
+- Vollständige englische Übersetzung: Oberfläche, Erklärungen, Fallen-Talente, Klassenlehrer-Tipps und alle Talentbeschreibungen.
+- Die Sprache folgt dem Spiel-Client und lässt sich jederzeit mit `/tk sprache de` oder `/tk sprache en` umstellen.
+- Alle Befehle stehen auf Deutsch und Englisch zur Verfügung (z. B. `/tk lehrer` und `/tk trainer`).
 
 ## 0.2.0
-- Hinweisfenster beim Stufenaufstieg: zeigt das nächste Talent, seinen Rang und was es bewirkt.
-- Knopf an der Minikarte (Linksklick: Fenster, Rechtsklick: Klassenlehrer-Tipps, ziehen zum Verschieben).
+**English**
+- New level-up popup showing the next talent, its rank and its effect.
+- New minimap button: left-click opens the window, right-click opens the class trainer tips; drag to reposition.
+- New commands: `/tk popup`, `/tk test`, `/tk minimap`.
+
+**Deutsch**
+- Neues Hinweisfenster beim Stufenaufstieg mit dem nächsten Talent, seinem Rang und seiner Wirkung.
+- Neuer Knopf an der Minikarte: Linksklick öffnet das Fenster, Rechtsklick die Klassenlehrer-Tipps; per Ziehen verschiebbar.
 - Neue Befehle: `/tk fenster`, `/tk test`, `/tk minimap`.
 
 ## 0.1.0
-- Erste Version für WoW Forever: Build-Pfade für alle 27 Spezialisierungen von Stufe 10 bis 60,
-  Fallen-Talente, Klassenlehrer-Tipps und unkonventionelle Builds.
+**English**
+- Initial release for WoW Forever: build paths for all 27 specializations from level 10 to 60, talent traps, class trainer tips and unconventional builds.
+- Chat notification on level-up.
+
+**Deutsch**
+- Erste Version für WoW Forever: Build-Pfade für alle 27 Spezialisierungen von Stufe 10 bis 60, Fallen-Talente, Klassenlehrer-Tipps und unkonventionelle Builds.
 - Chat-Hinweis beim Stufenaufstieg.
