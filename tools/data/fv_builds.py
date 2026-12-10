@@ -1,10 +1,10 @@
 # Forever-Builds: (Haupt-Baum, Picks), (Zweit-Baum, Picks). Picks in Lern-Reihenfolge.
 B = {
 "warrior": {
- "arms": (("Waffen",[("Improved Heroic Strike",3),("Deflection",2),("Improved Tactical Mastery",3),("Improved Overpower",2),("Anger Management",1),("Deep Wounds",3),("Improved Charge",1),("Spearing Strike",1),("Two-Handed Weapon Specialization",3),("Impale",2),("Sweeping Strikes",1),("Weaponmaster",3),("Improved Slam",2),("Weaponmaster",2),("Improved Rend",1),("Mortal Strike",1)]),
+ "arms": (("Waffen",[("Improved Heroic Strike",3),("Deflection",2),("Improved Tactical Mastery",3),("Improved Overpower",2),("Anger Management",1),("Improved Rend",3),("Deep Wounds",3),("Improved Charge",1),("Spearing Strike",1),("Two-Handed Weapon Specialization",3),("Impale",2),("Sweeping Strikes",1),("Weaponmaster",5),("Mortal Strike",1)]),
           ("Furor",[("Cruelty",5),("Unbridled Wrath",5),("Piercing Howl",1),("Enrage",4),("Reckless Swings",1),("Improved Execute",2),("Blood Craze",2)])),
  "fury": (("Furor",[("Cruelty",5),("Unbridled Wrath",5),("Piercing Howl",1),("Enrage",4),("Reckless Swings",1),("Dual Wield Specialization",5),("Death Wish",1),("Improved Execute",2),("Furious Precision",1),("Flurry",3),("Improved Whirlwind",2),("Bloodthirst",1)]),
-          ("Waffen",[("Improved Heroic Strike",3),("Deflection",2),("Improved Tactical Mastery",3),("Improved Charge",2),("Anger Management",1),("Deep Wounds",3),("Improved Rend",1),("Impale",2),("Spearing Strike",1),("Improved Overpower",2)])),
+          ("Waffen",[("Improved Heroic Strike",3),("Deflection",2),("Improved Tactical Mastery",3),("Improved Charge",2),("Anger Management",1),("Improved Rend",3),("Deep Wounds",3),("Impale",2),("Spearing Strike",1)])),
  "prot": (("Schutz",[("Shield Specialization",5),("Anticipation",5),("Defiance",3),("Last Stand",1),("Master of Defense",1),("Vanguard",1),("Improved Sunder Armor",3),("Improved Shield Bash",1),("Concussion Blow",1),("Focused Rage",3),("Improved Revenge",1),("Bastion",5),("Shield Slam",1)]),
           ("Furor",[("Cruelty",5),("Unbridled Wrath",5),("Blood Craze",3),("Piercing Howl",1),("Enrage",1),("Improved Execute",2),("Reckless Swings",1),("Enrage",2)])),
 },
@@ -13,7 +13,7 @@ B = {
           ("Schutz",[("Divine Intellect",5),("Guardian's Favor",2),("Sacred Duty",2),("Redoubt",1),("Templar's Bulwark",1),("Toughness",4),("Swift Judgement",1),("Improved Hammer of Justice",3),("Toughness",1)])),
  "prot": (("Schutz",[("Redoubt",5),("Precision",3),("Sacred Duty",2),("Templar's Bulwark",1),("Toughness",4),("Swift Judgement",1),("Improved Righteous Fury",3),("Shield Specialization",2),("Holy Shield",1),("Anticipation",3),("Iron Creed",3),("Stoicism",2),("Shieldsworn",1)]),
           ("Vergeltung",[("Benediction",5),("Conviction",3),("Improved Judgement",2),("Seal of Command",1),("Vindication",3),("Pursuit of Justice",1),("Sacred Arbiter",1),("Sanctified Judgement",3),("Pursuit of Justice",1)])),
- "ret": (("Vergeltung",[("Benediction",5),("Conviction",3),("Improved Judgement",2),("Seal of Command",1),("Vindication",3),("Sanctified Judgement",1),("Sacred Arbiter",1),("Two-Handed Weapon Specialization",3),("Pursuit of Justice",1),("Vengeance",3),("Sanctified Judgement",2),("Champion of the Light",5),("Unsealed Wrath",1)]),
+ "ret": (("Vergeltung",[("Benediction",5),("Conviction",3),("Improved Judgement",2),("Seal of Command",1),("Vindication",3),("Sanctified Judgement",1),("Sacred Arbiter",1),("Two-Handed Weapon Specialization",3),("Pursuit of Justice",1),("Vengeance",3),("Sanctified Judgement",2),("Repentance",1),("Champion of the Light",4),("Unsealed Wrath",1)]),
           ("Heilig",[("Divine Strength",5),("Improved Seals",5),("Divine Favor",1),("Holy Conduit",2),("Healing Light",2),("Divine Precision",2),("Spiritual Focus",3)])),
 },
 "hunter": {
@@ -29,21 +29,21 @@ B = {
           ("Täuschung",[("Opportunity",5),("Dirty Deeds",2),("Improved Ambush",3),("Initiative",3),("Serrated Blades",2),("Ghostly Strike",1),("Elusiveness",2),("Serrated Blades",1),("Premeditation",1)])),
  "combat": (("Kampf",[("Coup de Grace",3),("Efficient Strikes",2),("Precision",3),("Deflection",2),("Endurance",1),("Composure",2),("Lightning Reflexes",2),("Flawless Execution",1),("Aggression",3),("Weapon Expertise",1),("Blade Flurry",1),("Dual Wield Specialization",2),("Hack and Slash",2),("Flash of Steel",5),("Adrenaline Rush",1)]),
           ("Meucheln",[("Malice",5),("Ruthlessness",3),("Improved Slice and Dice",2),("Lethality",2),("Vigor",2),("Remorseless Attacks",1),("Cold Blood",1),("Vile Poisons",4)])),
- "sub": (("Täuschung",[("Opportunity",5),("Dirty Deeds",2),("Improved Ambush",3),("Initiative",3),("Premeditation",1),("Serrated Blades",1),("Ghostly Strike",1),("Elusiveness",2),("Serrated Blades",2),("Hemorrhage",1),("Preparation",1),("Quick Getaway",2),("Camouflage",1),("Boot Knife",5),("Death Mark",1)]),
+ "sub": (("Täuschung",[("Opportunity",5),("Dirty Deeds",2),("Dirty Tricks",2),("Improved Ambush",3),("Initiative",2),("Premeditation",1),("Serrated Blades",1),("Ghostly Strike",1),("Elusiveness",2),("Serrated Blades",2),("Hemorrhage",1),("Preparation",1),("Quick Getaway",2),("Boot Knife",5),("Death Mark",1)]),
          ("Meucheln",[("Malice",5),("Ruthlessness",3),("Improved Slice and Dice",2),("Lethality",2),("Vigor",2),("Remorseless Attacks",1),("Cold Blood",1),("Vile Poisons",4)])),
 },
 "priest": {
- "disc": (("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Improved Power Word: Shield",1),("Soul Warding",1),("Improved Power Word: Shield",2),("Mental Agility",2),("Penance",1),("Renewed Hope",4),("Divine Aegis",3),("Mental Agility",1),("Martyrdom",1),("Power Infusion",1)]),
+ "disc": (("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Improved Power Word: Shield",3),("Soul Warding",1),("Mental Agility",2),("Penance",1),("Renewed Hope",4),("Divine Aegis",3),("Mental Agility",1),("Martyrdom",1),("Power Infusion",1)]),
           ("Heilig",[("Improved Renew",3),("Holy Specialization",2),("Divine Fury",5),("Inspiration",3),("Blessed Recovery",1),("Holy Specialization",1),("Improved Healing",3),("Holy Binding",1),("Holy Reach",1)])),
- "holy": (("Heilig",[("Improved Renew",3),("Holy Specialization",2),("Divine Fury",5),("Inspiration",3),("Holy Specialization",2),("Holy Binding",1),("Improved Healing",3),("Holy Reach",1),("Spiritual Guidance",5),("Spiritual Healing",3),("Litany of Light",2),("Prayer of Mending",1)]),
-          ("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Improved Power Word: Shield",1),("Soul Warding",1),("Mental Agility",3),("Improved Power Word: Shield",1)])),
+ "holy": (("Heilig",[("Improved Renew",3),("Holy Specialization",2),("Divine Fury",5),("Inspiration",3),("Holy Specialization",2),("Holy Binding",1),("Improved Healing",3),("Holy Reach",1),("Spiritual Guidance",5),("Spiritual Healing",3),("Litany of Light",1),("Spirit of Redemption",1),("Prayer of Mending",1)]),
+          ("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Improved Power Word: Shield",3),("Soul Warding",1),("Mental Agility",2)])),
  "shadow": (("Schatten",[("Shadow Focus",5),("Improved Mind Blast",3),("Improved Shadow Word: Pain",2),("Mind Flay",1),("Improved Mind Flay",2),("Spirit Tap",2),("Vampiric Embrace",1),("Shadow Weaving",3),("Improved Mind Blast",1),("Silence",1),("Devouring Contagion",2),("Dark Inspiration",2),("Darkness",5),("Shadowform",1)]),
-            ("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Mental Agility",1),("Soul Warding",1),("Improved Power Word: Shield",3),("Mental Agility",1)])),
+            ("Disziplin",[("Twin Disciplines",5),("Mental Strength",5),("Inner Focus",1),("Meditation",3),("Mental Agility",1),("Improved Power Word: Shield",3),("Soul Warding",1),("Mental Agility",1)])),
 },
 "shaman": {
  "ele": (("Elementar",[("Convection",5),("Concussion",5),("Elemental Focus",1),("Elemental Alacrity",3),("Call of Flame",1),("Earthbound",1),("Eye of the Storm",3),("Elemental Devastation",1),("Call of Thunder",1),("Lightning Overload",3),("Reverberation",1),("Elemental Fury",5),("Lightning Mastery",1)]),
          ("Wiederherstellung",[("Tidal Focus",5),("Mindfulness",3),("Totemic Focus",2),("Water Shield",1),("Healing Focus",3),("Ancestral Healing",1),("Mana Tide Totem",1),("Tidal Mastery",4)])),
- "enh": (("Verstärkung",[("Thundering Strikes",5),("Mental Dexterity",3),("Improved Lightning Shield",2),("Elemental Weapons",3),("Shamanistic Focus",1),("Anticipation",1),("Stormstrike",1),("Flurry",5),("Improved Stormstrike",2),("Spirit Weapons",1),("Mental Quickness",1),("Maelstrom Weapon",5),("Rage of the Farseer",1)]),
+ "enh": (("Verstärkung",[("Thundering Strikes",5),("Mental Dexterity",3),("Improved Lightning Shield",2),("Elemental Weapons",3),("Shamanistic Focus",1),("Anticipation",1),("Stormstrike",1),("Flurry",5),("Improved Stormstrike",2),("Mental Quickness",2),("Maelstrom Weapon",5),("Rage of the Farseer",1)]),
          ("Elementar",[("Convection",5),("Concussion",5),("Elemental Focus",1),("Elemental Devastation",3),("Call of Flame",1),("Earthbound",1),("Reverberation",4)])),
  "resto": (("Wiederherstellung",[("Improved Healing Wave",5),("Tidal Focus",5),("Water Shield",1),("Healing Focus",3),("Ancestral Healing",1),("Mana Tide Totem",1),("Tidal Mastery",5),("Nature's Swiftness",1),("Healing Way",3),("Purification",5),("Riptide",1)]),
            ("Verstärkung",[("Ancestral Knowledge",5),("Thundering Strikes",5),("Shamanistic Focus",1),("Guardian Totems",2),("Anticipation",2),("Toughness",5)])),
@@ -67,9 +67,9 @@ B = {
 "druid": {
  "balance": (("Gleichgewicht",[("Starlight Wrath",5),("Moonglow",3),("Nature's Majesty",2),("Nature's Splendor",1),("Moon and Stars",2),("Genesis",2),("Insect Swarm",1),("Vengeance",4),("Nature's Grace",1),("Eclipse",3),("Vengeance",1),("Genesis",3),("Nature's Reach",2),("Moonkin Form",1)]),
              ("Wiederherstellung",[("Heart of the Wild",5),("Naturalist",5),("Reflection",3),("Gift of Nature",2),("Swiftmend",1),("Nature's Focus",4)])),
- "feral": (("Wilder Kampf",[("Ferocity",5),("Thick Hide",3),("Feral Swiftness",2),("Feral Charge",1),("Sharpened Claws",2),("Shredding Attacks",2),("Lacerate",1),("Predatory Strikes",3),("Savage Fury",1),("Leader of the Pack",1),("Natural Instinct",2),("Blood Frenzy",2),("Rend and Tear",5),("Shifting Power",1,"oder Primal Bite, wenn du vor allem tankst")]),
+ "feral": (("Wilder Kampf",[("Ferocity",5),("Thick Hide",3),("Feral Swiftness",2),("Feral Charge",1),("Sharpened Claws",2),("Savage Fury",2),("Shredding Attacks",2),("Lacerate",1),("Predatory Strikes",3),("Leader of the Pack",1),("Predatory Discipline",1),("Blood Frenzy",2),("Rend and Tear",5),("Shifting Power",1,"oder Primal Bite, wenn du vor allem tankst")]),
            ("Wiederherstellung",[("Heart of the Wild",5),("Naturalist",5),("Natural Shapeshifter",3),("Gift of Nature",2),("Swiftmend",1),("Gift of Nature",3),("Nature's Focus",1)])),
- "resto": (("Wiederherstellung",[("Heart of the Wild",5),("Reflection",3),("Naturalist",2),("Bloom",1),("Gift of Nature",4),("Swiftmend",1),("Improved Rejuvenation",3),("Gift of Nature",1),("Nature's Swiftness",1),("Living Spirit",3),("Tranquil Spirit",1),("Improved Regrowth",5),("Wild Growth",1)]),
-           ("Gleichgewicht",[("Genesis",5),("Moonglow",3),("Nature's Majesty",2),("Nature's Splendor",1),("Starlight Wrath",5),("Insect Swarm",1),("Vengeance",3)])),
+ "resto": (("Wiederherstellung",[("Heart of the Wild",5),("Reflection",3),("Naturalist",5),("Bloom",1),("Gift of Nature",2),("Swiftmend",1),("Improved Rejuvenation",3),("Nature's Swiftness",1),("Living Spirit",3),("Gift of Nature",1),("Improved Regrowth",5),("Wild Growth",1)]),
+           ("Gleichgewicht",[("Genesis",5),("Moonglow",3),("Nature's Majesty",2),("Nature's Splendor",1),("Moon and Stars",2),("Starlight Wrath",3),("Insect Swarm",1),("Vengeance",3)])),
 },
 }

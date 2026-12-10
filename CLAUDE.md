@@ -7,6 +7,7 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
 ## Aufbau
 - `TalentKompass.toc`, `Core.lua`: das Addon. `Data.lua` wird **erzeugt**, nie von Hand ändern.
 - `tools/data/fv_trees.py`: Talentbäume (EN|DE|Maxrang|Punkte nötig|Rohtext des Effekts).
+- `tools/data/fv_prereq.py`: Pfeil-Voraussetzungen (Talent braucht ein anderes Talent voll ausgebaut). Quelle: https://talentsforever.com/<klasse>/talents („Requires <Talent>“); bei neuen oder geänderten Talenten mitpflegen.
 - `tools/data/fv_builds.py`: Standard-Build je Spezialisierung (31 Haupt- + 20 Zweitbaum).
 - `tools/data/alt_builds.py`: unkonventionelle Builds (Abschnitt `"forever"`).
 - `tools/data/fx_new.py`: die im Addon angezeigten Effekt-Texte auf Deutsch – **eigene Worte**, keine Kopien.

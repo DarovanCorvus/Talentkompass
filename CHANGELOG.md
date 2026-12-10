@@ -1,5 +1,16 @@
 # Talentkompass
 
+## 0.3.5
+**English**
+- Fixed talent order: some talents require another talent at full rank (arrow in the talent tree). These prerequisites are now checked for every build.
+- Corrected builds: Druid Restoration (Naturalist 5/5 before Nature's Swiftness), Druid Feral, Warrior Arms and Fury, Paladin Retribution, Rogue Subtlety, Priest Discipline, Holy and Shadow, Shaman Enhancement, as well as several unconventional builds.
+- Thanks to a guild member for reporting the Restoration Druid issue.
+
+**Deutsch**
+- Talent-Reihenfolge korrigiert: Manche Talente setzen ein anderes Talent auf vollem Rang voraus (Pfeil im Talentbaum). Diese Voraussetzungen werden jetzt für jeden Build geprüft.
+- Korrigierte Builds: Druide Wiederherstellung (Naturalist 5/5 vor Schnelligkeit der Natur), Druide Wilder Kampf, Krieger Waffen und Furor, Paladin Vergeltung, Schurke Täuschung, Priester Disziplin, Heilig und Schatten, Schamane Verstärkung sowie mehrere unkonventionelle Builds.
+- Danke an ein Gildenmitglied für den Hinweis zum Wiederherstellungs-Druiden.
+
 ## 0.3.4
 **English**
 - Data update for the WoW Forever hotfixes up to 10 December 2026 (client 1.60.1).

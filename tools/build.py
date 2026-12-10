@@ -7,6 +7,7 @@ Aufruf:
 
 Datenquellen (tools/data/):
   fv_trees.py    Talentbäume: Name EN|DE|Maxrang|Punkte nötig|Effekt (Rohtext)
+  fv_prereq.py   Pfeil-Voraussetzungen (Talent braucht ein anderes Talent voll ausgebaut)
   fv_builds.py   Standard-Build je Spezialisierung (Haupt- und Zweitbaum)
   alt_builds.py  Unkonventionelle Builds (Teil "forever")
   fx_new.py      Effekt-Texte, die im Addon angezeigt werden (eigene Worte, deutsch)
@@ -18,7 +19,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "tools", "data")
 ns = {}
-for f in ("fv_trees.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py"):
+for f in ("fv_trees.py", "fv_prereq.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py"):
     exec(open(os.path.join(DATA, f), encoding="utf-8").read(), ns)
 T, B, A, NFX = ns["T"], ns["B"], ns["A"]["forever"], ns["NFX"]
 NFX_EN, EN, TREE_EN, CLASS_EN, TIPS_EN = ns["NFX_EN"], ns["EN"], ns["TREE_EN"], ns["CLASS_EN"], ns["TIPS_EN"]
@@ -28,8 +29,15 @@ VERSION = re.search(r"## Version: (\S+)", open(os.path.join(ROOT, "TalentKompass
 STAND = app.get("stand", "Client 1.60.1, Hotfixes bis 5.12.2026")
 
 errors = []
+PREREQ = ns["PREREQ"]
 TREES = {c: {r["en"]: dict(r, tree=tn) for tn, rows in v for r in rows} for c, v in T.items()}
 TREENAMES = {c: [tn for tn, _ in v] for c, v in T.items()}
+
+for c, m in PREREQ.items():
+    for a, b in m.items():
+        for n in (a, b):
+            if n not in TREES[c]:
+                errors.append(f"fv_prereq.py: '{n}' ({c}) gibt es nicht in fv_trees.py")
 
 # ---------------------------------------------------------------- Prüfung
 def validate(tag, c, picks):
@@ -40,6 +48,11 @@ def validate(tag, c, picks):
             errors.append(f"{tag}: '{en}' gibt es nicht im Baum {tree}"); continue
         if spent.get(tree, 0) < r["thr"]:
             errors.append(f"{tag}: '{en}' braucht {r['thr']} Punkte in {tree}, vorhanden {spent.get(tree, 0)}")
+        pre = PREREQ.get(c, {}).get(en)
+        if pre and not have.get(en):
+            pr = TREES[c].get(pre)
+            if pr and have.get(pre, 0) < pr["mx"]:
+                errors.append(f"{tag}: '{en}' braucht '{pre}' voll ausgebaut ({have.get(pre, 0)}/{pr['mx']})")
         have[en] = have.get(en, 0) + k
         if have[en] > r["mx"]:
             errors.append(f"{tag}: '{en}' hat {have[en]} von maximal {r['mx']} Rängen")

@@ -3,7 +3,7 @@
 ## Notes: Talent builds for WoW Forever: level by level, with explanations, traps, class trainer tips and unconventional builds.
 ## Notes-deDE: Talent-Builds für WoW Forever: Stufe für Stufe, mit Erklärungen, Fallen, Klassenlehrer-Tipps und unkonventionellen Builds.
 ## Author: Maniac7505
-## Version: 0.3.4
+## Version: 0.3.5
 ## X-Curse-Project-ID: 1862321
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
