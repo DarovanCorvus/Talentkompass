@@ -30,10 +30,12 @@ fi
 [ -n "$ID" ] || { echo "Keine Forever-Spielversion bei CurseForge gefunden."; exit 1; }
 
 # Nur den Abschnitt der aktuellen Version als Änderungsprotokoll
-CHANGES=$(awk -v v="## $VER" '$0==v{f=1;print;next} /^## /{if(f)exit} f' CHANGELOG.md)
+CHANGES=$(awk -v v="## $VER" '$0==v{f=1;print;next} /^## /{if(f)exit} f' "${CHANGELOG_FILE:-CHANGELOG.md}")
 [ -n "$CHANGES" ] || CHANGES="Version $VER"
 
-META=$(jq -cn --arg name "Talentkompass $VER" --argjson id "$ID" --arg log "$CHANGES" \
+# -a: Umlaute und Anführungszeichen als \\uXXXX, damit die Metadaten reines ASCII sind.
+# Mit UTF-8-Zeichen antwortete CurseForge mit "Missing field metadata".
+META=$(jq -acn --arg name "Talentkompass $VER" --argjson id "$ID" --arg log "$CHANGES" \
   '{displayName: $name, gameVersions: [$id], releaseType: "release", changelog: $log, changelogType: "markdown"}')
 echo "Metadaten: $META"
 

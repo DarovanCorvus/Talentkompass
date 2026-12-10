@@ -52,8 +52,9 @@ jobs:
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cp tools/upload_curseforge.sh /tmp/upload_curseforge.sh
+          cp CHANGELOG.md /tmp/CHANGELOG.md
           git fetch --tags --force
           git checkout -q "v${{ steps.ver.outputs.version }}"
           curl -sSfL https://raw.githubusercontent.com/BigWigsMods/packager/01e8631a69c69d7654c788d152630d5fed9e3812/release.sh -o /tmp/release.sh
           GITHUB_EVENT_NAME=workflow_dispatch bash /tmp/release.sh -d
-          bash /tmp/upload_curseforge.sh
+          CHANGELOG_FILE=/tmp/CHANGELOG.md bash /tmp/upload_curseforge.sh
