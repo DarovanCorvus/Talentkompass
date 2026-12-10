@@ -1,5 +1,12 @@
 # Talentkompass
 
+## 0.3.3
+- Eingerückte Zeilen bleiben beim Umbruch eingerückt. / Wrapped lines keep their indentation.
+- „Als Nächstes“ zeigt auch den Rang (z. B. 2/5). / "Next" also shows the rank (e.g. 2/5).
+- Hinweisfenster breiter, damit lange deutsche Talentnamen in eine Zeile passen. / Wider popup.
+- Textkorrekturen: „Was sich geändert hat: Jäger“, „beim Tierausbilder (Beißen/Klaue …)“,
+  „16-Punkte-Talent“ statt „(16)“ bei Falken-Jäger, Kriegern und Schamanen. / Text fixes.
+
 ## 0.3.2
 - Erste Veröffentlichung auf CurseForge. / First release on CurseForge.
 - Lizenz: MIT. / License: MIT.
