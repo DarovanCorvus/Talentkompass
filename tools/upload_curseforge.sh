@@ -35,8 +35,8 @@ if [ -z "$ID" ]; then
 fi
 [ -n "$ID" ] || { echo "Keine Forever-Spielversion bei CurseForge gefunden."; exit 1; }
 
-# Nur den Abschnitt der aktuellen Version als Änderungsprotokoll
-CHANGES=$(awk -v v="## $VER" '$0==v{f=1;print;next} /^## /{if(f)exit} f' "${CHANGELOG_FILE:-CHANGELOG.md}")
+# Komplettes Änderungsprotokoll (alle Versionen, neueste zuerst), ohne die Titelzeile "# Talentkompass"
+CHANGES=$(sed '1{/^# /d}' "${CHANGELOG_FILE:-CHANGELOG.md}" | sed '/./,$!d')
 [ -n "$CHANGES" ] || CHANGES="Version $VER"
 
 # -a: Umlaute und Anführungszeichen als \\uXXXX, damit die Metadaten reines ASCII sind.
