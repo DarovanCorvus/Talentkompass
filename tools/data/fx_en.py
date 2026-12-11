@@ -380,6 +380,7 @@ NFX_EN = {
 "Brutal Impact":"Bash and Pounce stun longer",
 "Eclipse":"Wrath crits speed up your next Starfires",
 "Feral Charge":"Charge the enemy as a bear, rooting and interrupting it",
+"Feral Instinct":"Swipe hits harder, and you are harder to spot while prowling",
 "Feral Swiftness":"Cat Form runs faster and dodges more often",
 "Ferocity":"Your cat and bear attacks cost less",
 "Furor":"You start with rage or energy when you shapeshift",

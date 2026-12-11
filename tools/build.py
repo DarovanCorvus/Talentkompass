@@ -151,6 +151,7 @@ for c, fvc in app["FV"].items():
              "fun": de(sp["fun"], c), "dist": dist(c, sp_picks), "trap": [de(x["t"][0], c), de(x["t"][1], c)],
              "path": path_rows(c, sp_picks, notes)}
         e = EN[c]["specs"][sk]
+        if "btn" in sp: s.update({"btn": sp["btn"], "btnEN": e["btn"]})
         s.update({"nameEN": e["n"], "roleEN": e["role"], "capEN": e["cap"], "m16EN": e["m16"], "funEN": e["fun"], "trapEN": e["t"]})
         alt = {"title": de(x["a"][0], c), "desc": de(x["a"][1], c), "titleEN": e["a"][0], "descEN": e["a"][1]}
         ap = alt_picks(c, sk)
@@ -178,4 +179,4 @@ if "--check" in sys.argv:
     print("Alle Builds gültig, Data.lua ist aktuell.")
 else:
     open(target, "w", encoding="utf-8").write(out)
-    print("Alle 27 Standard-Builds und alle unkonventionellen Builds gültig. Data.lua geschrieben.")
+    print(f"Alle {sum(len(c['specs']) for c in data['classes'].values())} Standard-Builds und alle unkonventionellen Builds gültig. Data.lua geschrieben.")

@@ -14,8 +14,10 @@ which talent comes next and what it does for you.
 The goal isn't the fastest route to 60. It's understanding your class and having more fun with it.
 
 ### Features
-- **Build paths for all 9 classes and 27 specializations**, from level 10 to 60, with a short explanation
-  for every talent and the key talents marked.
+- **Build paths for all 9 classes and 27 specializations** (Feral Druid as Cat and Bear), from level 10
+  to 60, with a short explanation for every talent and the key talents marked.
+- **Picks up where you are:** reads the talents you already have, ticks them off, shows what to take
+  next and what to do with unspent points - even if you skilled in a different order.
 - **Level-up popup** showing your talent for this level and the next one. Optionally also in chat.
 - **Traps & key talents:** which talents carry a build and which ones just sound good.
 - **Class trainer tips:** what you should definitely learn and what's safe to skip, plus a reminder when
@@ -58,8 +60,10 @@ Es geht dabei nicht um den schnellsten Weg auf Stufe 60. Du sollst deine Klasse 
 mit ihr haben.
 
 ### Was das Addon kann
-- **Build-Pfad für alle 9 Klassen und 27 Spezialisierungen**, von Stufe 10 bis 60. Zu jedem Talent gibt
-  es eine kurze Erklärung, die Schlüsseltalente sind markiert.
+- **Build-Pfad für alle 9 Klassen und 27 Spezialisierungen** (Wilder Kampf als Katze und Bär), von
+  Stufe 10 bis 60. Zu jedem Talent gibt es eine kurze Erklärung, die Schlüsseltalente sind markiert.
+- **Setzt an deinem Stand an:** liest deine bereits verteilten Talente aus, hakt sie ab und zeigt, was
+  als Nächstes dran ist und wohin deine freien Punkte gehören - auch wenn du anders geskillt hast.
 - **Hinweisfenster beim Stufenaufstieg:** Es zeigt, welches Talent jetzt dran ist und welches danach
   kommt. Auf Wunsch gibt es den Hinweis zusätzlich im Chat.
 - **Fallen & Schlüsseltalente:** Welche Talente einen Build tragen und welche nur gut klingen.
