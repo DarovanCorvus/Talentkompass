@@ -101,6 +101,7 @@ Die Talentdaten werden jede Woche mit den Forever-Patchnotes abgeglichen und bei
 ## Credits / Mitwirkende
 - **Author / Autor:** Maniac7505 (in-game / im Spiel: Vaeltis Windbringer)
 - **Tester:** Neongard Aragoth, Vaeltis Windbringer
+- **Ideas / Ideen:** Schmusebär Donnerpranke
 
 Found a bug or have a suggestion? Leave a comment or open an issue on GitHub.
 *Fehler gefunden oder einen Vorschlag? Schreib einen Kommentar oder öffne ein Issue auf GitHub.*
