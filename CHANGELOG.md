@@ -1,5 +1,24 @@
 # Talentkompass
 
+## 0.4.0
+**English**
+- Talentkompass now reads the talents you have already learned. Talents you have are ticked off in the build path, "Next" shows the first talent you are still missing, and unspent points get a clear plan - even if you skilled in a different order.
+- Points spent outside the build are listed, together with the talents at the end of the build that you will have to leave out in exchange.
+- If most of your points are in another tree, Talentkompass suggests the matching build.
+- Feral Druid now has two builds: Cat (damage) and Bear (tank), each with its own unconventional variant.
+- Only reads your talents; it never spends points. In game clients other than English and German, the path follows your level as before.
+- Corrected German talent names: Zorn des Sternenlichts, Mond und Sterne (Druid) and Tarnung (Rogue) were shown in English.
+- Thanks to our guild members for both ideas.
+
+**Deutsch**
+- Talentkompass liest jetzt deine bereits gelernten Talente aus. Was du schon hast, wird im Build-Pfad abgehakt, „Als Nächstes“ zeigt das erste Talent, das dir noch fehlt, und für freie Punkte gibt es einen klaren Plan – auch wenn du in anderer Reihenfolge geskillt hast.
+- Punkte außerhalb des Builds werden aufgelistet, zusammen mit den Talenten am Ende des Builds, die dafür wegfallen.
+- Liegen die meisten deiner Punkte in einem anderen Baum, schlägt Talentkompass den passenden Build vor.
+- Wilder Kampf (Druide) hat jetzt zwei Builds: Katze (Schaden) und Bär (Tank), jeweils mit eigener unkonventioneller Variante.
+- Das Addon liest nur und verteilt nie Punkte. In Spiel-Clients außer Deutsch und Englisch richtet sich der Pfad wie bisher nach deiner Stufe.
+- Deutsche Talentnamen korrigiert: Zorn des Sternenlichts, Mond und Sterne (Druide) und Tarnung (Schurke) wurden auf Englisch angezeigt.
+- Danke an unsere Gildenmitglieder für beide Ideen.
+
 ## 0.3.6
 **English**
 - Updated the description of Call of Thunder (Shaman, Elemental): since the hotfix of 7 December 2026 it also halves the mana cost of Lightning Bolt and Chain Lightning.

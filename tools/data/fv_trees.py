@@ -229,7 +229,7 @@ Setup|Reinlegen|3|0|Chance auf Combo-Punkt nach Ausweichen
 Master of Deception|Meister der Täuschung|3|0|Schwerer im Schleichen zu entdecken
 Opportunity|Günstige Gelegenheit|5|0|Meucheln, Erdrosseln, Hinterhalt, Verstümmeln +4 % bis +20 %
 Dirty Deeds|Gemeinheiten|2|5|Fieser Trick und Erdrosseln günstiger, Erdrosseln von vorn
-Camouflage|Camouflage|3|5|Schneller im Schleichen, Verstohlenheit öfter
+Camouflage|Tarnung|3|5|Schneller im Schleichen, Verstohlenheit öfter
 Improved Ambush|Verbesserter Hinterhalt|3|5|Hinterhalt +15 % bis +45 % Crit
 Dirty Tricks|Faule Tricks|2|5|Kopfnuss und Blenden kosten weniger Energie
 Initiative|Initiative|3|10|Opener geben einen Extra-Combo-Punkt
@@ -481,10 +481,10 @@ Incinerate|Verbrennen|1|30|Feuerzauber, +25 % gegen Ziele mit Feuerbrand
 """)
 
 tree("druid","Gleichgewicht","""
-Starlight Wrath|Starlight Wrath|5|0|Zorn und Sternenfeuer schneller, Zorn günstiger
+Starlight Wrath|Zorn des Sternenlichts|5|0|Zorn und Sternenfeuer schneller, Zorn günstiger
 Genesis|Genesis|5|0|+2 % bis +10 % Schaden und Heilung über Zeit
 Moonglow|Mondschein|3|5|Schadenszauber 8 % bis 25 % günstiger
-Moon and Stars|Moon and Stars|2|5|Mondfeuer stärker, Sternenfeuer seltener verzögert
+Moon and Stars|Mond und Sterne|2|5|Mondfeuer stärker, Sternenfeuer seltener verzögert
 Nature's Majesty|Erhabenheit der Natur|2|5|+2 %/+4 % Zauber- und Nahkampf-Crit
 Nature's Reach|Reichweite der Natur|2|5|Mehr Reichweite und Trefferchance
 Improved Entangling Roots|Verbesserte Wucherwurzeln|3|10|Wucherwurzeln stärker

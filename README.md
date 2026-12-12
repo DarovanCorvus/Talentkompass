@@ -11,7 +11,8 @@ unkonventionellen Builds für mehr Spaß mit deiner Klasse.
 Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an.
 
 ## Funktionen
-- **Build-Pfad** für alle 9 Klassen und 27 Spezialisierungen, Stufe 10 bis 60
+- **Build-Pfad** für alle 9 Klassen und 27 Spezialisierungen (Wilder Kampf als Katze und Bär), Stufe 10 bis 60
+- **Setzt an deinem Stand an:** liest deine verteilten Talente aus und zeigt, was als Nächstes fehlt
 - **Hinweisfenster beim Stufenaufstieg** mit dem nächsten Talent
 - **Fallen & Schlüsseltalente**: was gut klingt, aber wenig bringt
 - **Klassenlehrer**: was du lernen solltest und was du auslassen kannst
@@ -48,7 +49,7 @@ Empfehlungen sind eigene Formulierungen.
 explanation of what it does, talent traps, class trainer tips and unconventional builds for more fun
 with your class. The addon never spends points itself; it only shows them.
 
-Features: build paths for all 9 classes and 27 specializations (level 10-60), a popup on level-up with
+Features: build paths for all 9 classes and 27 specializations (Feral as Cat and Bear, level 10-60), reads your current talents and continues from there, a popup on level-up with
 your next talent, traps & key talents, class trainer tips, unconventional builds with their own path,
 German and English (follows your game client).
 

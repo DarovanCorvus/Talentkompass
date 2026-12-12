@@ -380,6 +380,7 @@ NFX = {
 "Brutal Impact":"Hieb und Anspringen betäuben länger",
 "Eclipse":"Zorn-Crits beschleunigen deine nächsten Sternenfeuer",
 "Feral Charge":"Als Bär auf den Gegner stürmen, ihn festhalten und unterbrechen",
+"Feral Instinct":"Prankenhieb trifft härter, und du schleichst unauffälliger",
 "Feral Swiftness":"Katzengestalt läuft schneller und weicht häufiger aus",
 "Ferocity":"Deine Katzen- und Bärenangriffe kosten weniger",
 "Furor":"Beim Gestaltwechsel startest du mit Wut bzw. Energie",

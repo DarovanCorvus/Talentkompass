@@ -46,6 +46,16 @@ function print(...) LOG[#LOG+1]=table.concat({...}," ") end
 C_Timer={After=function(t,f) f() end}
 function strtrim(s) return (s:gsub("^%s+",""):gsub("%s+$","")) end
 SlashCmdList={}
+-- Nachgebaute Talent-Schnittstelle (C_Traits); TALENTS leer = nicht lesbar
+TALENTS={} GROUPS={} UNSPENT=0
+C_ClassTalents={GetActiveConfigID=function() return 1 end}
+C_Traits={GetConfigInfo=function() return {treeIDs={1}} end,
+  GetGroupDisplayInfoByTreeID=function() return GROUPS end,
+  GetTreeNodes=function() local t={} for i=1,#TALENTS do t[i]=i end return t end,
+  GetNodeInfo=function(c,id) local x=TALENTS[id]; return {ID=id,ranksPurchased=x.rank,entryIDs={id},activeEntry={entryID=id},groupIDs={x.g}} end,
+  GetEntryInfo=function(c,id) return {definitionID=id} end,
+  GetDefinitionInfo=function(id) return {spellID=id,overrideName=TALENTS[id].name} end,
+  GetTreeCurrencyInfo=function() return {{quantity=UNSPENT}} end}
 ''')
 lua.execute(open(os.path.join(ROOT, "Data.lua"), encoding="utf-8").read())
 lua.eval('function(s) return loadstring(s,"Core.lua") end')(open(os.path.join(ROOT, "Core.lua"), encoding="utf-8").read())("TalentKompass")
@@ -59,7 +69,7 @@ for loc in ("deDE", "enUS"):
   for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]:
     g.CLASS = cls; g.LEVEL = 25
     fire(events, "PLAYER_LOGIN", None)
-    for spec in (1, 2, 3):
+    for spec in range(1, (4 if cls == "DRUID" else 3) + 1):
         g.SlashCmdList.TALENTKOMPASS(f"spec {spec}")
         for tab in ["pfad", "fallen", "lehrer", "alt"]:
             n = len(g.TEXTS)
@@ -86,6 +96,38 @@ mb._scripts.OnClick(mb, "LeftButton"); mb._scripts.OnClick(mb, "RightButton")
 mb._scripts.OnDragStart(mb); mb._scripts.OnUpdate(); mb._scripts.OnDragStop(mb)
 pop = g.TalentKompassPopup
 pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
+# ---- Talentstand auslesen: Wiederherstellungs-Druide mit eigener Reihenfolge und Fremdpunkten
+import re
+clean = lambda t: re.sub(r"\|c[0-9a-f]{8}|\|r|\|T[^|]*\|t", "", t)
+def scenario(loc, spec, talents, unspent):
+    g.LOCALE = loc; g.CLASS = "DRUID"; g.LEVEL = 25
+    g.TalentKompassDB.lang = None
+    lua.execute('TALENTS={} GROUPS={{groupID=1,displayName="Wiederherstellung"},{groupID=2,displayName="Wilder Kampf"},{groupID=3,displayName="Gleichgewicht"}}')
+    for name, rank, grp in talents:
+        lua.execute(f'TALENTS[#TALENTS+1]={{name="{name}",rank={rank},g={grp}}}')
+    g.UNSPENT = unspent
+    fire(events, "PLAYER_LOGIN", None)
+    fire(events, "TRAIT_CONFIG_UPDATED", None)
+    g.SlashCmdList.TALENTKOMPASS(f"spec {spec}")
+    n = len(g.TEXTS); g.SlashCmdList.TALENTKOMPASS("pfad")
+    return clean("\n".join(g.TEXTS[k] for k in range(n + 1, len(g.TEXTS) + 1)))
+tal = [("Herz der Wildnis", 5, 1), ("Reflexion", 3, 1), ("Naturalist", 2, 1), ("Rasche Heilung", 1, 1), ("Ingrimm", 2, 2)]
+txt = scenario("deDE", 3, tal, 1)
+for want in ["Dein Stand: 13 Punkte verteilt, 1 frei.", "Als Nächstes: Naturalist 3/5", "Für deine freien Punkte: Naturalist 3/5",
+             "2 Punkte außerhalb des Builds: Ingrimm 2", "Dafür fallen am Ende des Builds weg:"]:
+    if want not in txt: errs.append(f"Talentstand: '{want}' fehlt")
+if "dazu passt" in txt: errs.append("Talentstand: unnötiger Spezialisierungs-Vorschlag")
+txt = scenario("deDE", 1, tal, 1)
+if "11 Punkte in Wiederherstellung - dazu passt: Wiederherstellung (/tk spec 3)" not in txt:
+    errs.append("Talentstand: Spezialisierungs-Vorschlag fehlt")
+n = len(g.LOG); g.SlashCmdList.TALENTKOMPASS("spec 3"); fire(events, "PLAYER_LEVEL_UP", 26)
+if not any("Naturalist (Rang 3/5)" in clean(g.LOG[k]) for k in range(n + 1, len(g.LOG) + 1)):
+    errs.append("Talentstand: Chat-Hinweis nennt nicht das nächste fehlende Talent")
+txt = scenario("enUS", 3, [("Heart of the Wild", 5, 1), ("Reflection", 3, 1), ("Naturalist", 5, 1)], 0)
+for want in ["Your talents: 13 points spent, 0 unspent.", "Next: Bloom"]:
+    if want not in txt: errs.append(f"Talentstand EN: '{want}' fehlt")
+lua.execute("TALENTS={}"); g.UNSPENT = 0; fire(events, "TRAIT_CONFIG_UPDATED", None)
+
 if errs:
     print("FEHLER:"); [print("  - " + e) for e in errs]; sys.exit(1)
-print(f"Addon-Test bestanden: Deutsch und Englisch, 9 Klassen, 27 Spezialisierungen, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")
+print(f"Addon-Test bestanden: Deutsch und Englisch, 9 Klassen, 28 Builds, Talentstand, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")

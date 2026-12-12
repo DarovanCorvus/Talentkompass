@@ -67,8 +67,10 @@ B = {
 "druid": {
  "balance": (("Gleichgewicht",[("Starlight Wrath",5),("Moonglow",3),("Nature's Majesty",2),("Nature's Splendor",1),("Moon and Stars",2),("Genesis",2),("Insect Swarm",1),("Vengeance",4),("Nature's Grace",1),("Eclipse",3),("Vengeance",1),("Genesis",3),("Nature's Reach",2),("Moonkin Form",1)]),
              ("Wiederherstellung",[("Heart of the Wild",5),("Naturalist",5),("Reflection",3),("Gift of Nature",2),("Swiftmend",1),("Nature's Focus",4)])),
- "feral": (("Wilder Kampf",[("Ferocity",5),("Thick Hide",3),("Feral Swiftness",2),("Feral Charge",1),("Sharpened Claws",2),("Savage Fury",2),("Shredding Attacks",2),("Lacerate",1),("Predatory Strikes",3),("Leader of the Pack",1),("Predatory Discipline",1),("Blood Frenzy",2),("Rend and Tear",5),("Shifting Power",1,"oder Primal Bite, wenn du vor allem tankst")]),
+ "feral": (("Wilder Kampf",[("Ferocity",5),("Thick Hide",3),("Feral Swiftness",2),("Feral Charge",1),("Sharpened Claws",2),("Savage Fury",2),("Shredding Attacks",2),("Lacerate",1),("Predatory Strikes",3),("Leader of the Pack",1),("Predatory Discipline",1),("Blood Frenzy",2),("Rend and Tear",5),("Shifting Power",1)]),
            ("Wiederherstellung",[("Heart of the Wild",5),("Naturalist",5),("Natural Shapeshifter",3),("Gift of Nature",2),("Swiftmend",1),("Gift of Nature",3),("Nature's Focus",1)])),
+ "bear": (("Wilder Kampf",[("Ferocity",5),("Thick Hide",3),("Feral Instinct",3),("Feral Charge",1),("Sharpened Claws",2),("Savage Fury",2),("Lacerate",1),("Predatory Strikes",3),("Blood Frenzy",2),("Leader of the Pack",1),("Shredding Attacks",2),("Natural Reaction",5),("Primal Bite",1)]),
+          ("Wiederherstellung",[("Heart of the Wild",5),("Naturalist",5),("Natural Shapeshifter",3),("Gift of Nature",2),("Swiftmend",1),("Gift of Nature",3),("Nature's Focus",1)])),
  "resto": (("Wiederherstellung",[("Heart of the Wild",5),("Reflection",3),("Naturalist",5),("Bloom",1),("Gift of Nature",2),("Swiftmend",1),("Improved Rejuvenation",3),("Nature's Swiftness",1),("Living Spirit",3),("Gift of Nature",1),("Improved Regrowth",5),("Wild Growth",1)]),
            ("Gleichgewicht",[("Genesis",5),("Moonglow",3),("Nature's Majesty",2),("Nature's Splendor",1),("Moon and Stars",2),("Starlight Wrath",3),("Insect Swarm",1),("Vengeance",3)])),
 },
