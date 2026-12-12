@@ -39,6 +39,12 @@ for c, m in PREREQ.items():
             if n not in TREES[c]:
                 errors.append(f"fv_prereq.py: '{n}' ({c}) gibt es nicht in fv_trees.py")
 
+# Deutsche Namen, die im Spiel wirklich gleich lauten wie die englischen (geprüft mit
+# https://wowforever.gg/de/talente/<klasse>/, 12.12.2026). Jedes andere Talent in einem Build braucht
+# einen eigenen deutschen Namen in fv_trees.py, sonst steht im deutschen Client ein englischer Name.
+SAME_OK_EXTRA = set()
+DE_GLEICH = {"Bastion", "Illumination", "Aggression", "Initiative", "Meditation", "Inspiration", "Genesis", "Naturalist"}
+
 # ---------------------------------------------------------------- Prüfung
 def validate(tag, c, picks):
     spent, have = {}, {}
@@ -53,6 +59,8 @@ def validate(tag, c, picks):
             pr = TREES[c].get(pre)
             if pr and have.get(pre, 0) < pr["mx"]:
                 errors.append(f"{tag}: '{en}' braucht '{pre}' voll ausgebaut ({have.get(pre, 0)}/{pr['mx']})")
+        if r["de"] == r["en"] and en not in DE_GLEICH and en not in SAME_OK_EXTRA:
+            errors.append(f"{tag}: '{en}' hat keinen deutschen Namen in fv_trees.py")
         have[en] = have.get(en, 0) + k
         if have[en] > r["mx"]:
             errors.append(f"{tag}: '{en}' hat {have[en]} von maximal {r['mx']} Rängen")
