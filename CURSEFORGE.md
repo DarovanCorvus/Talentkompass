@@ -37,7 +37,7 @@ Talentkompass **only displays information**. It never spends points or performs 
 | `/tk trainer` | Class trainer tips |
 | `/tk traps` | Key talents and traps |
 | `/tk alt` | Unconventional build |
-| `/tk spec 1-3` | Choose specialization |
+| `/tk spec 1-4` | Choose specialization (Druid: 4 builds) |
 | `/tk popup` | Level-up popup on/off |
 | `/tk test` | Preview the popup |
 | `/tk announce` | Level-up chat message on/off |
@@ -85,7 +85,7 @@ Der Talentkompass **zeigt nur an**. Er verteilt keine Punkte und führt keine Ak
 | `/tk lehrer` | Tipps für den Klassenlehrer |
 | `/tk fallen` | Schlüsseltalente und Fallen |
 | `/tk alt` | Unkonventioneller Build |
-| `/tk spec 1-3` | Spezialisierung wählen |
+| `/tk spec 1-4` | Spezialisierung wählen (Druide: 4 Builds) |
 | `/tk fenster` | Hinweisfenster beim Stufenaufstieg an/aus |
 | `/tk test` | Hinweisfenster zur Probe zeigen |
 | `/tk ansage` | Chat-Hinweis beim Stufenaufstieg an/aus |
