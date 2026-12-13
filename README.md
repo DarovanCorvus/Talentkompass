@@ -68,3 +68,8 @@ python3 tools/test_addon.py     # Addon in nachgebauter WoW-Umgebung testen
 `Data.lua` wird erzeugt – Änderungen gehören in `tools/data/`.
 Neue Version: `## Version` in `TalentKompass.toc` erhöhen und `CHANGELOG.md` ergänzen.
 Nach dem Zusammenführen auf `main` packt und veröffentlicht GitHub das Addon automatisch.
+
+## Danksagung
+Die Zauber-IDs der Talente (`tools/data/fv_ids.py`) stammen aus dem Datensatz des Addons
+[Talent Compass](https://github.com/mekedron/TalentCompass) (MIT-Lizenz, Copyright (c) 2026 mekedron),
+ausgelesen aus der Wowhead-Forever-Datenbank.

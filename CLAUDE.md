@@ -7,6 +7,7 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
 ## Aufbau
 - `TalentKompass.toc`, `Core.lua`: das Addon. `Data.lua` wird **erzeugt**, nie von Hand ändern.
 - `tools/data/fv_trees.py`: Talentbäume (EN|DE|Maxrang|Punkte nötig|Rohtext des Effekts).
+- `tools/data/fv_ids.py`: Zauber-ID je Talent (Rang 1). Das Addon holt damit die Talentnamen aus dem Spiel. Jedes Talent in einem Build braucht eine ID; neue IDs auf https://www.wowhead.com/forever nachschlagen.
 - `tools/data/fv_prereq.py`: Pfeil-Voraussetzungen (Talent braucht ein anderes Talent voll ausgebaut). Quelle: https://talentsforever.com/<klasse>/talents („Requires <Talent>“); bei neuen oder geänderten Talenten mitpflegen.
 - `tools/data/fv_builds.py`: Standard-Build je Spezialisierung (31 Haupt- + 20 Zweitbaum).
 - `tools/data/alt_builds.py`: unkonventionelle Builds (Abschnitt `"forever"`).

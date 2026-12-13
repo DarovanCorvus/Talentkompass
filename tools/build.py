@@ -19,7 +19,7 @@ import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "tools", "data")
 ns = {}
-for f in ("fv_trees.py", "fv_prereq.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py"):
+for f in ("fv_trees.py", "fv_ids.py", "fv_prereq.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py"):
     exec(open(os.path.join(DATA, f), encoding="utf-8").read(), ns)
 T, B, A, NFX = ns["T"], ns["B"], ns["A"]["forever"], ns["NFX"]
 NFX_EN, EN, TREE_EN, CLASS_EN, TIPS_EN = ns["NFX_EN"], ns["EN"], ns["TREE_EN"], ns["CLASS_EN"], ns["TIPS_EN"]
@@ -59,6 +59,8 @@ def validate(tag, c, picks):
             pr = TREES[c].get(pre)
             if pr and have.get(pre, 0) < pr["mx"]:
                 errors.append(f"{tag}: '{en}' braucht '{pre}' voll ausgebaut ({have.get(pre, 0)}/{pr['mx']})")
+        if not IDS.get(c, {}).get(en):
+            errors.append(f"{tag}: '{en}' hat keine Zauber-ID in fv_ids.py")
         if r["de"] == r["en"] and en not in DE_GLEICH and en not in SAME_OK_EXTRA:
             errors.append(f"{tag}: '{en}' hat keinen deutschen Namen in fv_trees.py")
         have[en] = have.get(en, 0) + k
@@ -104,14 +106,16 @@ def de(s, c=None):
     s = RX.sub(lambda m: DE.get(m.group(1), m.group(1)), s)
     if c == "druid": s = re.sub(r"(?<![A-Za-zä])Furor(?![A-Za-z])", "Ingrimm", s)
     return s
-def name(c, en): return "Ingrimm" if (c == "druid" and en == "Furor") else DE.get(en, en)
+def name(c, en): return TREES[c][en]["de"] if en in TREES[c] else DE.get(en, en)
+IDS = ns["IDS"]
+def sid(c, en): return IDS.get(c, {}).get(en)
 
 def path_rows(c, picks, notes=None):
     rows, lvl, have = [], 10, {}
     for tree, en, k in picks:
         r = TREES[c][en]; have[en] = have.get(en, 0) + k
         note = (notes or {}).get(en, "")
-        rows.append({"from": lvl, "to": lvl + k - 1, "en": en, "de": name(c, en), "r": have[en], "mx": r["mx"],
+        rows.append({"from": lvl, "to": lvl + k - 1, "en": en, "de": name(c, en), "id": sid(c, en), "r": have[en], "mx": r["mx"],
                      "tree": tree, "ms": r["mx"] == 1 and r["thr"] >= 10,
                      "treeEN": TREE_EN[tree],
                      "fx": NFX[c].get(en, r["fx"]) + (" - " + note if note else ""),
@@ -167,9 +171,9 @@ for c, fvc in app["FV"].items():
             have = validate(f"Unkonventionell {c}/{sk}", c, ap)
             alt["path"] = path_rows(c, ap)
             alt["dist"] = dist(c, ap)
-            alt["plus"] = [{"en": n, "de": name(c, n), "d": v - std_have.get(n, 0), "t": v, "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]], "fx": NFX[c].get(n, ""), "fxEN": NFX_EN[c].get(n, "")}
+            alt["plus"] = [{"en": n, "de": name(c, n), "id": sid(c, n), "d": v - std_have.get(n, 0), "t": v, "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]], "fx": NFX[c].get(n, ""), "fxEN": NFX_EN[c].get(n, "")}
                            for n, v in have.items() if v > std_have.get(n, 0)]
-            alt["minus"] = [{"en": n, "de": name(c, n), "d": v - have.get(n, 0), "t": have.get(n, 0), "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]]}
+            alt["minus"] = [{"en": n, "de": name(c, n), "id": sid(c, n), "d": v - have.get(n, 0), "t": have.get(n, 0), "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]]}
                             for n, v in std_have.items() if v > have.get(n, 0)]
         s["alt"] = alt
         cl["specs"].append(s)
