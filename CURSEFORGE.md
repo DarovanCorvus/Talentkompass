@@ -26,7 +26,8 @@ The goal isn't the fastest route to 60. It's understanding your class and having
   of the standard build with one click.
 - **Minimap button:** left-click opens the window, right-click opens the trainer tips. You can drag the
   button to move it.
-- **English and German:** follows your game client's language, and you can switch at any time.
+- **English and German:** follows your game client's language, and you can switch at any time. Talent
+  names come straight from the game, so they always match your talent window.
 
 Talentkompass **only displays information**. It never spends points or performs actions for you.
 
@@ -74,7 +75,7 @@ mit ihr haben.
 - **Knopf an der Minikarte:** Ein Linksklick öffnet das Fenster, ein Rechtsklick die
   Klassenlehrer-Tipps. Den Knopf kannst du verschieben.
 - **Deutsch und Englisch:** Das Addon folgt der Sprache deines Spiel-Clients, umstellen kannst du sie
-  jederzeit.
+  jederzeit. Die Talentnamen kommen direkt aus dem Spiel und stimmen immer mit deinem Talentfenster überein.
 
 Der Talentkompass **zeigt nur an**. Er verteilt keine Punkte und führt keine Aktionen für dich aus.
 
