@@ -141,7 +141,23 @@ local function Say(msg)
   print(GOLD .. "Talentkompass:" .. R .. " " .. msg)
 end
 
-local function NameOf(row) return IsGerman() and row.de or row.en end
+local ScanTalents -- weiter unten definiert
+
+-- Client-Sprache passt zur Anzeigesprache? Dann nehmen wir die Talentnamen direkt aus dem Spiel.
+local function ClientMatches()
+  local loc = GetLocale()
+  if IsGerman() then return loc == "deDE" end
+  return loc == "enUS" or loc == "enGB"
+end
+
+local function NameOf(row)
+  if row.id and ClientMatches() and ScanTalents then
+    local sc = ScanTalents()
+    local n = sc and sc.nameById[row.id]
+    if n and n ~= "" then return n end
+  end
+  return IsGerman() and row.de or row.en
+end
 
 local function RankText(row)
   if row.mx == 1 then return "" end
@@ -203,7 +219,7 @@ local function Norm(x) if not x then return nil end return (x:lower():gsub("[%s%
 local scanCache
 local function InvalidateScan() scanCache = nil end
 
-local function ScanTalents()
+ScanTalents = function()
   if scanCache then return scanCache end
   if not (C_ClassTalents and C_ClassTalents.GetActiveConfigID and C_Traits and C_Traits.GetConfigInfo) then return nil end
   local ok, res = pcall(function()
@@ -216,7 +232,7 @@ local function ScanTalents()
     if C_Traits.GetGroupDisplayInfoByTreeID then
       for _, g in ipairs(C_Traits.GetGroupDisplayInfoByTreeID(treeID) or {}) do groups[g.groupID] = g.displayName end
     end
-    local sc = { ranks = {}, names = {}, trees = {}, spent = 0, unspent = 0, count = 0 }
+    local sc = { ranks = {}, names = {}, trees = {}, byId = {}, nameById = {}, list = {}, spent = 0, unspent = 0, count = 0 }
     for _, nodeID in ipairs(C_Traits.GetTreeNodes(treeID) or {}) do
       local node = C_Traits.GetNodeInfo(configID, nodeID)
       if node and node.ID and node.ID ~= 0 then
@@ -236,9 +252,12 @@ local function ScanTalents()
             if #node.entryIDs > 1 and active ~= entryID then r = 0 end
             if key then
               sc.count = sc.count + 1
+              if def.spellID then sc.nameById[def.spellID] = name end
               if r > 0 then
                 sc.ranks[key] = (sc.ranks[key] or 0) + r
                 sc.names[key] = name
+                if def.spellID then sc.byId[def.spellID] = (sc.byId[def.spellID] or 0) + r end
+                sc.list[#sc.list+1] = { key = key, id = def.spellID, name = name, rank = r }
                 sc.spent = sc.spent + r
                 if tree then sc.trees[tree] = (sc.trees[tree] or 0) + r end
               end
@@ -260,6 +279,7 @@ end
 
 local function KeysOf(row) return Norm(row.de), Norm(row.en) end
 local function HaveOf(sc, row)
+  if row.id and sc.byId[row.id] then return sc.byId[row.id] end
   local a, b = KeysOf(row)
   return math.max(sc.ranks[a] or 0, sc.ranks[b] or 0)
 end
@@ -268,8 +288,9 @@ end
 local function Progress(path, sc)
   local p = { done = {}, plan = {} }
   local sim = {}
+  local function SimKey(row) return row.id or KeysOf(row) end
   local function simHave(row)
-    local a = KeysOf(row)
+    local a = SimKey(row)
     if sim[a] == nil then sim[a] = HaveOf(sc, row) end
     return sim[a]
   end
@@ -283,22 +304,24 @@ local function Progress(path, sc)
       if take > 0 then
         p.plan[#p.plan+1] = NameOf(row) .. (row.mx > 1 and (" " .. (h + take) .. "/" .. row.mx) or "")
         free = free - take
-        sim[KeysOf(row)] = h + take
+        sim[SimKey(row)] = h + take
       end
     end
   end
   -- Punkte außerhalb des Builds
-  local buildMax = {}
+  local maxById, maxByName = {}, {}
   for _, row in ipairs(path) do
+    if row.id then maxById[row.id] = math.max(maxById[row.id] or 0, row.r) end
     local a, b = KeysOf(row)
-    buildMax[a] = math.max(buildMax[a] or 0, row.r); buildMax[b] = math.max(buildMax[b] or 0, row.r)
+    maxByName[a] = math.max(maxByName[a] or 0, row.r); maxByName[b] = math.max(maxByName[b] or 0, row.r)
   end
   p.extra, p.extraList = 0, {}
-  for key, rank in pairs(sc.ranks) do
-    local over = rank - (buildMax[key] or 0)
+  for _, e in ipairs(sc.list) do
+    local inBuild = (e.id and maxById[e.id]) or maxByName[e.key] or 0
+    local over = e.rank - inBuild
     if over > 0 then
       p.extra = p.extra + over
-      p.extraList[#p.extraList+1] = sc.names[key] .. " " .. over
+      p.extraList[#p.extraList+1] = e.name .. " " .. over
     end
   end
   table.sort(p.extraList)

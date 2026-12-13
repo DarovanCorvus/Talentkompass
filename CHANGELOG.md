@@ -7,6 +7,7 @@
 - If most of your points are in another tree, Talentkompass suggests the matching build.
 - Feral Druid now has two builds: Cat (damage) and Bear (tank), each with its own unconventional variant.
 - Only reads your talents; it never spends points. In game clients other than English and German, the path follows your level as before.
+- Talent names now come directly from the game in your client's language, so they always match the talent window exactly. Learned talents are recognized by their spell ID.
 - Corrected German talent names: Zorn des Sternenlichts, Mond und Sterne (Druid) and Tarnung (Rogue) were shown in English.
 - Thanks to our guild members for both ideas.
 
@@ -16,6 +17,7 @@
 - Liegen die meisten deiner Punkte in einem anderen Baum, schlägt Talentkompass den passenden Build vor.
 - Wilder Kampf (Druide) hat jetzt zwei Builds: Katze (Schaden) und Bär (Tank), jeweils mit eigener unkonventioneller Variante.
 - Das Addon liest nur und verteilt nie Punkte. In Spiel-Clients außer Deutsch und Englisch richtet sich der Pfad wie bisher nach deiner Stufe.
+- Talentnamen kommen jetzt direkt aus dem Spiel in der Sprache deines Clients und stimmen damit immer genau mit dem Talentfenster überein. Gelernte Talente werden über ihre Zauber-ID erkannt.
 - Deutsche Talentnamen korrigiert: Zorn des Sternenlichts, Mond und Sterne (Druide) und Tarnung (Schurke) wurden auf Englisch angezeigt.
 - Danke an unsere Gildenmitglieder für beide Ideen.
 

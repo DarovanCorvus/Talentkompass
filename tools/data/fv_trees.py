@@ -495,7 +495,7 @@ Improved Starfire|Verbessertes Sternenfeuer|2|15|Sternenfeuer kann betäuben
 Overgrowth|Wildes Wachstum|2|20|Wucherwurzeln treffen mehr Ziele
 Nature's Grace|Anmut der Natur|1|20|Nach Zauber-Crits schneller zaubern
 Eclipse|Finsternis|3|20|Zorn-Crits beschleunigen deine nächsten Sternenfeuer
-Dreamstate|Dreamstate|5|25|Anregen auf andere wirkt auch auf dich
+Dreamstate|Traumzustand|5|25|Anregen auf andere wirkt auch auf dich
 Moonkin Form|Moonkingestalt|1|30|+10 % Arkan-/Naturschaden, viel Rüstung, Gruppe +3 % Crit
 """)
 tree("druid","Wilder Kampf","""

@@ -54,7 +54,7 @@ C_Traits={GetConfigInfo=function() return {treeIDs={1}} end,
   GetTreeNodes=function() local t={} for i=1,#TALENTS do t[i]=i end return t end,
   GetNodeInfo=function(c,id) local x=TALENTS[id]; return {ID=id,ranksPurchased=x.rank,entryIDs={id},activeEntry={entryID=id},groupIDs={x.g}} end,
   GetEntryInfo=function(c,id) return {definitionID=id} end,
-  GetDefinitionInfo=function(id) return {spellID=id,overrideName=TALENTS[id].name} end,
+  GetDefinitionInfo=function(id) return {spellID=TALENTS[id].sid or id,overrideName=TALENTS[id].name} end,
   GetTreeCurrencyInfo=function() return {{quantity=UNSPENT}} end}
 ''')
 lua.execute(open(os.path.join(ROOT, "Data.lua"), encoding="utf-8").read())
@@ -99,12 +99,13 @@ pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
 # ---- Talentstand auslesen: Wiederherstellungs-Druide mit eigener Reihenfolge und Fremdpunkten
 import re
 clean = lambda t: re.sub(r"\|c[0-9a-f]{8}|\|r|\|T[^|]*\|t", "", t)
-def scenario(loc, spec, talents, unspent):
+def scenario(loc, spec, talents, unspent, ids=None):
     g.LOCALE = loc; g.CLASS = "DRUID"; g.LEVEL = 25
     g.TalentKompassDB.lang = None
     lua.execute('TALENTS={} GROUPS={{groupID=1,displayName="Wiederherstellung"},{groupID=2,displayName="Wilder Kampf"},{groupID=3,displayName="Gleichgewicht"}}')
-    for name, rank, grp in talents:
-        lua.execute(f'TALENTS[#TALENTS+1]={{name="{name}",rank={rank},g={grp}}}')
+    for i, (name, rank, grp) in enumerate(talents):
+        sid = (ids or {}).get(i)
+        lua.execute(f'TALENTS[#TALENTS+1]={{name="{name}",rank={rank},g={grp}' + (f',sid={sid}' if sid else '') + '}')
     g.UNSPENT = unspent
     fire(events, "PLAYER_LOGIN", None)
     fire(events, "TRAIT_CONFIG_UPDATED", None)
@@ -126,6 +127,10 @@ if not any("Naturalist (Rang 3/5)" in clean(g.LOG[k]) for k in range(n + 1, len(
 txt = scenario("enUS", 3, [("Heart of the Wild", 5, 1), ("Reflection", 3, 1), ("Naturalist", 5, 1)], 0)
 for want in ["Your talents: 13 points spent, 0 unspent.", "Next: Bloom"]:
     if want not in txt: errs.append(f"Talentstand EN: '{want}' fehlt")
+# Erkennung über Zauber-ID und Name aus dem Spiel (Gleichgewicht: Zorn des Sternenlichts = 16814)
+txt = scenario("deDE", 1, [("Spielname Sternenlicht", 3, 3), ("Mondschein", 0, 3)], 0, ids={0: 16814})
+for want in ["Spielname Sternenlicht 5/5", "Als Nächstes: Spielname Sternenlicht 4/5"]:
+    if want not in txt: errs.append(f"Zauber-ID: '{want}' fehlt")
 lua.execute("TALENTS={}"); g.UNSPENT = 0; fire(events, "TRAIT_CONFIG_UPDATED", None)
 
 if errs:
