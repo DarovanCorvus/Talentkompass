@@ -322,7 +322,7 @@ NFX_EN = {
 "Pyroblast":"A huge fireball that keeps on burning",
 "Shatter":"You crit far more often against frozen targets",
 "Wand Specialization":"Your wand deals more damage",
-"Winter's Chill":"Frostbolt gradually makes the target more vulnerable to frost",
+"Winter's Chill":"Frostbolts charge up your next Cone of Cold (up to 5 stacks); quick-casting low ranks do so less often",
 },
 "warlock": {
 "Aftermath":"Immolate hits harder on impact",

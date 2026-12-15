@@ -1,5 +1,16 @@
 # Talentkompass
 
+## 0.4.1
+**English**
+- Data update for the WoW Forever hotfixes up to 14 December 2026 (client 1.60.1).
+- Winter's Chill (Mage, Frost): new description. The talent strengthens your next Cone of Cold, and since the latest hotfixes Frostbolts with a shorter cast time apply it less often.
+- Natural Grace (Shaman, Restoration): corrected requirement, it needs 5 points in the tree. No build uses it.
+
+**Deutsch**
+- Datenpflege für die WoW-Forever-Hotfixes bis 14. Dezember 2026 (Client 1.60.1).
+- Winterkälte (Magier, Frost): neue Beschreibung. Das Talent verstärkt deinen nächsten Kältekegel, und seit den letzten Hotfixes lösen Frostblitze mit kürzerer Zauberzeit es seltener aus.
+- Natürliche Anmut (Schamane, Wiederherstellung): Voraussetzung korrigiert, das Talent braucht 5 Punkte im Baum. Kein Build nutzt es.
+
 ## 0.4.0
 **English**
 - Talentkompass now reads the talents you have already learned. Talents you have are ticked off in the build path, "Next" shows the first talent you are still missing, and unspent points get a clear plan - even if you skilled in a different order.

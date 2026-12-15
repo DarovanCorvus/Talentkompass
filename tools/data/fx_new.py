@@ -322,7 +322,7 @@ NFX = {
 "Pyroblast":"Riesiger Feuerball, der danach weiterbrennt",
 "Shatter":"Gegen eingefrorene Ziele triffst du viel öfter kritisch",
 "Wand Specialization":"Dein Zauberstab macht mehr Schaden",
-"Winter's Chill":"Frostblitz macht das Ziel nach und nach anfälliger für Frost",
+"Winter's Chill":"Frostblitze laden deinen nächsten Kältekegel auf (bis 5 Stapel); schnell gezauberte niedrige Ränge schaffen das seltener",
 },
 "warlock": {
 "Aftermath":"Feuerbrand trifft beim Aufschlag härter",
