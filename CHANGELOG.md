@@ -6,6 +6,8 @@
 - Everything is translated: window, popup, chat messages, talent descriptions, traps, class trainer tips and unconventional builds. Talent names come straight from the game in your client's language.
 - Your learned talents are now also read in French and Spanish clients.
 - Neither of us is a native speaker. If you spot a mistake in the French or Spanish texts, please leave a comment on CurseForge.
+- The next talent in the build path now stands out: larger text, green description and a soft green bar behind it.
+- Point at any talent in the build path with the mouse to show it enlarged. Thanks to Schmusebär Donnerpranke for the idea.
 - Fixed: in the unconventional build, talents that are dropped completely showed a wrong text.
 
 **Deutsch**
@@ -13,13 +15,15 @@
 - Übersetzt ist alles: Fenster, Hinweisfenster, Chat-Meldungen, Talentbeschreibungen, Fallen, Klassenlehrer-Tipps und unkonventionelle Builds. Die Talentnamen kommen direkt aus dem Spiel in der Sprache deines Clients.
 - Deine gelernten Talente werden jetzt auch im französischen und spanischen Client ausgelesen.
 - Keiner von uns ist Muttersprachler. Wenn dir in den französischen oder spanischen Texten ein Fehler auffällt, schreib bitte einen Kommentar auf CurseForge.
+- Das nächste Talent im Build-Pfad sticht jetzt hervor: größere Schrift, grüne Beschreibung und ein dezenter grüner Balken dahinter.
+- Zeigst du im Build-Pfad mit der Maus auf ein Talent, wird es vergrößert dargestellt. Danke an Schmusebär Donnerpranke für die Idee.
 - Behoben: Beim unkonventionellen Build zeigten Talente, die ganz wegfallen, einen falschen Text.
 
 **Français**
-- Talentkompass parle désormais français. L'addon suit la langue de votre client et se règle avec `/tk lang fr`. Vous avez repéré une erreur dans les textes ? Laissez-nous un commentaire sur CurseForge.
+- Talentkompass parle désormais français. L'addon suit la langue de votre client et se règle avec `/tk lang fr`. Le prochain talent du parcours est mis en avant, et chaque talent s'agrandit au survol de la souris. Vous avez repéré une erreur dans les textes ? Laissez-nous un commentaire sur CurseForge.
 
 **Español**
-- Talentkompass ya habla español. El addon sigue el idioma de tu cliente y se cambia con `/tk lang es`. ¿Has visto un error en los textos? Déjanos un comentario en CurseForge.
+- Talentkompass ya habla español. El addon sigue el idioma de tu cliente y se cambia con `/tk lang es`. El siguiente talento de la ruta se resalta, y cada talento se agranda al pasar el ratón por encima. ¿Has visto un error en los textos? Déjanos un comentario en CurseForge.
 
 ## 0.4.1
 **English**
