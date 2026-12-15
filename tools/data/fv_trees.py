@@ -1,5 +1,5 @@
 # WoW Forever Talentbäume: EN | DE | Max | Punkte nötig | Effekt (deutsch, kurz)
-# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71346, Hotfixes bis 10.12.2026)
+# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71427, Hotfixes bis 14.12.2026)
 # Deutsche Namen: wow.gg/de Forever-Rechner (Reihenfolge der Seite, per Sinn zugeordnet)
 T = {}
 def tree(cls, name, txt):
@@ -346,7 +346,7 @@ tree("shaman","Wiederherstellung","""
 Improved Healing Wave|Verbesserte Welle der Heilung|5|0|Welle der Heilung bis 0,5 Sek. schneller
 Tidal Focus|Gezeitenfokus|5|0|Heilzauber 1 % bis 5 % günstiger, mehr Zauber-Treffer
 Mindfulness|Achtsamkeit|3|5|17 % bis 50 % Manaregeneration beim Zaubern
-Natural Grace|Natürliche Anmut|3|0|Weniger Bedrohung durch Zauber
+Natural Grace|Natürliche Anmut|3|5|Weniger Bedrohung durch Zauber
 Totemic Focus|Totemfokus|5|5|Totems 5 % bis 25 % günstiger
 Improved Reincarnation|Verbesserte Reinkarnation|2|5|Reinkarnation öfter, mehr Leben
 Ancestral Healing|Heilung der Ahnen|3|10|Kritische Heilung gibt dem Ziel mehr Rüstung
@@ -417,7 +417,7 @@ Shatter|Zertrümmern|3|15|Bis +50 % Crit gegen eingefrorene Ziele
 Improved Cone of Cold|Verbesserter Kältekegel|3|20|Kältekegel mehr Schaden
 Cold Snap|Kälteeinbruch|1|20|Setzt deine Frost-Abklingzeiten zurück
 Fingers of Frost|Eisige Finger|2|20|Chance, dass Ziele als eingefroren gelten
-Winter's Chill|Winterkälte|5|25|Frostblitz stapelt einen Schwächungseffekt für mehr Frostschaden
+Winter's Chill|Winterkälte|5|25|Frostblitz (und Eislanze mit Eisige Finger) stapelt bis 5×: nächster Kältekegel +20 % Schaden je Stapel; kurze Frostblitz-Zauberzeit senkt die Chance
 Ice Barrier|Eisbarriere|1|30|Schild absorbiert Schaden, +15 % Frostschaden
 """)
 

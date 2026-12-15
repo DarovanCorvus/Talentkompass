@@ -1,5 +1,5 @@
 -- Talentkompass: Daten (automatisch erzeugt mit tools/build.py - nicht von Hand bearbeiten)
--- Stand: Client 1.60.1, Hotfixes bis 10.12.2026
+-- Stand: Client 1.60.1, Hotfixes bis 14.12.2026
 TalentKompassData = {
   classes={
     WARRIOR={
@@ -14268,8 +14268,8 @@ TalentKompassData = {
               tree="Frost",
               ms=false,
               treeEN="Frost",
-              fx="Frostblitz macht das Ziel nach und nach anfälliger für Frost",
-              fxEN="Frostbolt gradually makes the target more vulnerable to frost",
+              fx="Frostblitze laden deinen nächsten Kältekegel auf (bis 5 Stapel); schnell gezauberte niedrige Ränge schaffen das seltener",
+              fxEN="Frostbolts charge up your next Cone of Cold (up to 5 stacks); quick-casting low ranks do so less often",
             },
             {
               from=40,
@@ -14589,8 +14589,8 @@ TalentKompassData = {
                 tree="Frost",
                 ms=false,
                 treeEN="Frost",
-                fx="Frostblitz macht das Ziel nach und nach anfälliger für Frost",
-                fxEN="Frostbolt gradually makes the target more vulnerable to frost",
+                fx="Frostblitze laden deinen nächsten Kältekegel auf (bis 5 Stapel); schnell gezauberte niedrige Ränge schaffen das seltener",
+                fxEN="Frostbolts charge up your next Cone of Cold (up to 5 stacks); quick-casting low ranks do so less often",
               },
               {
                 from=40,
@@ -19807,6 +19807,6 @@ TalentKompassData = {
   },
   tips={"Training von 1 bis 60 kostet laut Patchnotes vom 2. Nov. rund 206-207 Gold - plane Gold dafür ein.","Neue Zauber landen nicht mehr automatisch in der Aktionsleiste: nach jedem Besuch beim Lehrer das Zauberbuch öffnen.","Grundsatz aus Classic gilt weiter: Ränge von Zaubern, die du nicht benutzt, kannst du auslassen und später nachholen.","Dual Spec kaufst du beim Klassenlehrer (ab 40). Spieler berichten ~50 Gold; Blizzard hat den Preis nicht angekündigt.","Umskillen: Spieler berichten 1 Gold, dann 5 Gold. Legacy-Vorteil Talented gibt Punkte fünf Stufen früher."},
   tipsEN={"Training from 1 to 60 costs about 206-207 gold according to the Nov 2 patch notes - set gold aside for it.","New spells are no longer placed on your action bars automatically: open your spellbook after every trainer visit.","The old Classic rule still applies: you can skip ranks of spells you don't use and buy them later.","Dual Spec is bought from your class trainer (level 40+). Players report about 50 gold; Blizzard has not announced the price.","Respec: players report 1 gold, then 5 gold. The legacy perk Talented gives you points five levels earlier."},
-  version="0.4.0",
-  stand="Client 1.60.1, Hotfixes bis 10.12.2026",
+  version="0.4.1",
+  stand="Client 1.60.1, Hotfixes bis 14.12.2026",
 }
