@@ -20,6 +20,7 @@ The goal isn't the fastest route to 60. It's understanding your class and having
   to 60, with a short explanation for every talent and the key talents marked.
 - **Picks up where you are:** reads the talents you already have, ticks them off, shows what to take
   next and what to do with unspent points - even if you skilled in a different order.
+- **Easy to read:** the next talent stands out in the path, and any talent grows larger when you point at it.
 - **Level-up popup** showing your talent for this level and the next one. Optionally also in chat.
 - **Traps & key talents:** which talents carry a build and which ones just sound good.
 - **Class trainer tips:** what you should definitely learn and what's safe to skip, plus a reminder when
@@ -72,6 +73,8 @@ mit ihr haben.
   Stufe 10 bis 60. Zu jedem Talent gibt es eine kurze Erklärung, die Schlüsseltalente sind markiert.
 - **Setzt an deinem Stand an:** liest deine bereits verteilten Talente aus, hakt sie ab und zeigt, was
   als Nächstes dran ist und wohin deine freien Punkte gehören - auch wenn du anders geskillt hast.
+- **Gut lesbar:** Das nächste Talent sticht im Pfad hervor, und jedes Talent wird größer, wenn du mit der
+  Maus darauf zeigst.
 - **Hinweisfenster beim Stufenaufstieg:** Es zeigt, welches Talent jetzt dran ist und welches danach
   kommt. Auf Wunsch gibt es den Hinweis zusätzlich im Chat.
 - **Fallen & Schlüsseltalente:** Welche Talente einen Build tragen und welche nur gut klingen.
@@ -118,6 +121,7 @@ plus vite possible, mais de comprendre votre classe et de vous amuser davantage 
   niveau 10 au 60, avec une courte explication pour chaque talent.
 - **Reprend là où vous en êtes :** lit les talents que vous avez déjà, les coche et indique où placer vos
   points disponibles.
+- **Lisible :** le prochain talent est mis en avant, et chaque talent s'agrandit au survol de la souris.
 - **Fenêtre à la montée de niveau**, pièges et talents clés, conseils du maître de classe, builds non
   conventionnels et bouton sur la minicarte.
 - **Les noms des talents viennent directement du jeu**, dans la langue de votre client.
@@ -139,6 +143,7 @@ entender tu clase y divertirte más con ella.
 - **Ruta de build para las 9 clases y 27 especializaciones** (Combate feral como felino y como oso), del
   nivel 10 al 60, con una breve explicación de cada talento.
 - **Parte de donde estás:** lee los talentos que ya tienes, los marca y te dice dónde poner tus puntos libres.
+- **Fácil de leer:** el siguiente talento se resalta, y cada talento se agranda al pasar el ratón por encima.
 - **Ventana al subir de nivel**, trampas y talentos clave, consejos del instructor de clase, builds poco
   convencionales y botón en el minimapa.
 - **Los nombres de los talentos vienen directamente del juego**, en el idioma de tu cliente.
