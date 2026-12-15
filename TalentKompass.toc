@@ -2,8 +2,11 @@
 ## Title: Talentkompass
 ## Notes: Talent builds for WoW Forever: level by level, with explanations, traps, class trainer tips and unconventional builds.
 ## Notes-deDE: Talent-Builds für WoW Forever: Stufe für Stufe, mit Erklärungen, Fallen, Klassenlehrer-Tipps und unkonventionellen Builds.
+## Notes-frFR: Builds de talents pour WoW Forever : niveau par niveau, avec explications, pièges, conseils du maître de classe et builds non conventionnels.
+## Notes-esES: Builds de talentos para WoW Forever: nivel a nivel, con explicaciones, trampas, consejos del instructor de clase y builds poco convencionales.
+## Notes-esMX: Builds de talentos para WoW Forever: nivel a nivel, con explicaciones, trampas, consejos del instructor de clase y builds poco convencionales.
 ## Author: Maniac7505
-## Version: 0.4.1
+## Version: 0.5.0
 ## X-Curse-Project-ID: 1862321
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
@@ -12,4 +15,5 @@
 ## AddonCompartmentFunc: TalentKompass_OnAddonCompartmentClick
 
 Data.lua
+Locales.lua
 Core.lua

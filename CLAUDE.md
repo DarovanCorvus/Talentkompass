@@ -14,6 +14,8 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
 - `tools/data/fx_new.py`: die im Addon angezeigten Effekt-Texte auf Deutsch – **eigene Worte**, keine Kopien.
 - `tools/data/fx_en.py`: dieselben Effekt-Texte auf Englisch. Jede Änderung an `fx_new.py` auch hier nachziehen.
 - `tools/data/texts_en.py`: englische Texte für Klassen und Spezialisierungen (Gegenstück zu `appdata.json`).
+- `tools/data/fx_fr.py`, `texts_fr.py`, `fx_es.py`, `texts_es.py`: dieselben Texte auf Französisch und Spanisch (gleiche Schlüssel und Struktur wie die englischen Dateien). `build.py` bricht ab, wenn ein Text fehlt.
+- `Locales.lua`: Oberflächentexte auf Französisch und Spanisch (Deutsch und Englisch stehen in `Core.lua`).
 - `tools/data/appdata.json`: Texte der Web-App (Spec-Infos, Fallen, Klassenlehrer, Wörterbuch).
 - `tools/build.py`: prüft alle Builds (Reihen-Voraussetzungen, Maximalränge, 51 Punkte) und schreibt `Data.lua`.
 - `tools/test_addon.py`: testet das Addon in einer nachgebauten WoW-Umgebung (Lua 5.1, `pip install lupa`).
@@ -24,7 +26,9 @@ Besitzer liest (Pull Requests, Zusammenfassungen, Changelog): **Deutsch**.
 2. Abweichungen zu `fv_trees.py` feststellen (neue, entfernte, verschobene Talente; geänderte Ränge oder Effekte).
 3. Daten anpassen. Ist ein Talent eines Builds weggefallen oder verschoben, den Build so anpassen,
    dass er gültig bleibt und seinen Charakter behält. Neue Effekt-Texte in eigenen Worten in `fx_new.py`
-   **und** auf Englisch in `fx_en.py`; geänderte Klassen-/Spec-Texte auch in `texts_en.py`.
+   **und** auf Englisch in `fx_en.py`, Französisch in `fx_fr.py` und Spanisch in `fx_es.py`; geänderte Klassen-/Spec-Texte
+   auch in `texts_en.py`, `texts_fr.py` und `texts_es.py`. Talentnamen, die es nur in Forever gibt, bleiben in den
+   französischen und spanischen Texten englisch, solange der Name im Spiel nicht belegt ist.
 4. `python3 tools/build.py` und `python3 tools/test_addon.py` müssen fehlerfrei durchlaufen.
 5. Neuer Client-Patch (neue Interface-Nummer)? Dann `## Interface` in `TalentKompass.toc` anpassen.
 6. `## Version` erhöhen (Patch-Stelle für Datenpflege, z. B. 0.2.0 → 0.2.1), `CHANGELOG.md` ergänzen,

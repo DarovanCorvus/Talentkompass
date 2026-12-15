@@ -1,5 +1,26 @@
 # Talentkompass
 
+## 0.5.0
+**English**
+- Talentkompass now speaks French and Spanish. It follows your game client (frFR, esES, esMX) and can be switched at any time with `/tk lang fr` or `/tk lang es`.
+- Everything is translated: window, popup, chat messages, talent descriptions, traps, class trainer tips and unconventional builds. Talent names come straight from the game in your client's language.
+- Your learned talents are now also read in French and Spanish clients.
+- Neither of us is a native speaker. If you spot a mistake in the French or Spanish texts, please leave a comment on CurseForge.
+- Fixed: in the unconventional build, talents that are dropped completely showed a wrong text.
+
+**Deutsch**
+- Talentkompass spricht jetzt Französisch und Spanisch. Das Addon folgt deinem Spiel-Client (frFR, esES, esMX) und lässt sich jederzeit mit `/tk sprache fr` oder `/tk sprache es` umstellen.
+- Übersetzt ist alles: Fenster, Hinweisfenster, Chat-Meldungen, Talentbeschreibungen, Fallen, Klassenlehrer-Tipps und unkonventionelle Builds. Die Talentnamen kommen direkt aus dem Spiel in der Sprache deines Clients.
+- Deine gelernten Talente werden jetzt auch im französischen und spanischen Client ausgelesen.
+- Keiner von uns ist Muttersprachler. Wenn dir in den französischen oder spanischen Texten ein Fehler auffällt, schreib bitte einen Kommentar auf CurseForge.
+- Behoben: Beim unkonventionellen Build zeigten Talente, die ganz wegfallen, einen falschen Text.
+
+**Français**
+- Talentkompass parle désormais français. L'addon suit la langue de votre client et se règle avec `/tk lang fr`. Vous avez repéré une erreur dans les textes ? Laissez-nous un commentaire sur CurseForge.
+
+**Español**
+- Talentkompass ya habla español. El addon sigue el idioma de tu cliente y se cambia con `/tk lang es`. ¿Has visto un error en los textos? Déjanos un comentario en CurseForge.
+
 ## 0.4.1
 **English**
 - Data update for the WoW Forever hotfixes up to 14 December 2026 (client 1.60.1).

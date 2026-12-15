@@ -49,12 +49,12 @@ local S = {
     spec = "Spezialisierung: %s", specUsage = "Bitte /tk spec 1 bis %d eingeben.",
     yourState = "Dein Stand: %d Punkte verteilt, %d frei.", nextTalent = "Als Nächstes: ",
     buildDone = "Dein Build ist komplett.", spendNow = "Für deine freien Punkte: ",
-    offBuild = "%d Punkte außerhalb des Builds: %s", dropped = "Dafür fallen am Ende des Builds weg: %s",
+    offBuild = "%d Punkte außerhalb des Builds: %s", dropList = "Dafür fallen am Ende des Builds weg: %s",
     suggest = "Du hast %d Punkte in %s - dazu passt: %s (%s).",
     on = "an.", off = "aus.",
     announceToggle = "Chat-Hinweis beim Stufenaufstieg ", popupToggle = "Hinweisfenster beim Stufenaufstieg ",
     minimapToggle = "Knopf an der Minikarte ", trainerToggle = "Hinweis beim Klassenlehrer ",
-    langSet = "Sprache: Deutsch.", langUsage = "Bitte /tk sprache de oder /tk sprache en eingeben.",
+    langSet = "Sprache: Deutsch.", langUsage = "Bitte /tk sprache de, en, fr oder es eingeben.",
     help = {
       "/tk - Fenster öffnen oder schließen",
       "/tk lehrer - Tipps für den Klassenlehrer",
@@ -66,7 +66,7 @@ local S = {
       "/tk ansage - Chat-Hinweis beim Stufenaufstieg an/aus",
       "/tk minimap - Knopf an der Minikarte an/aus",
       "/tk lehrertipp - Hinweis beim Klassenlehrer an/aus",
-      "/tk sprache de/en - Sprache wählen (Standard: wie der Spiel-Client)",
+      "/tk sprache de/en/fr/es - Sprache wählen (Standard: wie der Spiel-Client)",
     },
   },
   en = {
@@ -100,12 +100,12 @@ local S = {
     spec = "Specialization: %s", specUsage = "Please enter /tk spec 1 to %d.",
     yourState = "Your talents: %d points spent, %d unspent.", nextTalent = "Next: ",
     buildDone = "Your build is complete.", spendNow = "For your unspent points: ",
-    offBuild = "%d points outside the build: %s", dropped = "In exchange, these are left out at the end of the build: %s",
+    offBuild = "%d points outside the build: %s", dropList = "In exchange, these are left out at the end of the build: %s",
     suggest = "You have %d points in %s - this fits: %s (%s).",
     on = "on.", off = "off.",
     announceToggle = "Chat message on level-up ", popupToggle = "Popup on level-up ",
     minimapToggle = "Minimap button ", trainerToggle = "Class trainer hint ",
-    langSet = "Language: English.", langUsage = "Please enter /tk lang de or /tk lang en.",
+    langSet = "Language: English.", langUsage = "Please enter /tk lang de, en, fr or es.",
     help = {
       "/tk - open or close the window",
       "/tk trainer - class trainer tips",
@@ -117,22 +117,44 @@ local S = {
       "/tk announce - level-up chat message on/off",
       "/tk minimap - minimap button on/off",
       "/tk trainertip - class trainer hint on/off",
-      "/tk lang de/en - choose language (default: same as your game client)",
+      "/tk lang de/en/fr/es - choose language (default: same as your game client)",
     },
   },
 }
 
-local function IsGerman()
-  if db and db.lang then return db.lang == "de" end
-  return GetLocale() == "deDE"
+-- Weitere Sprachen stehen in Locales.lua (TalentKompassLocales) / more languages live in Locales.lua
+for code, tbl in pairs(TalentKompassLocales or {}) do S[code] = tbl end
+
+local CLIENT_LANG = { deDE = "de", enUS = "en", enGB = "en", frFR = "fr", esES = "es", esMX = "es" }
+local SUFFIX = { en = "EN", fr = "FR", es = "ES" }
+
+-- Sprache des Spiel-Clients (nil, wenn das Addon sie nicht kennt) / client language
+local function ClientLang() return CLIENT_LANG[GetLocale()] end
+
+-- Anzeigesprache: Einstellung, sonst Client, sonst Englisch / display language
+local function Lang()
+  if db and db.lang and S[db.lang] then return db.lang end
+  local l = ClientLang()
+  if l and S[l] then return l end
+  return "en"
 end
 
-local function T(key) return (IsGerman() and S.de or S.en)[key] end
+local function IsGerman() return Lang() == "de" end
 
--- Liefert das Feld in der aktiven Sprache (Feld oder FeldEN) / localized data field
+local function T(key)
+  local v = S[Lang()][key]
+  if v == nil then v = S.en[key] end
+  return v
+end
+
+-- Liefert das Feld in der aktiven Sprache (Feld, FeldEN, FeldFR, FeldES) / localized data field
 local function X(obj, field)
-  if not IsGerman() and obj[field .. "EN"] ~= nil then return obj[field .. "EN"] end
-  return obj[field]
+  local suf = SUFFIX[Lang()]
+  if not suf then return obj[field] end
+  local v = obj[field .. suf]
+  if v == nil then v = obj[field .. "EN"] end
+  if v == nil then v = obj[field] end
+  return v
 end
 
 -- ---------------------------------------------------------------- Hilfen
@@ -144,11 +166,7 @@ end
 local ScanTalents -- weiter unten definiert
 
 -- Client-Sprache passt zur Anzeigesprache? Dann nehmen wir die Talentnamen direkt aus dem Spiel.
-local function ClientMatches()
-  local loc = GetLocale()
-  if IsGerman() then return loc == "deDE" end
-  return loc == "enUS" or loc == "enGB"
-end
+local function ClientMatches() return ClientLang() == Lang() end
 
 local function NameOf(row)
   if row.id and ClientMatches() and ScanTalents then
@@ -338,6 +356,15 @@ local function Progress(path, sc)
   return p
 end
 
+-- Gehört die Zeile zum Baum mit diesem Namen (Name aus dem Spiel, beliebige Sprache)?
+local function TreeIs(row, name)
+  local n = Norm(name)
+  for _, f in ipairs({ "tree", "treeEN", "treeFR", "treeES" }) do
+    if row[f] and Norm(row[f]) == n then return true end
+  end
+  return false
+end
+
 -- Vorschlag: passt eine andere Spezialisierung besser zu den verteilten Punkten?
 local function SpecSuggestion(sc)
   local bestTree, bestPts
@@ -346,11 +373,11 @@ local function SpecSuggestion(sc)
   end
   if not bestTree or bestPts < 5 then return nil end
   local cur = CurrentSpec().path[1]
-  if Norm(cur.tree) == Norm(bestTree) or Norm(cur.treeEN) == Norm(bestTree) then return nil end
+  if TreeIs(cur, bestTree) then return nil end
   local names, cmds = {}, {}
   for i, sp in ipairs(classData.specs) do
     local main = sp.path[1]
-    if Norm(main.tree) == Norm(bestTree) or Norm(main.treeEN) == Norm(bestTree) then
+    if TreeIs(main, bestTree) then
       names[#names+1] = X(sp, "name"); cmds[#cmds+1] = "/tk spec " .. i
     end
   end
@@ -377,7 +404,7 @@ local function HeaderLines(spec, path, isAlt)
     if sc.unspent > 0 and #p.plan > 0 then t[#t+1] = T("spendNow") .. WHITE .. table.concat(p.plan, ", ") .. R end
     if p.extra > 0 then
       t[#t+1] = GOLD .. string.format(T("offBuild"), p.extra, table.concat(p.extraList, ", ")) .. R
-      t[#t+1] = GREY .. string.format(T("dropped"), table.concat(p.dropList, ", ")) .. R
+      t[#t+1] = GREY .. string.format(T("dropList"), table.concat(p.dropList, ", ")) .. R
     end
     local sug = SpecSuggestion(sc)
     if sug then t[#t+1] = GOLD .. sug .. R end
@@ -935,7 +962,7 @@ SlashCmdList.TALENTKOMPASS = function(msg)
     local row, rank, follow, followRank = NextPick(ActivePath(), level)
     if row then ShowPopup(level, row, rank, follow, followRank) end
   elseif cmd == "sprache" or cmd == "lang" or cmd == "language" then
-    if arg == "de" or arg == "en" then
+    if S[arg] then
       db.lang = arg
       Say(T("langSet"))
       if ui.frame then Refresh() end
