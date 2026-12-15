@@ -98,6 +98,24 @@ mb._scripts.OnClick(mb, "LeftButton"); mb._scripts.OnClick(mb, "RightButton")
 mb._scripts.OnDragStart(mb); mb._scripts.OnUpdate(); mb._scripts.OnDragStop(mb)
 pop = g.TalentKompassPopup
 pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
+# ---- Darüberzeigen im Build-Pfad: Talent wird groß, beim Verlassen wieder normal
+g.LOCALE = "deDE"; g.CLASS = "MAGE"; g.LEVEL = 30; g.TalentKompassDB.lang = None
+fire(events, "PLAYER_LOGIN", None); g.SlashCmdList.TALENTKOMPASS("pfad")
+lua.execute('''
+HOVERTEST = {}
+local zones = {}
+for _, f in ipairs(FRAMES) do if f._scripts.OnEnter and f._scripts.OnLeave and f.group then zones[#zones+1] = f end end
+HOVERTEST.zones = #zones
+local z = zones[3]
+if z then
+  local n = #TEXTS
+  z._scripts.OnEnter(z); HOVERTEST.enter = #TEXTS - n
+  z._scripts.OnLeave(z); HOVERTEST.leave = #TEXTS - n
+end
+''')
+ht = g.HOVERTEST
+if not ht.zones or ht.zones < 10: errs.append(f"Darüberzeigen: zu wenige Flächen ({ht.zones})")
+if not ht.enter: errs.append("Darüberzeigen: kein Neuaufbau beim Darüberzeigen")
 # ---- Talentstand auslesen: Wiederherstellungs-Druide mit eigener Reihenfolge und Fremdpunkten
 import re
 clean = lambda t: re.sub(r"\|c[0-9a-f]{8}|\|r|\|T[^|]*\|t", "", t)

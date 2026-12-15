@@ -445,7 +445,7 @@ local function PathLines(path)
     end
     if now then color, mark = GREEN, GREEN .. ">> " .. R end
     local star = row.ms and (GOLD .. "  " .. T("keyTalent") .. R) or ""
-    local big = now and BIG or ""
+    local big = (now and BIG or "") .. "\002" .. i .. "\003"
     t[#t+1] = big .. mark .. GOLD .. T("level") .. " " .. LevelText(row) .. R .. "   " .. color .. NameOf(row) .. RankText(row) .. R .. "  " .. GREY .. "(" .. X(row, "tree") .. ")" .. R .. star
     t[#t+1] = big .. "        " .. (now and GREEN or GREY) .. X(row, "fx") .. R
   end
@@ -549,12 +549,59 @@ local function SpaceWidth()
   return spaceWidth
 end
 
-local function SetContent(text)
+-- Zeilenanfänge: "\001" = nächstes Talent (groß, grün hinterlegt),
+-- "\002<n>\003" = Zeile gehört zu Talent n (wird beim Darüberzeigen groß)
+local function Bar(key, r, g, b, a)
+  if not ui[key] then
+    ui[key] = ui.child:CreateTexture(nil, "BACKGROUND")
+    ui[key]:SetColorTexture(r, g, b, a)
+  end
+  return ui[key]
+end
+
+local function PlaceBar(bar, top, bottom)
+  if top then
+    bar:ClearAllPoints()
+    bar:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, top + 3)
+    bar:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, bottom - 3)
+    bar:Show()
+  else
+    bar:Hide()
+  end
+end
+
+local Layout
+
+-- Unsichtbare Fläche über einem Talent: beim Darüberzeigen wird es groß dargestellt
+local function Zone(n)
+  ui.zones = ui.zones or {}
+  local z = ui.zones[n]
+  if not z then
+    z = CreateFrame("Frame", nil, ui.child)
+    z:EnableMouse(true)
+    z:SetScript("OnEnter", function(self)
+      if ui.hover ~= self.group then ui.hover = self.group; Layout() end
+    end)
+    z:SetScript("OnLeave", function(self)
+      if ui.hover == self.group then ui.hover = nil; Layout() end
+    end)
+    ui.zones[n] = z
+  end
+  return z
+end
+
+Layout = function()
+  local text = ui.text or ""
   local y, i = -4, 0
-  local bigTop, bigBottom
+  local nextTop, nextBottom, hoverTop, hoverBottom
+  local groups, order = {}, {}
   for line in (text .. "\n"):gmatch("(.-)\n") do
-    local big = line:sub(1, 1) == "\001"
-    if big then line = line:sub(2) end
+    local isNext = line:sub(1, 1) == "\001"
+    if isNext then line = line:sub(2) end
+    local group = line:match("^\002(%d+)\003")
+    if group then line = line:gsub("^\002%d+\003", ""); group = tonumber(group) end
+    local hovered = group ~= nil and group == ui.hover
+    local big = isNext or hovered
     local lead = #line:match("^( *)")
     local indent = lead * SpaceWidth()
     line = line:sub(lead + 1)
@@ -574,24 +621,34 @@ local function SetContent(text)
     fs:Show()
     local h = fs:GetStringHeight()
     if not h or h < 12 then h = 12 end
-    if big then bigTop = bigTop or y; bigBottom = y - h end
+    if isNext then nextTop = nextTop or y; nextBottom = y - h end
+    if hovered and not isNext then hoverTop = hoverTop or y; hoverBottom = y - h end
+    if group then
+      if not groups[group] then groups[group] = { top = y }; order[#order+1] = group end
+      groups[group].bottom = y - h
+    end
     y = y - h - 3
   end
   for j = i + 1, #ui.lines do ui.lines[j]:Hide() end
-  -- Grünlich hinterlegter Balken hinter dem nächsten Talent
-  if not ui.highlight then
-    ui.highlight = ui.child:CreateTexture(nil, "BACKGROUND")
-    ui.highlight:SetColorTexture(0.25, 1, 0.25, 0.12)
+  PlaceBar(Bar("highlight", 0.25, 1, 0.25, 0.12), nextTop, nextBottom)
+  PlaceBar(Bar("hoverBar", 1, 1, 1, 0.06), hoverTop, hoverBottom)
+  -- Flächen fürs Darüberzeigen (lückenlos, damit das Bild beim Wechsel nicht flackert)
+  for k, n in ipairs(order) do
+    local gr, z = groups[n], Zone(k)
+    z.group = n
+    z:ClearAllPoints()
+    z:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, gr.top + 2)
+    z:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, gr.bottom - 1)
+    z:Show()
   end
-  if bigTop then
-    ui.highlight:ClearAllPoints()
-    ui.highlight:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, bigTop + 3)
-    ui.highlight:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, bigBottom - 3)
-    ui.highlight:Show()
-  else
-    ui.highlight:Hide()
-  end
+  for k = #order + 1, #(ui.zones or {}) do ui.zones[k]:Hide() end
   ui.child:SetHeight(-y + 10)
+end
+
+local function SetContent(text)
+  ui.text = text
+  ui.hover = nil
+  Layout()
 end
 
 local function Refresh()
