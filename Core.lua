@@ -425,24 +425,29 @@ local function HeaderLines(spec, path, isAlt)
   return t
 end
 
+-- Zeilen, die mit diesem Zeichen beginnen, werden groß und hinterlegt dargestellt (nächstes Talent)
+local BIG = "\001"
+
 local function PathLines(path)
   local level = PlayerLevel()
   local sc = ScanTalents()
   local p = sc and (sc.spent > 0 or sc.unspent > 0) and Progress(path, sc)
   local t = {}
   for i, row in ipairs(path) do
-    local color, mark = WHITE, "   "
+    local color, mark, now = WHITE, "   ", false
     if p then
       if p.done[i] then color, mark = GREY, READY
-      elseif i == p.nextIndex then color, mark = GREEN, GREEN .. ">> " .. R end
+      elseif i == p.nextIndex then now = true end
     elseif level >= row.from and level <= row.to then
-      color, mark = GREEN, GREEN .. ">> " .. R
+      now = true
     elseif row.to < level then
       color = GREY
     end
+    if now then color, mark = GREEN, GREEN .. ">> " .. R end
     local star = row.ms and (GOLD .. "  " .. T("keyTalent") .. R) or ""
-    t[#t+1] = mark .. GOLD .. T("level") .. " " .. LevelText(row) .. R .. "   " .. color .. NameOf(row) .. RankText(row) .. R .. "  " .. GREY .. "(" .. X(row, "tree") .. ")" .. R .. star
-    t[#t+1] = "        " .. GREY .. X(row, "fx") .. R
+    local big = now and BIG or ""
+    t[#t+1] = big .. mark .. GOLD .. T("level") .. " " .. LevelText(row) .. R .. "   " .. color .. NameOf(row) .. RankText(row) .. R .. "  " .. GREY .. "(" .. X(row, "tree") .. ")" .. R .. star
+    t[#t+1] = big .. "        " .. (now and GREEN or GREY) .. X(row, "fx") .. R
   end
   return t
 end
@@ -546,7 +551,10 @@ end
 
 local function SetContent(text)
   local y, i = -4, 0
+  local bigTop, bigBottom
   for line in (text .. "\n"):gmatch("(.-)\n") do
+    local big = line:sub(1, 1) == "\001"
+    if big then line = line:sub(2) end
     local lead = #line:match("^( *)")
     local indent = lead * SpaceWidth()
     line = line:sub(lead + 1)
@@ -558,6 +566,7 @@ local function SetContent(text)
       fs:SetJustifyV("TOP")
       ui.lines[i] = fs
     end
+    fs:SetFontObject(big and "GameFontHighlightLarge" or "GameFontHighlight")
     fs:ClearAllPoints()
     fs:SetWidth(572 - indent)
     fs:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 4 + indent, y)
@@ -565,9 +574,23 @@ local function SetContent(text)
     fs:Show()
     local h = fs:GetStringHeight()
     if not h or h < 12 then h = 12 end
+    if big then bigTop = bigTop or y; bigBottom = y - h end
     y = y - h - 3
   end
   for j = i + 1, #ui.lines do ui.lines[j]:Hide() end
+  -- Grünlich hinterlegter Balken hinter dem nächsten Talent
+  if not ui.highlight then
+    ui.highlight = ui.child:CreateTexture(nil, "BACKGROUND")
+    ui.highlight:SetColorTexture(0.25, 1, 0.25, 0.12)
+  end
+  if bigTop then
+    ui.highlight:ClearAllPoints()
+    ui.highlight:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, bigTop + 3)
+    ui.highlight:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, bigBottom - 3)
+    ui.highlight:Show()
+  else
+    ui.highlight:Hide()
+  end
   ui.child:SetHeight(-y + 10)
 end
 
