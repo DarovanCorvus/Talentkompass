@@ -9,7 +9,7 @@ import os, sys
 import lupa.lua51 as lupa
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 lua = lupa.LuaRuntime(unpack_returned_tuples=True)
-for f in ("Data.lua", "Core.lua"):
+for f in ("Data.lua", "Locales.lua", "Core.lua"):
     err = lua.eval('function(s,n) local f,e=loadstring(s,n); return e end')(open(os.path.join(ROOT, f), encoding="utf-8").read(), f)
     if err: print("Lua-Fehler:", err); sys.exit(1)
 
@@ -58,13 +58,17 @@ C_Traits={GetConfigInfo=function() return {treeIDs={1}} end,
   GetTreeCurrencyInfo=function() return {{quantity=UNSPENT}} end}
 ''')
 lua.execute(open(os.path.join(ROOT, "Data.lua"), encoding="utf-8").read())
+lua.eval('function(s) return loadstring(s,"Locales.lua") end')(open(os.path.join(ROOT, "Locales.lua"), encoding="utf-8").read())()
 lua.eval('function(s) return loadstring(s,"Core.lua") end')(open(os.path.join(ROOT, "Core.lua"), encoding="utf-8").read())("TalentKompass")
 g = lua.globals()
 events = g.FRAMES[1]; fire = events._scripts.OnEvent
 fire(events, "ADDON_LOADED", "TalentKompass")
 errs = []
 GERMAN_WORDS = ["Stufe", "Rang ", "Schlüsseltalent", "Verteilung", "Zusätzlich", "Unbedingt", "Spezialisierung", " und ", " der ", " die ", " das "]
-for loc in ("deDE", "enUS"):
+FOREIGN = {"enUS": GERMAN_WORDS,
+           "frFR": ["Stufe", "Verteilung", "Level ", "Next (", "Your talents", "Distribution at", "Key talent"],
+           "esES": ["Stufe", "Verteilung", "Level ", "Next (", "Your talents", "Distribution at", "Key talent", "Niveau "]}
+for loc in ("deDE", "enUS", "frFR", "esES"):
   g.LOCALE = loc
   for cls in ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID"]:
     g.CLASS = cls; g.LEVEL = 25
@@ -76,19 +80,17 @@ for loc in ("deDE", "enUS"):
             g.SlashCmdList.TALENTKOMPASS(tab)
             text = "\n".join(g.TEXTS[k] for k in range(n + 1, len(g.TEXTS) + 1))
             if len(text) < 150 or "nil" in text: errs.append(f"{loc} {cls} {spec} {tab}: zu wenig Text")
-            if loc == "enUS":
-                for w in GERMAN_WORDS:
-                    if w in text: errs.append(f"enUS {cls} {spec} {tab}: deutsches Wort '{w.strip()}'")
+            for w in FOREIGN.get(loc, []):
+                if w in text: errs.append(f"{loc} {cls} {spec} {tab}: fremdes Wort '{w.strip()}'")
         n = len(g.LOG)
         for lv in range(2, 61):
             g.LEVEL = lv; fire(events, "PLAYER_LEVEL_UP", lv)
-        if loc == "enUS":
-            chat = "\n".join(g.LOG[k] for k in range(n + 1, len(g.LOG) + 1))
-            for w in GERMAN_WORDS:
-                if w in chat: errs.append(f"enUS {cls} {spec} Chat: deutsches Wort '{w.strip()}'")
+        chat = "\n".join(g.LOG[k] for k in range(n + 1, len(g.LOG) + 1))
+        for w in FOREIGN.get(loc, []):
+            if w in chat: errs.append(f"{loc} {cls} {spec} Chat: fremdes Wort '{w.strip()}'")
         g.LEVEL = 25
 fire(events, "TRAINER_SHOW", None)
-for cmd in ["sprache en", "sprache de", "lang xx", "trainer", "traps", "popup", "popup", "test", "fenster", "fenster", "minimap", "minimap", "ansage", "ansage", "lehrertipp", "lehrertipp", "hilfe"]:
+for cmd in ["sprache en", "sprache de", "lang fr", "lang es", "sprache de", "lang xx", "trainer", "traps", "popup", "popup", "test", "fenster", "fenster", "minimap", "minimap", "ansage", "ansage", "lehrertipp", "lehrertipp", "hilfe"]:
     g.SlashCmdList.TALENTKOMPASS(cmd)
 mb = g.TalentKompassMinimapButton
 for k in ("OnEnter",): mb._scripts[k](mb)
@@ -96,6 +98,24 @@ mb._scripts.OnClick(mb, "LeftButton"); mb._scripts.OnClick(mb, "RightButton")
 mb._scripts.OnDragStart(mb); mb._scripts.OnUpdate(); mb._scripts.OnDragStop(mb)
 pop = g.TalentKompassPopup
 pop.open._scripts.OnClick(); pop.mute._scripts.OnClick()
+# ---- Darüberzeigen im Build-Pfad: Talent wird groß, beim Verlassen wieder normal
+g.LOCALE = "deDE"; g.CLASS = "MAGE"; g.LEVEL = 30; g.TalentKompassDB.lang = None
+fire(events, "PLAYER_LOGIN", None); g.SlashCmdList.TALENTKOMPASS("pfad")
+lua.execute('''
+HOVERTEST = {}
+local zones = {}
+for _, f in ipairs(FRAMES) do if f._scripts.OnEnter and f._scripts.OnLeave and f.group then zones[#zones+1] = f end end
+HOVERTEST.zones = #zones
+local z = zones[3]
+if z then
+  local n = #TEXTS
+  z._scripts.OnEnter(z); HOVERTEST.enter = #TEXTS - n
+  z._scripts.OnLeave(z); HOVERTEST.leave = #TEXTS - n
+end
+''')
+ht = g.HOVERTEST
+if not ht.zones or ht.zones < 10: errs.append(f"Darüberzeigen: zu wenige Flächen ({ht.zones})")
+if not ht.enter: errs.append("Darüberzeigen: kein Neuaufbau beim Darüberzeigen")
 # ---- Talentstand auslesen: Wiederherstellungs-Druide mit eigener Reihenfolge und Fremdpunkten
 import re
 clean = lambda t: re.sub(r"\|c[0-9a-f]{8}|\|r|\|T[^|]*\|t", "", t)
@@ -131,8 +151,15 @@ for want in ["Your talents: 13 points spent, 0 unspent.", "Next: Bloom"]:
 txt = scenario("deDE", 1, [("Spielname Sternenlicht", 3, 3), ("Mondschein", 0, 3)], 0, ids={0: 16814})
 for want in ["Spielname Sternenlicht 5/5", "Als Nächstes: Spielname Sternenlicht 4/5"]:
     if want not in txt: errs.append(f"Zauber-ID: '{want}' fehlt")
+# Französischer und spanischer Client: Name aus dem Spiel, Texte in der Sprache des Clients
+txt = scenario("frFR", 1, [("Colère de lumière stellaire", 3, 3), ("Éclat lunaire", 0, 3)], 0, ids={0: 16814})
+for want in ["Colère de lumière stellaire 5/5", "Ensuite : Colère de lumière stellaire 4/5", "Vos talents : 3 points dépensés"]:
+    if want not in txt: errs.append(f"frFR: '{want}' fehlt")
+txt = scenario("esES", 1, [("Cólera de luz estelar", 3, 3)], 0, ids={0: 16814})
+for want in ["Cólera de luz estelar 5/5", "Después: Cólera de luz estelar 4/5", "Tus talentos: 3 puntos gastados"]:
+    if want not in txt: errs.append(f"esES: '{want}' fehlt")
 lua.execute("TALENTS={}"); g.UNSPENT = 0; fire(events, "TRAIT_CONFIG_UPDATED", None)
 
 if errs:
     print("FEHLER:"); [print("  - " + e) for e in errs]; sys.exit(1)
-print(f"Addon-Test bestanden: Deutsch und Englisch, 9 Klassen, 28 Builds, Talentstand, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")
+print(f"Addon-Test bestanden: Deutsch, Englisch, Französisch, Spanisch, 9 Klassen, 28 Builds, Talentstand, 4 Reiter, Stufen 2-60, {len(g.LOG)} Chatzeilen.")

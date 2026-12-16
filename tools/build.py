@@ -13,17 +13,26 @@ Datenquellen (tools/data/):
   fx_new.py      Effekt-Texte, die im Addon angezeigt werden (eigene Worte, deutsch)
   fx_en.py       dieselben Effekt-Texte auf Englisch
   texts_en.py    englische Texte für Klassen und Spezialisierungen
+  fx_fr.py, texts_fr.py   dasselbe auf Französisch (NFX_FR, FR, TREE_FR, CLASS_FR, TIPS_FR, NOTE_FR)
+  fx_es.py, texts_es.py   dasselbe auf Spanisch (NFX_ES, ES, TREE_ES, CLASS_ES, TIPS_ES, NOTE_ES)
   appdata.json   Texte aus der Web-App (Spec-Infos, Fallen, Klassenlehrer, Wörterbuch)
 """
 import json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "tools", "data")
 ns = {}
-for f in ("fv_trees.py", "fv_ids.py", "fv_prereq.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py"):
+for f in ("fv_trees.py", "fv_ids.py", "fv_prereq.py", "fv_builds.py", "alt_builds.py", "fx_new.py", "fx_en.py", "texts_en.py",
+          "fx_fr.py", "texts_fr.py", "fx_es.py", "texts_es.py"):
     exec(open(os.path.join(DATA, f), encoding="utf-8").read(), ns)
 T, B, A, NFX = ns["T"], ns["B"], ns["A"]["forever"], ns["NFX"]
 NFX_EN, EN, TREE_EN, CLASS_EN, TIPS_EN = ns["NFX_EN"], ns["EN"], ns["TREE_EN"], ns["CLASS_EN"], ns["TIPS_EN"]
 NOTE_EN = {"oder Primal Bite, wenn du vor allem tankst": "or Primal Bite if you mainly tank"}
+# Übersetzungen: Suffix der Felder in Data.lua -> Texte dieser Sprache
+LX = {"EN": {"NFX": NFX_EN, "TX": EN, "TREE": TREE_EN, "CLASS": CLASS_EN, "TIPS": TIPS_EN, "NOTE": NOTE_EN}}
+for S in ("FR", "ES"):
+    LX[S] = {"NFX": ns["NFX_" + S], "TX": ns[S], "TREE": ns["TREE_" + S], "CLASS": ns["CLASS_" + S],
+             "TIPS": ns["TIPS_" + S], "NOTE": ns["NOTE_" + S]}
+LNAME = {"EN": "englisch", "FR": "französisch", "ES": "spanisch"}
 app = json.load(open(os.path.join(DATA, "appdata.json"), encoding="utf-8"))
 VERSION = re.search(r"## Version: (\S+)", open(os.path.join(ROOT, "TalentKompass.toc"), encoding="utf-8").read()).group(1)
 STAND = app.get("stand", "Client 1.60.1, Hotfixes bis 5.12.2026")
@@ -68,8 +77,9 @@ def validate(tag, c, picks):
             errors.append(f"{tag}: '{en}' hat {have[en]} von maximal {r['mx']} Rängen")
         if en not in NFX.get(c, {}):
             errors.append(f"{tag}: Effekt-Text für '{en}' fehlt in fx_new.py")
-        if en not in NFX_EN.get(c, {}):
-            errors.append(f"{tag}: englischer Effekt-Text für '{en}' fehlt in fx_en.py")
+        for S, L in LX.items():
+            if en not in L["NFX"].get(c, {}):
+                errors.append(f"{tag}: {LNAME[S]}er Effekt-Text für '{en}' fehlt in fx_{S.lower()}.py")
         spent[tree] = spent.get(tree, 0) + k
     total = sum(spent.values())
     if total != 51:
@@ -117,9 +127,10 @@ def path_rows(c, picks, notes=None):
         note = (notes or {}).get(en, "")
         rows.append({"from": lvl, "to": lvl + k - 1, "en": en, "de": name(c, en), "id": sid(c, en), "r": have[en], "mx": r["mx"],
                      "tree": tree, "ms": r["mx"] == 1 and r["thr"] >= 10,
-                     "treeEN": TREE_EN[tree],
-                     "fx": NFX[c].get(en, r["fx"]) + (" - " + note if note else ""),
-                     "fxEN": NFX_EN[c].get(en, "") + (" - " + NOTE_EN.get(note, note) if note else "")})
+                     "fx": NFX[c].get(en, r["fx"]) + (" - " + note if note else "")})
+        for S, L in LX.items():
+            rows[-1]["tree" + S] = L["TREE"][tree]
+            rows[-1]["fx" + S] = L["NFX"][c].get(en, "") + (" - " + L["NOTE"].get(note, note) if note else "")
         lvl += k
     return rows
 
@@ -133,9 +144,9 @@ def asc(s):
     for a, b in (("–", "-"), ("−", "-"), ("×", "x"), ("…", "..."), ("→", "->"), ("„", '"'), ("“", '"'), ("”", '"'), ("’", "'"), ("‘", "'"), ("\u00a0", " ")):
         s = s.replace(a, b)
     return s
-def L(s): return '"' + asc(s).replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
+def LS(s): return '"' + asc(s).replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
 def lua(v, ind=""):
-    if isinstance(v, str): return L(v)
+    if isinstance(v, str): return LS(v)
     if isinstance(v, bool): return "true" if v else "false"
     if isinstance(v, (int, float)): return str(v)
     if v is None: return "nil"
@@ -149,11 +160,15 @@ TOK = {"warrior": "WARRIOR", "paladin": "PALADIN", "hunter": "HUNTER", "rogue": 
 CNAME = {"warrior": "Krieger", "paladin": "Paladin", "hunter": "Jäger", "rogue": "Schurke", "priest": "Priester",
          "shaman": "Schamane", "mage": "Magier", "warlock": "Hexenmeister", "druid": "Druide"}
 
-data = {"classes": {}, "tips": [de(t) for t in app["FVTRAIN"]], "tipsEN": TIPS_EN, "version": VERSION, "stand": STAND}
+data = {"classes": {}, "tips": [de(t) for t in app["FVTRAIN"]], "version": VERSION, "stand": STAND}
+for S, L in LX.items(): data["tips" + S] = L["TIPS"]
 for c, fvc in app["FV"].items():
     cl = {"name": CNAME[c], "changes": [de(x, c) for x in fvc["ch"]],
           "learn": [de(x, c) for x in app["CLASSIC"][c]["learn"]], "skip": [de(x, c) for x in app["CLASSIC"][c]["skip"]],
-          "nameEN": CLASS_EN[c], "changesEN": EN[c]["ch"], "learnEN": EN[c]["learn"], "skipEN": EN[c]["skip"], "specs": []}
+          "specs": []}
+    for S, L in LX.items():
+        tx = L["TX"][c]
+        cl.update({"name" + S: L["CLASS"][c], "changes" + S: tx["ch"], "learn" + S: tx["learn"], "skip" + S: tx["skip"]})
     for sk, sp in fvc["specs"].items():
         sp_picks = std_picks(c, sk)
         std_have = validate(f"Standard {c}/{sk}", c, sp_picks)
@@ -162,19 +177,28 @@ for c, fvc in app["FV"].items():
         s = {"key": sk, "name": sp["n"], "role": sp["role"], "cap": de(sp["cap"], c), "m16": de(sp["m16"], c),
              "fun": de(sp["fun"], c), "dist": dist(c, sp_picks), "trap": [de(x["t"][0], c), de(x["t"][1], c)],
              "path": path_rows(c, sp_picks, notes)}
-        e = EN[c]["specs"][sk]
-        if "btn" in sp: s.update({"btn": sp["btn"], "btnEN": e["btn"]})
-        s.update({"nameEN": e["n"], "roleEN": e["role"], "capEN": e["cap"], "m16EN": e["m16"], "funEN": e["fun"], "trapEN": e["t"]})
-        alt = {"title": de(x["a"][0], c), "desc": de(x["a"][1], c), "titleEN": e["a"][0], "descEN": e["a"][1]}
+        alt = {"title": de(x["a"][0], c), "desc": de(x["a"][1], c)}
+        if "btn" in sp: s["btn"] = sp["btn"]
+        for S, L in LX.items():
+            e = L["TX"][c]["specs"][sk]
+            if "btn" in sp: s["btn" + S] = e["btn"]
+            s.update({"name" + S: e["n"], "role" + S: e["role"], "cap" + S: e["cap"], "m16" + S: e["m16"], "fun" + S: e["fun"], "trap" + S: e["t"]})
+            alt.update({"title" + S: e["a"][0], "desc" + S: e["a"][1]})
         ap = alt_picks(c, sk)
         if ap:
             have = validate(f"Unkonventionell {c}/{sk}", c, ap)
             alt["path"] = path_rows(c, ap)
             alt["dist"] = dist(c, ap)
-            alt["plus"] = [{"en": n, "de": name(c, n), "id": sid(c, n), "d": v - std_have.get(n, 0), "t": v, "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]], "fx": NFX[c].get(n, ""), "fxEN": NFX_EN[c].get(n, "")}
-                           for n, v in have.items() if v > std_have.get(n, 0)]
-            alt["minus"] = [{"en": n, "de": name(c, n), "id": sid(c, n), "d": v - have.get(n, 0), "t": have.get(n, 0), "tree": TREES[c][n]["tree"], "treeEN": TREE_EN[TREES[c][n]["tree"]]}
-                            for n, v in std_have.items() if v > have.get(n, 0)]
+            def entry(n, d, t, fx):
+                tr = TREES[c][n]["tree"]
+                e = {"en": n, "de": name(c, n), "id": sid(c, n), "d": d, "t": t, "tree": tr}
+                if fx: e["fx"] = NFX[c].get(n, "")
+                for S, L in LX.items():
+                    e["tree" + S] = L["TREE"][tr]
+                    if fx: e["fx" + S] = L["NFX"][c].get(n, "")
+                return e
+            alt["plus"] = [entry(n, v - std_have.get(n, 0), v, True) for n, v in have.items() if v > std_have.get(n, 0)]
+            alt["minus"] = [entry(n, v - have.get(n, 0), have.get(n, 0), False) for n, v in std_have.items() if v > have.get(n, 0)]
         s["alt"] = alt
         cl["specs"].append(s)
     data["classes"][TOK[c]] = cl

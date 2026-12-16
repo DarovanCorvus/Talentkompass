@@ -49,12 +49,12 @@ local S = {
     spec = "Spezialisierung: %s", specUsage = "Bitte /tk spec 1 bis %d eingeben.",
     yourState = "Dein Stand: %d Punkte verteilt, %d frei.", nextTalent = "Als Nächstes: ",
     buildDone = "Dein Build ist komplett.", spendNow = "Für deine freien Punkte: ",
-    offBuild = "%d Punkte außerhalb des Builds: %s", dropped = "Dafür fallen am Ende des Builds weg: %s",
+    offBuild = "%d Punkte außerhalb des Builds: %s", dropList = "Dafür fallen am Ende des Builds weg: %s",
     suggest = "Du hast %d Punkte in %s - dazu passt: %s (%s).",
     on = "an.", off = "aus.",
     announceToggle = "Chat-Hinweis beim Stufenaufstieg ", popupToggle = "Hinweisfenster beim Stufenaufstieg ",
     minimapToggle = "Knopf an der Minikarte ", trainerToggle = "Hinweis beim Klassenlehrer ",
-    langSet = "Sprache: Deutsch.", langUsage = "Bitte /tk sprache de oder /tk sprache en eingeben.",
+    langSet = "Sprache: Deutsch.", langUsage = "Bitte /tk sprache de, en, fr oder es eingeben.",
     help = {
       "/tk - Fenster öffnen oder schließen",
       "/tk lehrer - Tipps für den Klassenlehrer",
@@ -66,7 +66,7 @@ local S = {
       "/tk ansage - Chat-Hinweis beim Stufenaufstieg an/aus",
       "/tk minimap - Knopf an der Minikarte an/aus",
       "/tk lehrertipp - Hinweis beim Klassenlehrer an/aus",
-      "/tk sprache de/en - Sprache wählen (Standard: wie der Spiel-Client)",
+      "/tk sprache de/en/fr/es - Sprache wählen (Standard: wie der Spiel-Client)",
     },
   },
   en = {
@@ -100,12 +100,12 @@ local S = {
     spec = "Specialization: %s", specUsage = "Please enter /tk spec 1 to %d.",
     yourState = "Your talents: %d points spent, %d unspent.", nextTalent = "Next: ",
     buildDone = "Your build is complete.", spendNow = "For your unspent points: ",
-    offBuild = "%d points outside the build: %s", dropped = "In exchange, these are left out at the end of the build: %s",
+    offBuild = "%d points outside the build: %s", dropList = "In exchange, these are left out at the end of the build: %s",
     suggest = "You have %d points in %s - this fits: %s (%s).",
     on = "on.", off = "off.",
     announceToggle = "Chat message on level-up ", popupToggle = "Popup on level-up ",
     minimapToggle = "Minimap button ", trainerToggle = "Class trainer hint ",
-    langSet = "Language: English.", langUsage = "Please enter /tk lang de or /tk lang en.",
+    langSet = "Language: English.", langUsage = "Please enter /tk lang de, en, fr or es.",
     help = {
       "/tk - open or close the window",
       "/tk trainer - class trainer tips",
@@ -117,22 +117,44 @@ local S = {
       "/tk announce - level-up chat message on/off",
       "/tk minimap - minimap button on/off",
       "/tk trainertip - class trainer hint on/off",
-      "/tk lang de/en - choose language (default: same as your game client)",
+      "/tk lang de/en/fr/es - choose language (default: same as your game client)",
     },
   },
 }
 
-local function IsGerman()
-  if db and db.lang then return db.lang == "de" end
-  return GetLocale() == "deDE"
+-- Weitere Sprachen stehen in Locales.lua (TalentKompassLocales) / more languages live in Locales.lua
+for code, tbl in pairs(TalentKompassLocales or {}) do S[code] = tbl end
+
+local CLIENT_LANG = { deDE = "de", enUS = "en", enGB = "en", frFR = "fr", esES = "es", esMX = "es" }
+local SUFFIX = { en = "EN", fr = "FR", es = "ES" }
+
+-- Sprache des Spiel-Clients (nil, wenn das Addon sie nicht kennt) / client language
+local function ClientLang() return CLIENT_LANG[GetLocale()] end
+
+-- Anzeigesprache: Einstellung, sonst Client, sonst Englisch / display language
+local function Lang()
+  if db and db.lang and S[db.lang] then return db.lang end
+  local l = ClientLang()
+  if l and S[l] then return l end
+  return "en"
 end
 
-local function T(key) return (IsGerman() and S.de or S.en)[key] end
+local function IsGerman() return Lang() == "de" end
 
--- Liefert das Feld in der aktiven Sprache (Feld oder FeldEN) / localized data field
+local function T(key)
+  local v = S[Lang()][key]
+  if v == nil then v = S.en[key] end
+  return v
+end
+
+-- Liefert das Feld in der aktiven Sprache (Feld, FeldEN, FeldFR, FeldES) / localized data field
 local function X(obj, field)
-  if not IsGerman() and obj[field .. "EN"] ~= nil then return obj[field .. "EN"] end
-  return obj[field]
+  local suf = SUFFIX[Lang()]
+  if not suf then return obj[field] end
+  local v = obj[field .. suf]
+  if v == nil then v = obj[field .. "EN"] end
+  if v == nil then v = obj[field] end
+  return v
 end
 
 -- ---------------------------------------------------------------- Hilfen
@@ -144,11 +166,7 @@ end
 local ScanTalents -- weiter unten definiert
 
 -- Client-Sprache passt zur Anzeigesprache? Dann nehmen wir die Talentnamen direkt aus dem Spiel.
-local function ClientMatches()
-  local loc = GetLocale()
-  if IsGerman() then return loc == "deDE" end
-  return loc == "enUS" or loc == "enGB"
-end
+local function ClientMatches() return ClientLang() == Lang() end
 
 local function NameOf(row)
   if row.id and ClientMatches() and ScanTalents then
@@ -338,6 +356,15 @@ local function Progress(path, sc)
   return p
 end
 
+-- Gehört die Zeile zum Baum mit diesem Namen (Name aus dem Spiel, beliebige Sprache)?
+local function TreeIs(row, name)
+  local n = Norm(name)
+  for _, f in ipairs({ "tree", "treeEN", "treeFR", "treeES" }) do
+    if row[f] and Norm(row[f]) == n then return true end
+  end
+  return false
+end
+
 -- Vorschlag: passt eine andere Spezialisierung besser zu den verteilten Punkten?
 local function SpecSuggestion(sc)
   local bestTree, bestPts
@@ -346,11 +373,11 @@ local function SpecSuggestion(sc)
   end
   if not bestTree or bestPts < 5 then return nil end
   local cur = CurrentSpec().path[1]
-  if Norm(cur.tree) == Norm(bestTree) or Norm(cur.treeEN) == Norm(bestTree) then return nil end
+  if TreeIs(cur, bestTree) then return nil end
   local names, cmds = {}, {}
   for i, sp in ipairs(classData.specs) do
     local main = sp.path[1]
-    if Norm(main.tree) == Norm(bestTree) or Norm(main.treeEN) == Norm(bestTree) then
+    if TreeIs(main, bestTree) then
       names[#names+1] = X(sp, "name"); cmds[#cmds+1] = "/tk spec " .. i
     end
   end
@@ -377,7 +404,7 @@ local function HeaderLines(spec, path, isAlt)
     if sc.unspent > 0 and #p.plan > 0 then t[#t+1] = T("spendNow") .. WHITE .. table.concat(p.plan, ", ") .. R end
     if p.extra > 0 then
       t[#t+1] = GOLD .. string.format(T("offBuild"), p.extra, table.concat(p.extraList, ", ")) .. R
-      t[#t+1] = GREY .. string.format(T("dropped"), table.concat(p.dropList, ", ")) .. R
+      t[#t+1] = GREY .. string.format(T("dropList"), table.concat(p.dropList, ", ")) .. R
     end
     local sug = SpecSuggestion(sc)
     if sug then t[#t+1] = GOLD .. sug .. R end
@@ -398,24 +425,29 @@ local function HeaderLines(spec, path, isAlt)
   return t
 end
 
+-- Zeilen, die mit diesem Zeichen beginnen, werden groß und hinterlegt dargestellt (nächstes Talent)
+local BIG = "\001"
+
 local function PathLines(path)
   local level = PlayerLevel()
   local sc = ScanTalents()
   local p = sc and (sc.spent > 0 or sc.unspent > 0) and Progress(path, sc)
   local t = {}
   for i, row in ipairs(path) do
-    local color, mark = WHITE, "   "
+    local color, mark, now = WHITE, "   ", false
     if p then
       if p.done[i] then color, mark = GREY, READY
-      elseif i == p.nextIndex then color, mark = GREEN, GREEN .. ">> " .. R end
+      elseif i == p.nextIndex then now = true end
     elseif level >= row.from and level <= row.to then
-      color, mark = GREEN, GREEN .. ">> " .. R
+      now = true
     elseif row.to < level then
       color = GREY
     end
+    if now then color, mark = GREEN, GREEN .. ">> " .. R end
     local star = row.ms and (GOLD .. "  " .. T("keyTalent") .. R) or ""
-    t[#t+1] = mark .. GOLD .. T("level") .. " " .. LevelText(row) .. R .. "   " .. color .. NameOf(row) .. RankText(row) .. R .. "  " .. GREY .. "(" .. X(row, "tree") .. ")" .. R .. star
-    t[#t+1] = "        " .. GREY .. X(row, "fx") .. R
+    local big = (now and BIG or "") .. "\002" .. i .. "\003"
+    t[#t+1] = big .. mark .. GOLD .. T("level") .. " " .. LevelText(row) .. R .. "   " .. color .. NameOf(row) .. RankText(row) .. R .. "  " .. GREY .. "(" .. X(row, "tree") .. ")" .. R .. star
+    t[#t+1] = big .. "        " .. (now and GREEN or GREY) .. X(row, "fx") .. R
   end
   return t
 end
@@ -517,9 +549,59 @@ local function SpaceWidth()
   return spaceWidth
 end
 
-local function SetContent(text)
+-- Zeilenanfänge: "\001" = nächstes Talent (groß, grün hinterlegt),
+-- "\002<n>\003" = Zeile gehört zu Talent n (wird beim Darüberzeigen groß)
+local function Bar(key, r, g, b, a)
+  if not ui[key] then
+    ui[key] = ui.child:CreateTexture(nil, "BACKGROUND")
+    ui[key]:SetColorTexture(r, g, b, a)
+  end
+  return ui[key]
+end
+
+local function PlaceBar(bar, top, bottom)
+  if top then
+    bar:ClearAllPoints()
+    bar:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, top + 3)
+    bar:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, bottom - 3)
+    bar:Show()
+  else
+    bar:Hide()
+  end
+end
+
+local Layout
+
+-- Unsichtbare Fläche über einem Talent: beim Darüberzeigen wird es groß dargestellt
+local function Zone(n)
+  ui.zones = ui.zones or {}
+  local z = ui.zones[n]
+  if not z then
+    z = CreateFrame("Frame", nil, ui.child)
+    z:EnableMouse(true)
+    z:SetScript("OnEnter", function(self)
+      if ui.hover ~= self.group then ui.hover = self.group; Layout() end
+    end)
+    z:SetScript("OnLeave", function(self)
+      if ui.hover == self.group then ui.hover = nil; Layout() end
+    end)
+    ui.zones[n] = z
+  end
+  return z
+end
+
+Layout = function()
+  local text = ui.text or ""
   local y, i = -4, 0
+  local nextTop, nextBottom, hoverTop, hoverBottom
+  local groups, order = {}, {}
   for line in (text .. "\n"):gmatch("(.-)\n") do
+    local isNext = line:sub(1, 1) == "\001"
+    if isNext then line = line:sub(2) end
+    local group = line:match("^\002(%d+)\003")
+    if group then line = line:gsub("^\002%d+\003", ""); group = tonumber(group) end
+    local hovered = group ~= nil and group == ui.hover
+    local big = isNext or hovered
     local lead = #line:match("^( *)")
     local indent = lead * SpaceWidth()
     line = line:sub(lead + 1)
@@ -531,6 +613,7 @@ local function SetContent(text)
       fs:SetJustifyV("TOP")
       ui.lines[i] = fs
     end
+    fs:SetFontObject(big and "GameFontHighlightLarge" or "GameFontHighlight")
     fs:ClearAllPoints()
     fs:SetWidth(572 - indent)
     fs:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 4 + indent, y)
@@ -538,10 +621,34 @@ local function SetContent(text)
     fs:Show()
     local h = fs:GetStringHeight()
     if not h or h < 12 then h = 12 end
+    if isNext then nextTop = nextTop or y; nextBottom = y - h end
+    if hovered and not isNext then hoverTop = hoverTop or y; hoverBottom = y - h end
+    if group then
+      if not groups[group] then groups[group] = { top = y }; order[#order+1] = group end
+      groups[group].bottom = y - h
+    end
     y = y - h - 3
   end
   for j = i + 1, #ui.lines do ui.lines[j]:Hide() end
+  PlaceBar(Bar("highlight", 0.25, 1, 0.25, 0.12), nextTop, nextBottom)
+  PlaceBar(Bar("hoverBar", 1, 1, 1, 0.06), hoverTop, hoverBottom)
+  -- Flächen fürs Darüberzeigen (lückenlos, damit das Bild beim Wechsel nicht flackert)
+  for k, n in ipairs(order) do
+    local gr, z = groups[n], Zone(k)
+    z.group = n
+    z:ClearAllPoints()
+    z:SetPoint("TOPLEFT", ui.child, "TOPLEFT", 0, gr.top + 2)
+    z:SetPoint("BOTTOMRIGHT", ui.child, "TOPLEFT", 580, gr.bottom - 1)
+    z:Show()
+  end
+  for k = #order + 1, #(ui.zones or {}) do ui.zones[k]:Hide() end
   ui.child:SetHeight(-y + 10)
+end
+
+local function SetContent(text)
+  ui.text = text
+  ui.hover = nil
+  Layout()
 end
 
 local function Refresh()
@@ -935,7 +1042,7 @@ SlashCmdList.TALENTKOMPASS = function(msg)
     local row, rank, follow, followRank = NextPick(ActivePath(), level)
     if row then ShowPopup(level, row, rank, follow, followRank) end
   elseif cmd == "sprache" or cmd == "lang" or cmd == "language" then
-    if arg == "de" or arg == "en" then
+    if S[arg] then
       db.lang = arg
       Say(T("langSet"))
       if ui.frame then Refresh() end

@@ -17,7 +17,7 @@ Das Addon verteilt keine Talentpunkte selbst. Es zeigt nur an.
 - **Fallen & Schlüsseltalente**: was gut klingt, aber wenig bringt
 - **Klassenlehrer**: was du lernen solltest und was du auslassen kannst
 - **Unkonventionelle Builds** mit Abweichungen zum Standard und eigenem Pfad
-- Deutsch und Englisch: folgt dem Spiel-Client, umstellbar mit `/tk sprache de|en`
+- Deutsch, Englisch, Französisch und Spanisch: folgt dem Spiel-Client, umstellbar mit `/tk sprache de|en|fr|es`
 
 ## Befehle
 | Befehl | Wirkung |
