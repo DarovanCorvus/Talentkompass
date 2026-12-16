@@ -1,5 +1,5 @@
 # WoW Forever Talentbäume: EN | DE | Max | Punkte nötig | Effekt (deutsch, kurz)
-# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71427, Hotfixes bis 14.12.2026)
+# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71427, Hotfixes bis 15.12.2026 nach Blizzards Hotfix-Liste)
 # Deutsche Namen: wow.gg/de Forever-Rechner (Reihenfolge der Seite, per Sinn zugeordnet)
 T = {}
 def tree(cls, name, txt):
@@ -18,7 +18,7 @@ Improved Tactical Mastery|Verbesserter Taktiker|3|5|Beim Haltungswechsel bleiben
 Improved Overpower|Verbessertes Überwältigen|2|5|Kritische Trefferchance von Überwältigen +25 %/+50 %
 Anger Management|Aggressionskontrolle|1|10|Erzeugt im Kampf alle 3 Sek. 1 Wut
 Deep Wounds|Tiefe Wunden|3|10|Kritische Treffer lassen bluten (20–60 % Waffenschaden über 12 Sek.)
-Spearing Strike|Aufspießender Stoß|1|15|Angriff mit 75 % Waffenschaden, extra Schaden gegen Riesen/Drachen, wirft Reiter vom Reittier
+Spearing Strike|Aufspießender Stoß|1|15|Angriff mit 75 % Waffenschaden, erzeugt 15 Wut (15 Sek. Abklingzeit); extra Schaden gegen Riesen/Drachen und Ziele mit Schild gegen körperlichen Schaden, wirft Reiter vom Reittier
 Two-Handed Weapon Specialization|Zweihandwaffen-Spezialisierung|3|15|+2 % bis +6 % Schaden mit Zweihandwaffen
 Impale|Durchbohren|2|15|Kritischer Schaden deiner Fähigkeiten +10 %/+20 %
 Bloodthrill|Rausch des Blutes|2|20|Treffer auf verwundete Ziele ermöglichen Überwältigen (10 %/20 %)
@@ -26,7 +26,7 @@ Sweeping Strikes|Weitreichende Stöße|1|20|Die nächsten 5 Angriffe treffen zus
 Weaponmaster|Waffenmeister|5|20|Je nach Waffe: Axt/Stangenwaffe +1–5 % Crit, Streitkolben ignoriert Rüstung, Schwert Extra-Angriffe
 Improved Slam|Verbessertes Zerschmettern|2|25|Zerschmettern: kürzere Abklingzeit und schnellerer Zauber
 Improved Hamstring|Verbesserte Kniesehne|3|25|Kniesehne kann das Ziel 5 Sek. festhalten
-Mortal Strike|Tödlicher Stoß|1|30|Starker Schlag, senkt erhaltene Heilung des Ziels um 50 %
+Mortal Strike|Tödlicher Stoß|1|30|Schlag mit 150 % Waffenschaden, senkt erhaltene Heilung des Ziels um 50 %
 """)
 tree("warrior","Furor","""
 Booming Voice|Donnernde Stimme|5|0|Größerer Wirkbereich und günstigere Rufe
@@ -36,7 +36,7 @@ Unbridled Wrath|Entfesselter Zorn|5|5|Chance auf 1 Extra-Wut bei Waffentreffern 
 Furious Precision|Zornige Präzision|3|10|Nebenhand-Trefferchance +4 % bis +10 %
 Piercing Howl|Durchdringendes Heulen|1|10|Verlangsamt Gegner im Umkreis um 50 %
 Blood Craze|Blutwahnsinn|3|10|Nach Crits oder großen Treffern heilst du 1–3 % Leben
-Enrage|Wutanfall|5|10|Nach erlittenem Schaden +2 % bis +10 % körperlicher Schaden
+Enrage|Wutanfall|5|10|Nach erlittenem Schaden 30 % Chance auf +2 % bis +10 % körperlichen Schaden, nach einem kritischen Treffer gegen dich immer +5 % bis +25 % (12 Sek.)
 Dual Wield Specialization|Beidhändigkeits-Spezialisierung|5|15|Nebenhand-Schaden +5 % bis +25 %, mehr Wut aus der Nebenhand
 Reckless Swings|Tollkühne Schwünge|1|15|Die nächsten 4 Angriffe erzeugen je 5 Extra-Wut
 Improved Execute|Verbessertes Hinrichten|2|15|Hinrichten kostet 3/5 Wut weniger
@@ -51,7 +51,7 @@ Bloodthirst|Blutdurst|1|30|Schlag mit Schaden nach Angriffskraft, +10 % Laufgesc
 tree("warrior","Schutz","""
 Improved Bloodrage|Verbesserter Blutrausch|2|0|Blutrausch gibt 25 %/50 % mehr Wut
 Shield Specialization|Schild-Spezialisierung|5|0|+1 % bis +5 % Blockchance, Wut beim Blocken
-Iron Will|Eiserner Wille|5|0|Betäubungen und Furcht wirken kürzer
+Iron Will|Eiserner Wille|3|0|Betäubungen und Furcht wirken 5/10/15 % kürzer
 Anticipation|Vorahnung|5|5|+4 Verteidigung pro Rang
 Improved Revenge|Verbesserte Rache|3|5|Rache +20 % bis +60 % Schaden
 Improved Thunder Clap|Verbesserter Donnerknall|3|5|Donnerknall kostet bis zu 6 Wut weniger
@@ -77,11 +77,11 @@ Reverence|Andacht|2|5|15 %/30 % Manaregeneration auch beim Zaubern
 Improved Seals|Verbesserte Siegel|5|5|Siegel und Richturteile +3 % bis +15 % Schaden
 Purifying Power|Reinigende Macht|2|5|Reinigen günstiger, Exorzismus/Heiliger Zorn öfter
 Divine Favor|Göttliche Gunst|1|10|Nächste Heilung ist garantiert kritisch
-Illumination|Illumination|5|10|Kritische Heilungen geben Mana zurück
+Illumination|Illumination|5|10|Kritische Heilungen geben 70 % der Grundmanakosten zurück (Chance 20 % bis 100 %)
 Holy Conduit|Heiliges Medium|2|10|Weihe, Heiliger Zorn, Exorzismus kosten 20–40 % weniger Mana
 Divine Precision|Göttliche Präzision|2|15|+4 %/+8 % Trefferchance mit Heilig-Zaubern
-Infusion of Light|Lichtinfusion|2|15|Crits von Heiliger Schock/Lichtblitz beschleunigen das nächste Heilige Licht
-Oath of Light|Eid des Lichts|1|15|Ein Verbündeter unter deinem Eid bekommt deutlich stärkere Heilungen
+Infusion of Light|Lichtinfusion|2|15|Crits von Heiliger Schock/Lichtblitz beschleunigen Heiliges Licht 15 Sek. lang (bis 1 Sek.), ohne Aufladungen
+Oath of Light|Eid des Lichts|1|15|Ein Verbündeter unter deinem Eid bekommt deutlich stärkere Heilungen (Stufe 60: Heiliger Schock bis +600, Lichtblitz bis +350); kostet kein Mana
 Consecrated Ground|Geweihter Boden|2|20|Weihe verstärkt Heiligschaden gegen die ersten Gegner
 Holy Shock|Heiliger Schock|1|20|Sofortzauber: Heilt einen Verbündeten oder schadet einem Gegner
 Boundless Light|Grenzenloses Licht|2|20|Heiliger Schock +15 %/+30 % Crit auf Ziele ohne Eid
@@ -259,11 +259,11 @@ Improved Power Word: Shield|Verbesserter Machtwort: Schild|3|10|Schild absorbier
 Meditation|Meditation|3|10|17 % bis 50 % Manaregeneration beim Zaubern
 Improved Inner Fire|Verbessertes inneres Feuer|3|15|Inneres Feuer mehr Rüstung und Ladungen
 Improved Mana Burn|Verbesserter Manabrand|2|15|Manabrand schneller
-Soul Warding|Seelenwehr|1|15|Machtwort: Schild öfter und günstiger
+Soul Warding|Seelenwehr|1|15|Machtwort: Schild 4 Sek. kürzere Abklingzeit und 60 % günstiger
 Penance|Sühne|1|20|Kanalisierter Zauber: heilt oder schadet
 Renewed Hope|Erneuerte Hoffnung|5|20|Mehr Heil-Crit auf geschützte Ziele, Geschwächte Seele kürzer
 Divine Aegis|Göttliche Aegis|3|25|Kritische Heilungen legen einen Schild
-Power Infusion|Seele der Macht|1|30|Ziel 15 Sek. +20 % Schaden und Heilung
+Power Infusion|Seele der Macht|1|30|Ziel und du selbst 15 Sek. +20 % Schaden und Heilung; wirkt auch auf Machtwort: Schild
 """)
 tree("priest","Heilig","""
 Twilight Focus|Zwielichtfokus|3|0|Zauber werden bei Treffern seltener verzögert
@@ -344,7 +344,7 @@ Rage of the Farseer|Zorn des Scharfsehers|1|30|25 Sek. lang +30 % Angriffstempo
 """)
 tree("shaman","Wiederherstellung","""
 Improved Healing Wave|Verbesserte Welle der Heilung|5|0|Welle der Heilung bis 0,5 Sek. schneller
-Tidal Focus|Gezeitenfokus|5|0|Heilzauber 1 % bis 5 % günstiger, mehr Zauber-Treffer
+Tidal Focus|Gezeitenfokus|5|0|Heilzauber 2 % bis 10 % günstiger, mehr Zauber-Treffer
 Mindfulness|Achtsamkeit|3|5|17 % bis 50 % Manaregeneration beim Zaubern
 Natural Grace|Natürliche Anmut|3|5|Weniger Bedrohung durch Zauber
 Totemic Focus|Totemfokus|5|5|Totems 5 % bis 25 % günstiger
@@ -354,11 +354,11 @@ Healing Focus|Heilfokus|3|10|Heilzauber werden bei Treffern seltener verzögert
 Water Shield|Wasserschild|1|10|Wasserkugeln geben bei Treffern Mana zurück
 Tidal Mastery|Gezeitenbeherrschung|5|15|Heil-Crit +1 % bis +5 %
 Restorative Totems|Regenerationstotems|5|15|Manaquelle- und Heilungsflut-Totem stärker
-Mana Tide Totem|Totem der Manaflut|1|15|Gibt der Gruppe 12 Sek. lang Mana zurück
+Mana Tide Totem|Totem der Manaflut|1|15|Gibt der Gruppe 12 Sek. lang Mana zurück (seit 15.12.2026 25 % mehr)
 Healing Way|Pfad der Heilung|3|20|Welle der Heilung +8 % bis +25 %
 Nature's Swiftness|Schnelligkeit der Natur|1|20|Nächster Naturzauber ist sofort
-Purification|Läuterung|5|25|Heilzauber +2 % bis +10 %
-Riptide|Springflut|1|30|Heilung über Zeit, verstärkt Kettenheilung auf dem Ziel
+Purification|Läuterung|5|25|Heilzauber +2 % bis +10 %, Welle der Heilung und Kettenheilung 0,1 bis 0,5 Sek. schneller
+Riptide|Springflut|1|30|Heilt sofort und über Zeit (8 Sek. Abklingzeit), Kettenheilung auf dem Ziel +50 %
 """)
 
 tree("mage","Arkan","""

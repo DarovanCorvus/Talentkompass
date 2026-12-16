@@ -1,5 +1,22 @@
 # Talentkompass
 
+## 0.4.2
+**English**
+- Data update for Blizzard's class tuning in the hotfixes of 15 December 2026 (client 1.60.1).
+- Warrior: new descriptions for Spearing Strike (now generates 15 rage), Mortal Strike (150% weapon damage) and Enrage (much stronger after a crit against you). Iron Will now has 3 ranks instead of 5; no build uses it.
+- Paladin: new descriptions for Oath of Light, Infusion of Light and Illumination.
+- Priest: new descriptions for Soul Warding and Power Infusion.
+- Shaman: new descriptions for Riptide and Purification.
+- All builds stay the same.
+
+**Deutsch**
+- Datenpflege für Blizzards Klassenanpassung in den Hotfixes vom 15. Dezember 2026 (Client 1.60.1).
+- Krieger: neue Beschreibungen für Aufspießender Stoß (erzeugt jetzt 15 Wut), Tödlicher Stoß (150 % Waffenschaden) und Wutanfall (nach einem Crit gegen dich viel stärker). Eiserner Wille hat nur noch 3 statt 5 Ränge; kein Build nutzt das Talent.
+- Paladin: neue Beschreibungen für Eid des Lichts, Lichtinfusion und Illumination.
+- Priester: neue Beschreibungen für Seelenwehr und Seele der Macht.
+- Schamane: neue Beschreibungen für Springflut und Läuterung.
+- Alle Builds bleiben gleich.
+
 ## 0.4.1
 **English**
 - Data update for the WoW Forever hotfixes up to 14 December 2026 (client 1.60.1).
