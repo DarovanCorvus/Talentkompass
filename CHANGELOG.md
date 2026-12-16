@@ -9,6 +9,12 @@
 - The next talent in the build path now stands out: larger text, green description and a soft green bar behind it.
 - Point at any talent in the build path with the mouse to show it enlarged. Thanks to Schmusebär Donnerpranke for the idea.
 - Fixed: in the unconventional build, talents that are dropped completely showed a wrong text.
+- Talent data updated for Blizzard's class tuning in the hotfixes of 15 December 2026 (client 1.60.1):
+  - Warrior: new descriptions for Spearing Strike (now generates 15 rage), Mortal Strike (150% weapon damage) and Enrage (much stronger after a crit against you). Iron Will now has 3 ranks instead of 5; no build uses it.
+  - Paladin: new descriptions for Oath of Light, Infusion of Light and Illumination.
+  - Priest: new descriptions for Soul Warding and Power Infusion.
+  - Shaman: new descriptions for Riptide and Purification.
+  - All builds stay the same.
 
 **Deutsch**
 - Talentkompass spricht jetzt Französisch und Spanisch. Das Addon folgt deinem Spiel-Client (frFR, esES, esMX) und lässt sich jederzeit mit `/tk sprache fr` oder `/tk sprache es` umstellen.
@@ -18,6 +24,12 @@
 - Das nächste Talent im Build-Pfad sticht jetzt hervor: größere Schrift, grüne Beschreibung und ein dezenter grüner Balken dahinter.
 - Zeigst du im Build-Pfad mit der Maus auf ein Talent, wird es vergrößert dargestellt. Danke an Schmusebär Donnerpranke für die Idee.
 - Behoben: Beim unkonventionellen Build zeigten Talente, die ganz wegfallen, einen falschen Text.
+- Talentdaten aktualisiert für Blizzards Klassenanpassung in den Hotfixes vom 15. Dezember 2026 (Client 1.60.1):
+  - Krieger: neue Beschreibungen für Aufspießender Stoß (erzeugt jetzt 15 Wut), Tödlicher Stoß (150 % Waffenschaden) und Wutanfall (nach einem Crit gegen dich viel stärker). Eiserner Wille hat nur noch 3 statt 5 Ränge; kein Build nutzt das Talent.
+  - Paladin: neue Beschreibungen für Eid des Lichts, Lichtinfusion und Illumination.
+  - Priester: neue Beschreibungen für Seelenwehr und Seele der Macht.
+  - Schamane: neue Beschreibungen für Springflut und Läuterung.
+  - Alle Builds bleiben gleich.
 
 **Français**
 - Talentkompass parle désormais français. L'addon suit la langue de votre client et se règle avec `/tk lang fr`. Le prochain talent du parcours est mis en avant, et chaque talent s'agrandit au survol de la souris. Vous avez repéré une erreur dans les textes ? Laissez-nous un commentaire sur CurseForge.
