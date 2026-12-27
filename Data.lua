@@ -1,5 +1,5 @@
 -- Talentkompass: Daten (automatisch erzeugt mit tools/build.py - nicht von Hand bearbeiten)
--- Stand: Client 1.60.1, Hotfixes bis 15.12.2026
+-- Stand: Client 1.60.1, Hotfixes bis 23.12.2026
 TalentKompassData = {
   classes={
     WARRIOR={
@@ -2143,13 +2143,13 @@ TalentKompassData = {
               mx=5,
               tree="Schutz",
               ms=false,
-              fx="Solange du einen Schild trägst, haust du bis zu 10 % härter zu",
+              fx="Solange du einen Schild trägst, richtest du bis zu 10 % mehr körperlichen Schaden an",
               treeEN="Protection",
-              fxEN="While wearing a shield you hit up to 10% harder",
+              fxEN="While wearing a shield you deal up to 10% more physical damage",
               treeFR="Protection",
-              fxFR="Avec un bouclier, vous frappez jusqu'à 10 % plus fort",
+              fxFR="Avec un bouclier, vous infligez jusqu'à 10 % de dégâts physiques en plus",
               treeES="Protección",
-              fxES="Con escudo golpeas hasta un 10 % más fuerte",
+              fxES="Con escudo infliges hasta un 10 % más de daño físico",
             },
             {
               from=40,
@@ -2550,13 +2550,13 @@ TalentKompassData = {
                 mx=5,
                 tree="Schutz",
                 ms=false,
-                fx="Solange du einen Schild trägst, haust du bis zu 10 % härter zu",
+                fx="Solange du einen Schild trägst, richtest du bis zu 10 % mehr körperlichen Schaden an",
                 treeEN="Protection",
-                fxEN="While wearing a shield you hit up to 10% harder",
+                fxEN="While wearing a shield you deal up to 10% more physical damage",
                 treeFR="Protection",
-                fxFR="Avec un bouclier, vous frappez jusqu'à 10 % plus fort",
+                fxFR="Avec un bouclier, vous infligez jusqu'à 10 % de dégâts physiques en plus",
                 treeES="Protección",
-                fxES="Con escudo golpeas hasta un 10 % más fuerte",
+                fxES="Con escudo infliges hasta un 10 % más de daño físico",
               },
               {
                 from=40,
@@ -25754,8 +25754,8 @@ TalentKompassData = {
     },
   },
   tips={"Training von 1 bis 60 kostet laut Patchnotes vom 2. Nov. rund 206-207 Gold - plane Gold dafür ein.","Neue Zauber landen nicht mehr automatisch in der Aktionsleiste: nach jedem Besuch beim Lehrer das Zauberbuch öffnen.","Grundsatz aus Classic gilt weiter: Ränge von Zaubern, die du nicht benutzt, kannst du auslassen und später nachholen.","Dual Spec kaufst du beim Klassenlehrer (ab 40). Spieler berichten ~50 Gold; Blizzard hat den Preis nicht angekündigt.","Umskillen: Spieler berichten 1 Gold, dann 5 Gold. Legacy-Vorteil Talented gibt Punkte fünf Stufen früher."},
-  version="0.5.0",
-  stand="Client 1.60.1, Hotfixes bis 15.12.2026",
+  version="0.5.1",
+  stand="Client 1.60.1, Hotfixes bis 23.12.2026",
   tipsEN={"Training from 1 to 60 costs about 206-207 gold according to the Nov 2 patch notes - set gold aside for it.","New spells are no longer placed on your action bars automatically: open your spellbook after every trainer visit.","The old Classic rule still applies: you can skip ranks of spells you don't use and buy them later.","Dual Spec is bought from your class trainer (level 40+). Players report about 50 gold; Blizzard has not announced the price.","Respec: players report 1 gold, then 5 gold. The legacy perk Talented gives you points five levels earlier."},
   tipsFR={"L'entraînement de 1 à 60 coûte environ 206-207 pièces d'or selon les notes de mise à jour du 2 novembre : mettez de l'or de côté.","Les nouveaux sorts ne sont plus placés automatiquement dans vos barres d'action : ouvrez votre grimoire après chaque visite au maître.","La vieille règle de Classic vaut toujours : vous pouvez sauter les rangs des sorts que vous n'utilisez pas et les acheter plus tard.","La double spécialisation s'achète auprès de votre maître de classe (niveau 40+). Les joueurs parlent d'environ 50 pièces d'or ; Blizzard n'a pas annoncé de prix.","Réinitialisation des talents : les joueurs parlent de 1 pièce d'or, puis 5. L'avantage hérité Talented vous donne vos points cinq niveaux plus tôt."},
   tipsES={"Entrenar del 1 al 60 cuesta unas 206-207 piezas de oro según las notas del parche del 2 de noviembre: guarda oro para ello.","Los hechizos nuevos ya no se colocan solos en tus barras de acción: abre tu libro de hechizos después de cada visita al instructor.","La vieja regla de Classic sigue valiendo: puedes saltarte rangos de hechizos que no usas y comprarlos más tarde.","La especialización doble se compra a tu instructor de clase (nivel 40+). Los jugadores hablan de unas 50 piezas de oro; Blizzard no ha anunciado el precio.","Reiniciar talentos: los jugadores hablan de 1 pieza de oro y luego 5. La ventaja heredada Talented te da los puntos cinco niveles antes."},

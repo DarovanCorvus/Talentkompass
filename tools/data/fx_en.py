@@ -3,7 +3,7 @@ NFX_EN = {
 "warrior": {
 "Anger Management":"You build rage on your own in combat - one point every 3 seconds",
 "Anticipation":"More defense (+4 per rank): you get hit less often",
-"Bastion":"While wearing a shield you hit up to 10% harder",
+"Bastion":"While wearing a shield you deal up to 10% more physical damage",
 "Blood Craze":"Big hits and crits against you heal you back a little",
 "Bloodthirst":"A heavy strike that grows with your attack power, plus a bit of extra run speed",
 "Concussion Blow":"Knocks the enemy senseless for 5 seconds",

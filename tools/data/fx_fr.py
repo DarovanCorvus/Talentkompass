@@ -4,7 +4,7 @@ NFX_FR = {
 "warrior": {
 "Anger Management":"Vous générez de la rage tout seul en combat : un point toutes les 3 secondes",
 "Anticipation":"Plus de défense (+4 par rang) : vous êtes touché moins souvent",
-"Bastion":"Avec un bouclier, vous frappez jusqu'à 10 % plus fort",
+"Bastion":"Avec un bouclier, vous infligez jusqu'à 10 % de dégâts physiques en plus",
 "Blood Craze":"Les gros coups et critiques subis vous rendent un peu de vie",
 "Bloodthirst":"Une frappe puissante qui grandit avec votre puissance d'attaque, plus un peu de vitesse de course",
 "Concussion Blow":"Assomme l'ennemi pendant 5 secondes",
