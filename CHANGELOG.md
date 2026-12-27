@@ -1,5 +1,20 @@
 # Talentkompass
 
+## 0.5.1
+**English**
+- Data update for the WoW Forever hotfixes up to 23 December 2026 (client 1.60.1).
+- Bastion (Warrior, Protection): new description. The bonus now only applies to physical damage. The Protection build stays the same.
+
+**Deutsch**
+- Datenpflege für die WoW-Forever-Hotfixes bis 23. Dezember 2026 (Client 1.60.1).
+- Bastion (Krieger, Schutz): neue Beschreibung. Der Bonus gilt jetzt nur noch für körperlichen Schaden. Der Schutz-Build bleibt gleich.
+
+**Français**
+- Mise à jour des données pour les correctifs de WoW Forever jusqu'au 23 décembre 2026. Bastion (guerrier, Protection) : le bonus ne s'applique plus qu'aux dégâts physiques.
+
+**Español**
+- Actualización de datos para las correcciones de WoW Forever hasta el 23 de diciembre de 2026. Bastion (guerrero, Protección): la bonificación ahora solo se aplica al daño físico.
+
 ## 0.5.0
 **English**
 - Talentkompass now speaks French and Spanish. It follows your game client (frFR, esES, esMX) and can be switched at any time with `/tk lang fr` or `/tk lang es`.

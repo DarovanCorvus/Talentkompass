@@ -4,7 +4,7 @@ NFX_ES = {
 "warrior": {
 "Anger Management":"Generas ira por tu cuenta en combate: un punto cada 3 segundos",
 "Anticipation":"Más defensa (+4 por rango): te golpean con menos frecuencia",
-"Bastion":"Con escudo golpeas hasta un 10 % más fuerte",
+"Bastion":"Con escudo infliges hasta un 10 % más de daño físico",
 "Blood Craze":"Los golpes fuertes y críticos que recibes te curan un poco",
 "Bloodthirst":"Un golpe potente que crece con tu poder de ataque, más algo de velocidad de carrera",
 "Concussion Blow":"Deja aturdido al enemigo durante 5 segundos",

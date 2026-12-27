@@ -6,7 +6,7 @@
 ## Notes-esES: Builds de talentos para WoW Forever: nivel a nivel, con explicaciones, trampas, consejos del instructor de clase y builds poco convencionales.
 ## Notes-esMX: Builds de talentos para WoW Forever: nivel a nivel, con explicaciones, trampas, consejos del instructor de clase y builds poco convencionales.
 ## Author: Maniac7505
-## Version: 0.5.0
+## Version: 0.5.1
 ## X-Curse-Project-ID: 1862321
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Misc_Book_09

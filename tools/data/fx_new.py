@@ -3,7 +3,7 @@ NFX = {
 "warrior": {
 "Anger Management":"Du baust im Kampf von selbst Wut auf – ein Punkt alle 3 Sekunden",
 "Anticipation":"Mehr Verteidigung (+4 je Rang): du wirst seltener getroffen",
-"Bastion":"Solange du einen Schild trägst, haust du bis zu 10 % härter zu",
+"Bastion":"Solange du einen Schild trägst, richtest du bis zu 10 % mehr körperlichen Schaden an",
 "Blood Craze":"Große Treffer und Crits gegen dich heilen dich ein wenig nach",
 "Bloodthirst":"Kräftiger Schlag, der mit deiner Angriffskraft wächst; dazu etwas mehr Tempo beim Laufen",
 "Concussion Blow":"Haut den Gegner für 5 Sekunden aus den Socken",

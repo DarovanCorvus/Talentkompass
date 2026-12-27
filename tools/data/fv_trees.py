@@ -1,5 +1,5 @@
 # WoW Forever Talentbäume: EN | DE | Max | Punkte nötig | Effekt (deutsch, kurz)
-# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71427, Hotfixes bis 15.12.2026 nach Blizzards Hotfix-Liste)
+# Quelle Struktur/Effekte: wowforevertalents.com (Build 1.60.1.71619, Hotfixes bis 23.12.2026 nach Blizzards Hotfix-Liste)
 # Deutsche Namen: wow.gg/de Forever-Rechner (Reihenfolge der Seite, per Sinn zugeordnet)
 T = {}
 def tree(cls, name, txt):
@@ -65,7 +65,7 @@ Improved Shield Bash|Verbesserter Schildhieb|2|15|Schildhieb schweigt das Ziel 3
 Improved Shield Wall|Verbesserter Schildwall|2|20|Schildwall deutlich kürzere Abklingzeit
 Concussion Blow|Erschütternder Schlag|1|20|Betäubt das Ziel 5 Sek.
 Focused Rage|Fokussierte Wut|3|20|Angriffsfähigkeiten kosten 1–3 Wut weniger
-Bastion|Bastion|5|25|Mit Schild +2 % bis +10 % Schaden
+Bastion|Bastion|5|25|Mit Schild +2 % bis +10 % körperlicher Schaden
 Shield Slam|Schildschlag|1|30|Schildschlag mit hohem Schaden und sehr viel Bedrohung
 """)
 
